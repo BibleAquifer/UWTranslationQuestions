@@ -304,11 +304,11 @@
 "resource": [],
 "acai": [
 {
-"id": "group:Judah",
-"type": "group",
+"id": "person:Judah.4",
+"type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "यहूदा का गोत्र"
+"preferred_label": "यहूदा"
 },
 {
 "id": "deity:Lord",
@@ -318,11 +318,11 @@
 "preferred_label": "यहोवा"
 },
 {
-"id": "person:Judah.4",
-"type": "person",
+"id": "group:Judah",
+"type": "group",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "यहूदा"
+"preferred_label": "यहूदा का गोत्र"
 },
 {
 "id": "keyterm:MightyOne",
@@ -592,18 +592,25 @@
 "preferred_label": "यहोवा"
 },
 {
-"id": "group:Judah",
-"type": "group",
-"confidence": 0.375,
-"match_method": "canonical",
-"preferred_label": "यहूदा का गोत्र"
-},
-{
 "id": "place:Jerusalem",
 "type": "place",
 "confidence": 0.375,
 "match_method": "canonical",
 "preferred_label": "यरूशलेम"
+},
+{
+"id": "person:Judah.4",
+"type": "person",
+"confidence": 0.375,
+"match_method": "canonical",
+"preferred_label": "यहूदा"
+},
+{
+"id": "keyterm:AppointedFeast",
+"type": "keyterm",
+"confidence": 0.375,
+"match_method": "canonical",
+"preferred_label": "नियत पर्व"
 },
 {
 "id": "person:Israel",
@@ -620,18 +627,11 @@
 "preferred_label": "विश्रामदिन"
 },
 {
-"id": "person:Judah.4",
-"type": "person",
+"id": "group:Judah",
+"type": "group",
 "confidence": 0.375,
 "match_method": "canonical",
-"preferred_label": "यहूदा"
-},
-{
-"id": "keyterm:AppointedFeast",
-"type": "keyterm",
-"confidence": 0.375,
-"match_method": "canonical",
-"preferred_label": "नियत पर्व"
+"preferred_label": "यहूदा का गोत्र"
 }
 ]
 }
@@ -658,13 +658,6 @@
 "resource": [],
 "acai": [
 {
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "यहोवा"
-},
-{
 "id": "keyterm:AppointedFeast",
 "type": "keyterm",
 "confidence": 0.6,
@@ -672,18 +665,11 @@
 "preferred_label": "नियत पर्व"
 },
 {
-"id": "realia:House",
-"type": "realia",
-"confidence": 0.54,
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "घर"
-},
-{
-"id": "realia:Altar",
-"type": "realia",
-"confidence": 0.54,
-"match_method": "canonical",
-"preferred_label": "वेदी"
+"preferred_label": "यहोवा"
 },
 {
 "id": "realia:StoneAltar",
@@ -693,11 +679,11 @@
 "preferred_label": "पत्थर की वेदी"
 },
 {
-"id": "realia:TabernacleAltar",
+"id": "realia:House",
 "type": "realia",
 "confidence": 0.54,
 "match_method": "canonical",
-"preferred_label": "निवास की वेदी"
+"preferred_label": "घर"
 },
 {
 "id": "realia:TempleAltar",
@@ -705,6 +691,20 @@
 "confidence": 0.54,
 "match_method": "canonical",
 "preferred_label": "मन्दिर की वेदी"
+},
+{
+"id": "realia:Altar",
+"type": "realia",
+"confidence": 0.54,
+"match_method": "canonical",
+"preferred_label": "वेदी"
+},
+{
+"id": "realia:TabernacleAltar",
+"type": "realia",
+"confidence": 0.54,
+"match_method": "canonical",
+"preferred_label": "निवास की वेदी"
 }
 ]
 }
@@ -731,6 +731,13 @@
 "resource": [],
 "acai": [
 {
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "यहोवा"
+},
+{
 "id": "keyterm:Instruction",
 "type": "keyterm",
 "confidence": 0.6,
@@ -743,13 +750,6 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "अन्यजाति"
-},
-{
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "यहोवा"
 }
 ]
 }
@@ -914,18 +914,18 @@
 "resource": [],
 "acai": [
 {
-"id": "keyterm:AppointedFeast",
-"type": "keyterm",
-"confidence": 0.375,
-"match_method": "canonical",
-"preferred_label": "नियत पर्व"
-},
-{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.375,
 "match_method": "canonical",
 "preferred_label": "यहोवा"
+},
+{
+"id": "keyterm:AppointedFeast",
+"type": "keyterm",
+"confidence": 0.375,
+"match_method": "canonical",
+"preferred_label": "नियत पर्व"
 }
 ]
 }
@@ -1320,18 +1320,18 @@
 "resource": [],
 "acai": [
 {
-"id": "keyterm:Forgive",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "क्षमा करना"
-},
-{
 "id": "keyterm:Rebel",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "बलवा करना"
+},
+{
+"id": "keyterm:Forgive",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "क्षमा करना"
 }
 ]
 }
@@ -1404,18 +1404,18 @@
 "resource": [],
 "acai": [
 {
-"id": "realia:Pit",
-"type": "realia",
-"confidence": 0.24,
-"match_method": "canonical",
-"preferred_label": "गड्ढा"
-},
-{
 "id": "fauna:Bird",
 "type": "fauna",
 "confidence": 0.24,
 "match_method": "canonical",
 "preferred_label": "पक्षी"
+},
+{
+"id": "realia:Pit",
+"type": "realia",
+"confidence": 0.24,
+"match_method": "canonical",
+"preferred_label": "गड्ढा"
 }
 ]
 }
@@ -1442,18 +1442,18 @@
 "resource": [],
 "acai": [
 {
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.3,
-"match_method": "canonical",
-"preferred_label": "यहोवा"
-},
-{
 "id": "keyterm:Fear",
 "type": "keyterm",
 "confidence": 0.3,
 "match_method": "canonical",
 "preferred_label": "भय"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.3,
+"match_method": "canonical",
+"preferred_label": "यहोवा"
 },
 {
 "id": "realia:Pit",
@@ -1893,18 +1893,18 @@
 "resource": [],
 "acai": [
 {
-"id": "keyterm:BelieveIn",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "पर विश्वास करना"
-},
-{
 "id": "place:Jerusalem",
 "type": "place",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "यरूशलेम"
+},
+{
+"id": "keyterm:BelieveIn",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "पर विश्वास करना"
 }
 ]
 }
@@ -2062,18 +2062,18 @@
 "resource": [],
 "acai": [
 {
-"id": "keyterm:KindlyDisposed",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "कृपादृष्टि रखना"
-},
-{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "यहोवा"
+},
+{
+"id": "keyterm:KindlyDisposed",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "कृपादृष्टि रखना"
 }
 ]
 }
@@ -2261,6 +2261,13 @@
 "resource": [],
 "acai": [
 {
+"id": "place:Jerusalem",
+"type": "place",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "यरूशलेम"
+},
+{
 "id": "keyterm:Complete",
 "type": "keyterm",
 "confidence": 0.6,
@@ -2275,13 +2282,6 @@
 "preferred_label": "एदोम"
 },
 {
-"id": "place:Jerusalem",
-"type": "place",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "यरूशलेम"
-},
-{
 "id": "keyterm:Ardour",
 "type": "keyterm",
 "confidence": 0.6,
@@ -2289,18 +2289,18 @@
 "preferred_label": "जलन"
 },
 {
-"id": "keyterm:Appoint",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "नियुक्त करना"
-},
-{
 "id": "keyterm:Sin",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "पाप करना"
+},
+{
+"id": "keyterm:Appoint",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "नियुक्त करना"
 }
 ]
 }
@@ -2327,6 +2327,13 @@
 "resource": [],
 "acai": [
 {
+"id": "place:Jerusalem",
+"type": "place",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "यरूशलेम"
+},
+{
 "id": "keyterm:Complete",
 "type": "keyterm",
 "confidence": 0.6,
@@ -2341,13 +2348,6 @@
 "preferred_label": "एदोम"
 },
 {
-"id": "place:Jerusalem",
-"type": "place",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "यरूशलेम"
-},
-{
 "id": "keyterm:Ardour",
 "type": "keyterm",
 "confidence": 0.6,
@@ -2355,18 +2355,18 @@
 "preferred_label": "जलन"
 },
 {
-"id": "keyterm:Appoint",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "नियुक्त करना"
-},
-{
 "id": "keyterm:Sin",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "पाप करना"
+},
+{
+"id": "keyterm:Appoint",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "नियुक्त करना"
 }
 ]
 }
@@ -2698,18 +2698,18 @@
 "resource": [],
 "acai": [
 {
-"id": "keyterm:Woe",
-"type": "keyterm",
-"confidence": 0.375,
-"match_method": "canonical",
-"preferred_label": "हाय"
-},
-{
 "id": "keyterm:Sin",
 "type": "keyterm",
 "confidence": 0.375,
 "match_method": "canonical",
 "preferred_label": "पाप करना"
+},
+{
+"id": "keyterm:Woe",
+"type": "keyterm",
+"confidence": 0.375,
+"match_method": "canonical",
+"preferred_label": "हाय"
 },
 {
 "id": "keyterm:RoundDance",
