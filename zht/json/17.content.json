@@ -135,18 +135,18 @@
 "resource": [],
 "acai": [
 {
-"id": "realia:Wine",
-"type": "realia",
-"confidence": 0.54,
-"match_method": "canonical",
-"preferred_label": "酒"
-},
-{
 "id": "flora:Vine",
 "type": "flora",
 "confidence": 0.54,
 "match_method": "canonical",
 "preferred_label": "葡萄樹"
+},
+{
+"id": "realia:Wine",
+"type": "realia",
+"confidence": 0.54,
+"match_method": "canonical",
+"preferred_label": "酒"
 }
 ]
 }
@@ -204,11 +204,18 @@
 "resource": [],
 "acai": [
 {
-"id": "person:Abagtha",
+"id": "person:Harbona",
 "type": "person",
 "confidence": 0.8,
 "match_method": "canonical",
-"preferred_label": "亞拔他"
+"preferred_label": "哈波拿"
+},
+{
+"id": "person:Biztha",
+"type": "person",
+"confidence": 0.8,
+"match_method": "canonical",
+"preferred_label": "比斯他"
 },
 {
 "id": "person:Carkas",
@@ -218,25 +225,11 @@
 "preferred_label": "甲迦"
 },
 {
-"id": "person:Harbona",
+"id": "person:Abagtha",
 "type": "person",
 "confidence": 0.8,
 "match_method": "canonical",
-"preferred_label": "哈波拿"
-},
-{
-"id": "person:Bigtha",
-"type": "person",
-"confidence": 0.8,
-"match_method": "canonical",
-"preferred_label": "比革他"
-},
-{
-"id": "person:Biztha",
-"type": "person",
-"confidence": 0.8,
-"match_method": "canonical",
-"preferred_label": "比斯他"
+"preferred_label": "亞拔他"
 },
 {
 "id": "person:Zethar",
@@ -253,6 +246,13 @@
 "preferred_label": "米戶幔"
 },
 {
+"id": "person:Bigtha",
+"type": "person",
+"confidence": 0.8,
+"match_method": "canonical",
+"preferred_label": "比革他"
+},
+{
 "id": "person:Ahasuerus",
 "type": "person",
 "confidence": 0.6,
@@ -260,18 +260,18 @@
 "preferred_label": "亞哈隨魯"
 },
 {
-"id": "flora:Vine",
-"type": "flora",
-"confidence": 0.54,
-"match_method": "canonical",
-"preferred_label": "葡萄樹"
-},
-{
 "id": "realia:Wine",
 "type": "realia",
 "confidence": 0.54,
 "match_method": "canonical",
 "preferred_label": "酒"
+},
+{
+"id": "flora:Vine",
+"type": "flora",
+"confidence": 0.54,
+"match_method": "canonical",
+"preferred_label": "葡萄樹"
 }
 ]
 }
@@ -397,18 +397,18 @@
 "preferred_label": "米母干"
 },
 {
-"id": "person:Ahasuerus",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "亞哈隨魯"
-},
-{
 "id": "person:Vashti",
 "type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "瓦實提"
+},
+{
+"id": "person:Ahasuerus",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "亞哈隨魯"
 }
 ]
 }
@@ -518,13 +518,6 @@
 "preferred_label": "瓦實提"
 },
 {
-"id": "group:Mede",
-"type": "group",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "米底亞人"
-},
-{
 "id": "person:Medan",
 "type": "person",
 "confidence": 0.6,
@@ -532,11 +525,11 @@
 "preferred_label": "米但"
 },
 {
-"id": "group:Persia",
-"type": "group",
+"id": "person:Ahasuerus",
+"type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "波斯人"
+"preferred_label": "亞哈隨魯"
 },
 {
 "id": "place:Persia",
@@ -546,11 +539,18 @@
 "preferred_label": "波斯"
 },
 {
-"id": "person:Ahasuerus",
-"type": "person",
+"id": "group:Mede",
+"type": "group",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "亞哈隨魯"
+"preferred_label": "米底亞人"
+},
+{
+"id": "group:Persia",
+"type": "group",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "波斯人"
 }
 ]
 }
@@ -683,11 +683,11 @@
 "resource": [],
 "acai": [
 {
-"id": "person:Nebuchadnezzar",
-"type": "person",
+"id": "place:Jerusalem",
+"type": "place",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "尼布甲尼撒"
+"preferred_label": "耶路撒冷"
 },
 {
 "id": "person:Jehoiachin",
@@ -697,18 +697,11 @@
 "preferred_label": "約雅斤"
 },
 {
-"id": "group:Judah",
-"type": "group",
+"id": "person:Judah.4",
+"type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "猶大支派"
-},
-{
-"id": "place:Jerusalem",
-"type": "place",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "耶路撒冷"
+"preferred_label": "猶大"
 },
 {
 "id": "place:Babylon",
@@ -718,11 +711,18 @@
 "preferred_label": "巴比倫"
 },
 {
-"id": "person:Judah.4",
+"id": "group:Judah",
+"type": "group",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "猶大支派"
+},
+{
+"id": "person:Nebuchadnezzar",
 "type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "猶大"
+"preferred_label": "尼布甲尼撒"
 }
 ]
 }
@@ -749,18 +749,18 @@
 "resource": [],
 "acai": [
 {
-"id": "person:Mordecai.2",
-"type": "person",
-"confidence": 0.8,
-"match_method": "canonical",
-"preferred_label": "末底改"
-},
-{
 "id": "person:Esther",
 "type": "person",
 "confidence": 0.8,
 "match_method": "canonical",
 "preferred_label": "以斯帖"
+},
+{
+"id": "person:Mordecai.2",
+"type": "person",
+"confidence": 0.8,
+"match_method": "canonical",
+"preferred_label": "末底改"
 }
 ]
 }
@@ -787,18 +787,18 @@
 "resource": [],
 "acai": [
 {
-"id": "person:Mordecai.2",
-"type": "person",
-"confidence": 0.8,
-"match_method": "canonical",
-"preferred_label": "末底改"
-},
-{
 "id": "person:Esther",
 "type": "person",
 "confidence": 0.8,
 "match_method": "canonical",
 "preferred_label": "以斯帖"
+},
+{
+"id": "person:Mordecai.2",
+"type": "person",
+"confidence": 0.8,
+"match_method": "canonical",
+"preferred_label": "末底改"
 }
 ]
 }
@@ -863,18 +863,18 @@
 "resource": [],
 "acai": [
 {
-"id": "person:Mordecai.2",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "末底改"
-},
-{
 "id": "person:Esther",
 "type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "以斯帖"
+},
+{
+"id": "person:Mordecai.2",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "末底改"
 }
 ]
 }
@@ -984,6 +984,13 @@
 "preferred_label": "希該"
 },
 {
+"id": "person:Esther",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "以斯帖"
+},
+{
 "id": "keyterm:Favor",
 "type": "keyterm",
 "confidence": 0.6,
@@ -996,13 +1003,6 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "末底改"
-},
-{
-"id": "person:Esther",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "以斯帖"
 }
 ]
 }
@@ -1029,18 +1029,18 @@
 "resource": [],
 "acai": [
 {
-"id": "person:Ahasuerus",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "亞哈隨魯"
-},
-{
 "id": "person:Esther",
 "type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "以斯帖"
+},
+{
+"id": "person:Ahasuerus",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "亞哈隨魯"
 },
 {
 "id": "realia:House",
@@ -1081,18 +1081,18 @@
 "preferred_label": "以斯帖"
 },
 {
-"id": "keyterm:Favor",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "恩寵（仁慈）"
-},
-{
 "id": "person:Vashti",
 "type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "瓦實提"
+},
+{
+"id": "keyterm:Favor",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "恩寵（仁慈）"
 },
 {
 "id": "keyterm:Kindness",
@@ -1230,18 +1230,18 @@
 "resource": [],
 "acai": [
 {
-"id": "person:Mordecai.2",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "末底改"
-},
-{
 "id": "person:Haman",
 "type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "哈曼"
+},
+{
+"id": "person:Mordecai.2",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "末底改"
 }
 ]
 }
@@ -1268,13 +1268,6 @@
 "resource": [],
 "acai": [
 {
-"id": "person:Mordecai.2",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "末底改"
-},
-{
 "id": "group:Jews",
 "type": "group",
 "confidence": 0.6,
@@ -1287,6 +1280,13 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "哈曼"
+},
+{
+"id": "person:Mordecai.2",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "末底改"
 }
 ]
 }
@@ -1313,20 +1313,6 @@
 "resource": [],
 "acai": [
 {
-"id": "person:Mordecai.2",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "末底改"
-},
-{
-"id": "person:Ahasuerus",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "亞哈隨魯"
-},
-{
 "id": "group:Jews",
 "type": "group",
 "confidence": 0.6,
@@ -1339,6 +1325,20 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "哈曼"
+},
+{
+"id": "person:Ahasuerus",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "亞哈隨魯"
+},
+{
+"id": "person:Mordecai.2",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "末底改"
 }
 ]
 }
@@ -1403,18 +1403,18 @@
 "resource": [],
 "acai": [
 {
-"id": "realia:Money",
-"type": "realia",
-"confidence": 0.54,
-"match_method": "canonical",
-"preferred_label": "金錢"
-},
-{
 "id": "realia:Talent",
 "type": "realia",
 "confidence": 0.54,
 "match_method": "canonical",
 "preferred_label": "他連得"
+},
+{
+"id": "realia:Money",
+"type": "realia",
+"confidence": 0.54,
+"match_method": "canonical",
+"preferred_label": "金錢"
 }
 ]
 }
@@ -1548,18 +1548,18 @@
 "resource": [],
 "acai": [
 {
-"id": "person:Mordecai.2",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "末底改"
-},
-{
 "id": "person:Esther",
 "type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "以斯帖"
+},
+{
+"id": "person:Mordecai.2",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "末底改"
 },
 {
 "id": "realia:Sackcloth",
@@ -1593,13 +1593,6 @@
 "resource": [],
 "acai": [
 {
-"id": "person:Mordecai.2",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "末底改"
-},
-{
 "id": "group:Jews",
 "type": "group",
 "confidence": 0.6,
@@ -1612,6 +1605,13 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "哈曼"
+},
+{
+"id": "person:Mordecai.2",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "末底改"
 },
 {
 "id": "realia:Money",
@@ -1652,18 +1652,18 @@
 "preferred_label": "書珊"
 },
 {
-"id": "keyterm:BegForMercy",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "懇求憐憫"
-},
-{
 "id": "person:Esther",
 "type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "以斯帖"
+},
+{
+"id": "keyterm:BegForMercy",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "懇求憐憫"
 }
 ]
 }
@@ -1827,18 +1827,18 @@
 "resource": [],
 "acai": [
 {
-"id": "keyterm:Favor",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "恩寵（仁慈）"
-},
-{
 "id": "person:Esther",
 "type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "以斯帖"
+},
+{
+"id": "keyterm:Favor",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "恩寵（仁慈）"
 }
 ]
 }
@@ -1903,18 +1903,18 @@
 "resource": [],
 "acai": [
 {
-"id": "keyterm:Favor",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "恩寵（仁慈）"
-},
-{
 "id": "person:Haman",
 "type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "哈曼"
+},
+{
+"id": "keyterm:Favor",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "恩寵（仁慈）"
 }
 ]
 }
@@ -1979,18 +1979,18 @@
 "resource": [],
 "acai": [
 {
-"id": "person:Mordecai.2",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "末底改"
-},
-{
 "id": "group:Jews",
 "type": "group",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "猶大人"
+},
+{
+"id": "person:Mordecai.2",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "末底改"
 }
 ]
 }
@@ -2031,18 +2031,18 @@
 "preferred_label": "哈曼"
 },
 {
-"id": "person:Mordecai.2",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "末底改"
-},
-{
 "id": "group:GenericGroup",
 "type": "group",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "一群人"
+},
+{
+"id": "person:Mordecai.2",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "末底改"
 },
 {
 "id": "keyterm:Love",
@@ -2173,18 +2173,18 @@
 "resource": [],
 "acai": [
 {
-"id": "person:Mordecai.2",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "末底改"
-},
-{
 "id": "group:GenericServants",
 "type": "group",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "僕人們"
+},
+{
+"id": "person:Mordecai.2",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "末底改"
 }
 ]
 }
@@ -2273,18 +2273,18 @@
 "resource": [],
 "acai": [
 {
-"id": "person:Mordecai.2",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "末底改"
-},
-{
 "id": "person:Haman",
 "type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "哈曼"
+},
+{
+"id": "person:Mordecai.2",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "末底改"
 },
 {
 "id": "fauna:Horse",
@@ -2325,20 +2325,6 @@
 "preferred_label": "細利斯"
 },
 {
-"id": "person:Haman",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "哈曼"
-},
-{
-"id": "person:Mordecai.2",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "末底改"
-},
-{
 "id": "group:Jews",
 "type": "group",
 "confidence": 0.6,
@@ -2346,11 +2332,25 @@
 "preferred_label": "猶大人"
 },
 {
+"id": "person:Haman",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "哈曼"
+},
+{
 "id": "group:GenericGroup",
 "type": "group",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "一群人"
+},
+{
+"id": "person:Mordecai.2",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "末底改"
 },
 {
 "id": "keyterm:Love",
@@ -2384,18 +2384,18 @@
 "resource": [],
 "acai": [
 {
-"id": "keyterm:Favor",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "恩寵（仁慈）"
-},
-{
 "id": "person:Esther",
 "type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "以斯帖"
+},
+{
+"id": "keyterm:Favor",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "恩寵（仁慈）"
 }
 ]
 }
@@ -2497,18 +2497,18 @@
 "preferred_label": "哈曼"
 },
 {
-"id": "realia:Wine",
-"type": "realia",
-"confidence": 0.54,
-"match_method": "canonical",
-"preferred_label": "酒"
-},
-{
 "id": "flora:Vine",
 "type": "flora",
 "confidence": 0.54,
 "match_method": "canonical",
 "preferred_label": "葡萄樹"
+},
+{
+"id": "realia:Wine",
+"type": "realia",
+"confidence": 0.54,
+"match_method": "canonical",
+"preferred_label": "酒"
 }
 ]
 }
@@ -2549,13 +2549,6 @@
 "preferred_label": "以斯帖"
 },
 {
-"id": "realia:House",
-"type": "realia",
-"confidence": 0.54,
-"match_method": "canonical",
-"preferred_label": "房屋"
-},
-{
 "id": "realia:Bed",
 "type": "realia",
 "confidence": 0.54,
@@ -2563,11 +2556,11 @@
 "preferred_label": "床"
 },
 {
-"id": "flora:Vine",
-"type": "flora",
+"id": "realia:House",
+"type": "realia",
 "confidence": 0.54,
 "match_method": "canonical",
-"preferred_label": "葡萄樹"
+"preferred_label": "房屋"
 },
 {
 "id": "realia:Wine",
@@ -2575,6 +2568,13 @@
 "confidence": 0.54,
 "match_method": "canonical",
 "preferred_label": "酒"
+},
+{
+"id": "flora:Vine",
+"type": "flora",
+"confidence": 0.54,
+"match_method": "canonical",
+"preferred_label": "葡萄樹"
 }
 ]
 }
@@ -2622,18 +2622,18 @@
 "preferred_label": "末底改"
 },
 {
-"id": "realia:House",
-"type": "realia",
-"confidence": 0.54,
-"match_method": "canonical",
-"preferred_label": "房屋"
-},
-{
 "id": "realia:Cubit",
 "type": "realia",
 "confidence": 0.54,
 "match_method": "canonical",
 "preferred_label": "肘"
+},
+{
+"id": "realia:House",
+"type": "realia",
+"confidence": 0.54,
+"match_method": "canonical",
+"preferred_label": "房屋"
 }
 ]
 }
@@ -2667,6 +2667,13 @@
 "preferred_label": "以斯帖"
 },
 {
+"id": "group:Jews",
+"type": "group",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "猶大人"
+},
+{
 "id": "person:Haman",
 "type": "person",
 "confidence": 0.6,
@@ -2679,13 +2686,6 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "末底改"
-},
-{
-"id": "group:Jews",
-"type": "group",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "猶大人"
 },
 {
 "id": "person:Ahasuerus",
@@ -2733,18 +2733,18 @@
 "preferred_label": "以斯帖"
 },
 {
-"id": "person:Mordecai.2",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "末底改"
-},
-{
 "id": "person:Haman",
 "type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "哈曼"
+},
+{
+"id": "person:Mordecai.2",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "末底改"
 }
 ]
 }
@@ -2809,11 +2809,25 @@
 "preferred_label": "哈米大他"
 },
 {
+"id": "group:Jews",
+"type": "group",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "猶大人"
+},
+{
 "id": "person:Haman",
 "type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "哈曼"
+},
+{
+"id": "person:Agag.2",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "亞甲"
 },
 {
 "id": "keyterm:Favor",
@@ -2828,20 +2842,6 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "亞甲族"
-},
-{
-"id": "group:Jews",
-"type": "group",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "猶大人"
-},
-{
-"id": "person:Agag.2",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "亞甲"
 },
 {
 "id": "realia:Scroll",
@@ -2913,13 +2913,6 @@
 "preferred_label": "印度"
 },
 {
-"id": "person:Mordecai.2",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "末底改"
-},
-{
 "id": "place:Ethiopia",
 "type": "place",
 "confidence": 0.6,
@@ -2932,6 +2925,13 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "猶大人"
+},
+{
+"id": "person:Mordecai.2",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "末底改"
 }
 ]
 }
@@ -3020,18 +3020,18 @@
 "resource": [],
 "acai": [
 {
-"id": "person:Ahasuerus",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "亞哈隨魯"
-},
-{
 "id": "group:Jews",
 "type": "group",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "猶大人"
+},
+{
+"id": "person:Ahasuerus",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "亞哈隨魯"
 }
 ]
 }
@@ -3096,6 +3096,13 @@
 "resource": [],
 "acai": [
 {
+"id": "group:Jews",
+"type": "group",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "猶大人"
+},
+{
 "id": "place:Susa",
 "type": "place",
 "confidence": 0.6,
@@ -3108,13 +3115,6 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "以斯帖"
-},
-{
-"id": "group:Jews",
-"type": "group",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "猶大人"
 },
 {
 "id": "person:Haman",
@@ -3148,6 +3148,13 @@
 "resource": [],
 "acai": [
 {
+"id": "group:Jews",
+"type": "group",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "猶大人"
+},
+{
 "id": "place:Susa",
 "type": "place",
 "confidence": 0.6,
@@ -3160,13 +3167,6 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "以斯帖"
-},
-{
-"id": "group:Jews",
-"type": "group",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "猶大人"
 },
 {
 "id": "person:Haman",
@@ -3330,11 +3330,11 @@
 "resource": [],
 "acai": [
 {
-"id": "person:Mordecai.2",
-"type": "person",
+"id": "group:Jews",
+"type": "group",
 "confidence": 0.375,
 "match_method": "canonical",
-"preferred_label": "末底改"
+"preferred_label": "猶大人"
 },
 {
 "id": "person:Ahasuerus",
@@ -3344,11 +3344,11 @@
 "preferred_label": "亞哈隨魯"
 },
 {
-"id": "group:Jews",
-"type": "group",
+"id": "person:Mordecai.2",
+"type": "person",
 "confidence": 0.375,
 "match_method": "canonical",
-"preferred_label": "猶大人"
+"preferred_label": "末底改"
 },
 {
 "id": "realia:Scroll",
@@ -3389,6 +3389,13 @@
 "preferred_label": "哈米大他"
 },
 {
+"id": "group:Jews",
+"type": "group",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "猶大人"
+},
+{
 "id": "person:Haman",
 "type": "person",
 "confidence": 0.6,
@@ -3396,18 +3403,11 @@
 "preferred_label": "哈曼"
 },
 {
-"id": "group:Agag",
-"type": "group",
+"id": "person:Agag.2",
+"type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "亞甲族"
-},
-{
-"id": "group:Jews",
-"type": "group",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "猶大人"
+"preferred_label": "亞甲"
 },
 {
 "id": "keyterm:Lot",
@@ -3417,11 +3417,11 @@
 "preferred_label": "鬮（物件）"
 },
 {
-"id": "person:Agag.2",
-"type": "person",
+"id": "group:Agag",
+"type": "group",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "亞甲"
+"preferred_label": "亞甲族"
 },
 {
 "id": "realia:Lot",
@@ -3524,18 +3524,18 @@
 "preferred_label": "波斯"
 },
 {
-"id": "person:Mordecai.2",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "末底改"
-},
-{
 "id": "place:Media",
 "type": "place",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "米底亞"
+},
+{
+"id": "person:Mordecai.2",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "末底改"
 }
 ]
 }
@@ -3562,18 +3562,11 @@
 "resource": [],
 "acai": [
 {
-"id": "person:Mordecai.2",
-"type": "person",
+"id": "group:Jews",
+"type": "group",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "末底改"
-},
-{
-"id": "person:Ahasuerus",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "亞哈隨魯"
+"preferred_label": "猶大人"
 },
 {
 "id": "keyterm:IntactState",
@@ -3583,11 +3576,18 @@
 "preferred_label": "平安"
 },
 {
-"id": "group:Jews",
-"type": "group",
+"id": "person:Ahasuerus",
+"type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "猶大人"
+"preferred_label": "亞哈隨魯"
+},
+{
+"id": "person:Mordecai.2",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "末底改"
 }
 ]
 }
@@ -3614,18 +3614,11 @@
 "resource": [],
 "acai": [
 {
-"id": "person:Mordecai.2",
-"type": "person",
+"id": "group:Jews",
+"type": "group",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "末底改"
-},
-{
-"id": "person:Ahasuerus",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "亞哈隨魯"
+"preferred_label": "猶大人"
 },
 {
 "id": "keyterm:IntactState",
@@ -3635,11 +3628,18 @@
 "preferred_label": "平安"
 },
 {
-"id": "group:Jews",
-"type": "group",
+"id": "person:Ahasuerus",
+"type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "猶大人"
+"preferred_label": "亞哈隨魯"
+},
+{
+"id": "person:Mordecai.2",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "末底改"
 }
 ]
 }

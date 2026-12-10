@@ -135,18 +135,18 @@
 "resource": [],
 "acai": [
 {
-"id": "realia:Wine",
-"type": "realia",
-"confidence": 0.54,
-"match_method": "canonical",
-"preferred_label": "दाखमधु"
-},
-{
 "id": "flora:Vine",
 "type": "flora",
 "confidence": 0.54,
 "match_method": "canonical",
 "preferred_label": "दाखलता"
+},
+{
+"id": "realia:Wine",
+"type": "realia",
+"confidence": 0.54,
+"match_method": "canonical",
+"preferred_label": "दाखमधु"
 }
 ]
 }
@@ -204,11 +204,18 @@
 "resource": [],
 "acai": [
 {
-"id": "person:Abagtha",
+"id": "person:Harbona",
 "type": "person",
 "confidence": 0.8,
 "match_method": "canonical",
-"preferred_label": "अबगता"
+"preferred_label": "हर्बोना"
+},
+{
+"id": "person:Biztha",
+"type": "person",
+"confidence": 0.8,
+"match_method": "canonical",
+"preferred_label": "बिजता"
 },
 {
 "id": "person:Carkas",
@@ -218,25 +225,11 @@
 "preferred_label": "कर्कस"
 },
 {
-"id": "person:Harbona",
+"id": "person:Abagtha",
 "type": "person",
 "confidence": 0.8,
 "match_method": "canonical",
-"preferred_label": "हर्बोना"
-},
-{
-"id": "person:Bigtha",
-"type": "person",
-"confidence": 0.8,
-"match_method": "canonical",
-"preferred_label": "बिगता"
-},
-{
-"id": "person:Biztha",
-"type": "person",
-"confidence": 0.8,
-"match_method": "canonical",
-"preferred_label": "बिजता"
+"preferred_label": "अबगता"
 },
 {
 "id": "person:Zethar",
@@ -253,6 +246,13 @@
 "preferred_label": "महूमान"
 },
 {
+"id": "person:Bigtha",
+"type": "person",
+"confidence": 0.8,
+"match_method": "canonical",
+"preferred_label": "बिगता"
+},
+{
 "id": "person:Ahasuerus",
 "type": "person",
 "confidence": 0.6,
@@ -260,18 +260,18 @@
 "preferred_label": "क्षयर्ष"
 },
 {
-"id": "flora:Vine",
-"type": "flora",
-"confidence": 0.54,
-"match_method": "canonical",
-"preferred_label": "दाखलता"
-},
-{
 "id": "realia:Wine",
 "type": "realia",
 "confidence": 0.54,
 "match_method": "canonical",
 "preferred_label": "दाखमधु"
+},
+{
+"id": "flora:Vine",
+"type": "flora",
+"confidence": 0.54,
+"match_method": "canonical",
+"preferred_label": "दाखलता"
 }
 ]
 }
@@ -397,18 +397,18 @@
 "preferred_label": "ममूकान"
 },
 {
-"id": "person:Ahasuerus",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "क्षयर्ष"
-},
-{
 "id": "person:Vashti",
 "type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "वशती"
+},
+{
+"id": "person:Ahasuerus",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "क्षयर्ष"
 }
 ]
 }
@@ -518,13 +518,6 @@
 "preferred_label": "वशती"
 },
 {
-"id": "group:Mede",
-"type": "group",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "मादी"
-},
-{
 "id": "person:Medan",
 "type": "person",
 "confidence": 0.6,
@@ -532,11 +525,11 @@
 "preferred_label": "मदान"
 },
 {
-"id": "group:Persia",
-"type": "group",
+"id": "person:Ahasuerus",
+"type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "फारसी"
+"preferred_label": "क्षयर्ष"
 },
 {
 "id": "place:Persia",
@@ -546,11 +539,18 @@
 "preferred_label": "फारस"
 },
 {
-"id": "person:Ahasuerus",
-"type": "person",
+"id": "group:Mede",
+"type": "group",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "क्षयर्ष"
+"preferred_label": "मादी"
+},
+{
+"id": "group:Persia",
+"type": "group",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "फारसी"
 }
 ]
 }
@@ -683,11 +683,11 @@
 "resource": [],
 "acai": [
 {
-"id": "person:Nebuchadnezzar",
-"type": "person",
+"id": "place:Jerusalem",
+"type": "place",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "नबूकदनेस्सर"
+"preferred_label": "यरूशलेम"
 },
 {
 "id": "person:Jehoiachin",
@@ -697,18 +697,11 @@
 "preferred_label": "यहोयाकीन"
 },
 {
-"id": "group:Judah",
-"type": "group",
+"id": "person:Judah.4",
+"type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "यहूदा का गोत्र"
-},
-{
-"id": "place:Jerusalem",
-"type": "place",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "यरूशलेम"
+"preferred_label": "यहूदा"
 },
 {
 "id": "place:Babylon",
@@ -718,11 +711,18 @@
 "preferred_label": "बाबेल"
 },
 {
-"id": "person:Judah.4",
+"id": "group:Judah",
+"type": "group",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "यहूदा का गोत्र"
+},
+{
+"id": "person:Nebuchadnezzar",
 "type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "यहूदा"
+"preferred_label": "नबूकदनेस्सर"
 }
 ]
 }
@@ -749,18 +749,18 @@
 "resource": [],
 "acai": [
 {
-"id": "person:Mordecai.2",
-"type": "person",
-"confidence": 0.8,
-"match_method": "canonical",
-"preferred_label": "मोर्दकै"
-},
-{
 "id": "person:Esther",
 "type": "person",
 "confidence": 0.8,
 "match_method": "canonical",
 "preferred_label": "एस्तेर"
+},
+{
+"id": "person:Mordecai.2",
+"type": "person",
+"confidence": 0.8,
+"match_method": "canonical",
+"preferred_label": "मोर्दकै"
 }
 ]
 }
@@ -787,18 +787,18 @@
 "resource": [],
 "acai": [
 {
-"id": "person:Mordecai.2",
-"type": "person",
-"confidence": 0.8,
-"match_method": "canonical",
-"preferred_label": "मोर्दकै"
-},
-{
 "id": "person:Esther",
 "type": "person",
 "confidence": 0.8,
 "match_method": "canonical",
 "preferred_label": "एस्तेर"
+},
+{
+"id": "person:Mordecai.2",
+"type": "person",
+"confidence": 0.8,
+"match_method": "canonical",
+"preferred_label": "मोर्दकै"
 }
 ]
 }
@@ -863,18 +863,18 @@
 "resource": [],
 "acai": [
 {
-"id": "person:Mordecai.2",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "मोर्दकै"
-},
-{
 "id": "person:Esther",
 "type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "एस्तेर"
+},
+{
+"id": "person:Mordecai.2",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "मोर्दकै"
 }
 ]
 }
@@ -984,6 +984,13 @@
 "preferred_label": "हेगे"
 },
 {
+"id": "person:Esther",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "एस्तेर"
+},
+{
 "id": "keyterm:Favor",
 "type": "keyterm",
 "confidence": 0.6,
@@ -996,13 +1003,6 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "मोर्दकै"
-},
-{
-"id": "person:Esther",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "एस्तेर"
 }
 ]
 }
@@ -1029,18 +1029,18 @@
 "resource": [],
 "acai": [
 {
-"id": "person:Ahasuerus",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "क्षयर्ष"
-},
-{
 "id": "person:Esther",
 "type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "एस्तेर"
+},
+{
+"id": "person:Ahasuerus",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "क्षयर्ष"
 },
 {
 "id": "realia:House",
@@ -1081,18 +1081,18 @@
 "preferred_label": "एस्तेर"
 },
 {
-"id": "keyterm:Favor",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "अनुग्रह"
-},
-{
 "id": "person:Vashti",
 "type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "वशती"
+},
+{
+"id": "keyterm:Favor",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "अनुग्रह"
 },
 {
 "id": "keyterm:Kindness",
@@ -1230,18 +1230,18 @@
 "resource": [],
 "acai": [
 {
-"id": "person:Mordecai.2",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "मोर्दकै"
-},
-{
 "id": "person:Haman",
 "type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "हामान"
+},
+{
+"id": "person:Mordecai.2",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "मोर्दकै"
 }
 ]
 }
@@ -1268,13 +1268,6 @@
 "resource": [],
 "acai": [
 {
-"id": "person:Mordecai.2",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "मोर्दकै"
-},
-{
 "id": "group:Jews",
 "type": "group",
 "confidence": 0.6,
@@ -1287,6 +1280,13 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "हामान"
+},
+{
+"id": "person:Mordecai.2",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "मोर्दकै"
 }
 ]
 }
@@ -1313,20 +1313,6 @@
 "resource": [],
 "acai": [
 {
-"id": "person:Mordecai.2",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "मोर्दकै"
-},
-{
-"id": "person:Ahasuerus",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "क्षयर्ष"
-},
-{
 "id": "group:Jews",
 "type": "group",
 "confidence": 0.6,
@@ -1339,6 +1325,20 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "हामान"
+},
+{
+"id": "person:Ahasuerus",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "क्षयर्ष"
+},
+{
+"id": "person:Mordecai.2",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "मोर्दकै"
 }
 ]
 }
@@ -1403,18 +1403,18 @@
 "resource": [],
 "acai": [
 {
-"id": "realia:Money",
-"type": "realia",
-"confidence": 0.54,
-"match_method": "canonical",
-"preferred_label": "रुपया"
-},
-{
 "id": "realia:Talent",
 "type": "realia",
 "confidence": 0.54,
 "match_method": "canonical",
 "preferred_label": "तोड़ा"
+},
+{
+"id": "realia:Money",
+"type": "realia",
+"confidence": 0.54,
+"match_method": "canonical",
+"preferred_label": "रुपया"
 }
 ]
 }
@@ -1548,18 +1548,18 @@
 "resource": [],
 "acai": [
 {
-"id": "person:Mordecai.2",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "मोर्दकै"
-},
-{
 "id": "person:Esther",
 "type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "एस्तेर"
+},
+{
+"id": "person:Mordecai.2",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "मोर्दकै"
 },
 {
 "id": "realia:Sackcloth",
@@ -1593,13 +1593,6 @@
 "resource": [],
 "acai": [
 {
-"id": "person:Mordecai.2",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "मोर्दकै"
-},
-{
 "id": "group:Jews",
 "type": "group",
 "confidence": 0.6,
@@ -1612,6 +1605,13 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "हामान"
+},
+{
+"id": "person:Mordecai.2",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "मोर्दकै"
 },
 {
 "id": "realia:Money",
@@ -1652,18 +1652,18 @@
 "preferred_label": "शूशन"
 },
 {
-"id": "keyterm:BegForMercy",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "दया की भीख माँगना"
-},
-{
 "id": "person:Esther",
 "type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "एस्तेर"
+},
+{
+"id": "keyterm:BegForMercy",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "दया की भीख माँगना"
 }
 ]
 }
@@ -1827,18 +1827,18 @@
 "resource": [],
 "acai": [
 {
-"id": "keyterm:Favor",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "अनुग्रह"
-},
-{
 "id": "person:Esther",
 "type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "एस्तेर"
+},
+{
+"id": "keyterm:Favor",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "अनुग्रह"
 }
 ]
 }
@@ -1903,18 +1903,18 @@
 "resource": [],
 "acai": [
 {
-"id": "keyterm:Favor",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "अनुग्रह"
-},
-{
 "id": "person:Haman",
 "type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "हामान"
+},
+{
+"id": "keyterm:Favor",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "अनुग्रह"
 }
 ]
 }
@@ -1979,18 +1979,18 @@
 "resource": [],
 "acai": [
 {
-"id": "person:Mordecai.2",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "मोर्दकै"
-},
-{
 "id": "group:Jews",
 "type": "group",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "यहूदी"
+},
+{
+"id": "person:Mordecai.2",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "मोर्दकै"
 }
 ]
 }
@@ -2031,18 +2031,18 @@
 "preferred_label": "हामान"
 },
 {
-"id": "person:Mordecai.2",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "मोर्दकै"
-},
-{
 "id": "group:GenericGroup",
 "type": "group",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "लोगों का समूह"
+},
+{
+"id": "person:Mordecai.2",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "मोर्दकै"
 },
 {
 "id": "keyterm:Love",
@@ -2173,18 +2173,18 @@
 "resource": [],
 "acai": [
 {
-"id": "person:Mordecai.2",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "मोर्दकै"
-},
-{
 "id": "group:GenericServants",
 "type": "group",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "सेवक"
+},
+{
+"id": "person:Mordecai.2",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "मोर्दकै"
 }
 ]
 }
@@ -2273,18 +2273,18 @@
 "resource": [],
 "acai": [
 {
-"id": "person:Mordecai.2",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "मोर्दकै"
-},
-{
 "id": "person:Haman",
 "type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "हामान"
+},
+{
+"id": "person:Mordecai.2",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "मोर्दकै"
 },
 {
 "id": "fauna:Horse",
@@ -2325,20 +2325,6 @@
 "preferred_label": "जेरेश"
 },
 {
-"id": "person:Haman",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "हामान"
-},
-{
-"id": "person:Mordecai.2",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "मोर्दकै"
-},
-{
 "id": "group:Jews",
 "type": "group",
 "confidence": 0.6,
@@ -2346,11 +2332,25 @@
 "preferred_label": "यहूदी"
 },
 {
+"id": "person:Haman",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "हामान"
+},
+{
 "id": "group:GenericGroup",
 "type": "group",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "लोगों का समूह"
+},
+{
+"id": "person:Mordecai.2",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "मोर्दकै"
 },
 {
 "id": "keyterm:Love",
@@ -2384,18 +2384,18 @@
 "resource": [],
 "acai": [
 {
-"id": "keyterm:Favor",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "अनुग्रह"
-},
-{
 "id": "person:Esther",
 "type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "एस्तेर"
+},
+{
+"id": "keyterm:Favor",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "अनुग्रह"
 }
 ]
 }
@@ -2497,18 +2497,18 @@
 "preferred_label": "हामान"
 },
 {
-"id": "realia:Wine",
-"type": "realia",
-"confidence": 0.54,
-"match_method": "canonical",
-"preferred_label": "दाखमधु"
-},
-{
 "id": "flora:Vine",
 "type": "flora",
 "confidence": 0.54,
 "match_method": "canonical",
 "preferred_label": "दाखलता"
+},
+{
+"id": "realia:Wine",
+"type": "realia",
+"confidence": 0.54,
+"match_method": "canonical",
+"preferred_label": "दाखमधु"
 }
 ]
 }
@@ -2549,13 +2549,6 @@
 "preferred_label": "एस्तेर"
 },
 {
-"id": "realia:House",
-"type": "realia",
-"confidence": 0.54,
-"match_method": "canonical",
-"preferred_label": "घर"
-},
-{
 "id": "realia:Bed",
 "type": "realia",
 "confidence": 0.54,
@@ -2563,11 +2556,11 @@
 "preferred_label": "पलंग"
 },
 {
-"id": "flora:Vine",
-"type": "flora",
+"id": "realia:House",
+"type": "realia",
 "confidence": 0.54,
 "match_method": "canonical",
-"preferred_label": "दाखलता"
+"preferred_label": "घर"
 },
 {
 "id": "realia:Wine",
@@ -2575,6 +2568,13 @@
 "confidence": 0.54,
 "match_method": "canonical",
 "preferred_label": "दाखमधु"
+},
+{
+"id": "flora:Vine",
+"type": "flora",
+"confidence": 0.54,
+"match_method": "canonical",
+"preferred_label": "दाखलता"
 }
 ]
 }
@@ -2622,18 +2622,18 @@
 "preferred_label": "मोर्दकै"
 },
 {
-"id": "realia:House",
-"type": "realia",
-"confidence": 0.54,
-"match_method": "canonical",
-"preferred_label": "घर"
-},
-{
 "id": "realia:Cubit",
 "type": "realia",
 "confidence": 0.54,
 "match_method": "canonical",
 "preferred_label": "हाथ"
+},
+{
+"id": "realia:House",
+"type": "realia",
+"confidence": 0.54,
+"match_method": "canonical",
+"preferred_label": "घर"
 }
 ]
 }
@@ -2667,6 +2667,13 @@
 "preferred_label": "एस्तेर"
 },
 {
+"id": "group:Jews",
+"type": "group",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "यहूदी"
+},
+{
 "id": "person:Haman",
 "type": "person",
 "confidence": 0.6,
@@ -2679,13 +2686,6 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "मोर्दकै"
-},
-{
-"id": "group:Jews",
-"type": "group",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "यहूदी"
 },
 {
 "id": "person:Ahasuerus",
@@ -2733,18 +2733,18 @@
 "preferred_label": "एस्तेर"
 },
 {
-"id": "person:Mordecai.2",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "मोर्दकै"
-},
-{
 "id": "person:Haman",
 "type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "हामान"
+},
+{
+"id": "person:Mordecai.2",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "मोर्दकै"
 }
 ]
 }
@@ -2809,11 +2809,25 @@
 "preferred_label": "हम्मदाता"
 },
 {
+"id": "group:Jews",
+"type": "group",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "यहूदी"
+},
+{
 "id": "person:Haman",
 "type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "हामान"
+},
+{
+"id": "person:Agag.2",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "अगाग"
 },
 {
 "id": "keyterm:Favor",
@@ -2828,20 +2842,6 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "अगागी"
-},
-{
-"id": "group:Jews",
-"type": "group",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "यहूदी"
-},
-{
-"id": "person:Agag.2",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "अगाग"
 },
 {
 "id": "realia:Scroll",
@@ -2913,13 +2913,6 @@
 "preferred_label": "भारत"
 },
 {
-"id": "person:Mordecai.2",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "मोर्दकै"
-},
-{
 "id": "place:Ethiopia",
 "type": "place",
 "confidence": 0.6,
@@ -2932,6 +2925,13 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "यहूदी"
+},
+{
+"id": "person:Mordecai.2",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "मोर्दकै"
 }
 ]
 }
@@ -3020,18 +3020,18 @@
 "resource": [],
 "acai": [
 {
-"id": "person:Ahasuerus",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "क्षयर्ष"
-},
-{
 "id": "group:Jews",
 "type": "group",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "यहूदी"
+},
+{
+"id": "person:Ahasuerus",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "क्षयर्ष"
 }
 ]
 }
@@ -3096,6 +3096,13 @@
 "resource": [],
 "acai": [
 {
+"id": "group:Jews",
+"type": "group",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "यहूदी"
+},
+{
 "id": "place:Susa",
 "type": "place",
 "confidence": 0.6,
@@ -3108,13 +3115,6 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "एस्तेर"
-},
-{
-"id": "group:Jews",
-"type": "group",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "यहूदी"
 },
 {
 "id": "person:Haman",
@@ -3148,6 +3148,13 @@
 "resource": [],
 "acai": [
 {
+"id": "group:Jews",
+"type": "group",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "यहूदी"
+},
+{
 "id": "place:Susa",
 "type": "place",
 "confidence": 0.6,
@@ -3160,13 +3167,6 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "एस्तेर"
-},
-{
-"id": "group:Jews",
-"type": "group",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "यहूदी"
 },
 {
 "id": "person:Haman",
@@ -3330,11 +3330,11 @@
 "resource": [],
 "acai": [
 {
-"id": "person:Mordecai.2",
-"type": "person",
+"id": "group:Jews",
+"type": "group",
 "confidence": 0.375,
 "match_method": "canonical",
-"preferred_label": "मोर्दकै"
+"preferred_label": "यहूदी"
 },
 {
 "id": "person:Ahasuerus",
@@ -3344,11 +3344,11 @@
 "preferred_label": "क्षयर्ष"
 },
 {
-"id": "group:Jews",
-"type": "group",
+"id": "person:Mordecai.2",
+"type": "person",
 "confidence": 0.375,
 "match_method": "canonical",
-"preferred_label": "यहूदी"
+"preferred_label": "मोर्दकै"
 },
 {
 "id": "realia:Scroll",
@@ -3389,6 +3389,13 @@
 "preferred_label": "हम्मदाता"
 },
 {
+"id": "group:Jews",
+"type": "group",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "यहूदी"
+},
+{
 "id": "person:Haman",
 "type": "person",
 "confidence": 0.6,
@@ -3396,18 +3403,11 @@
 "preferred_label": "हामान"
 },
 {
-"id": "group:Agag",
-"type": "group",
+"id": "person:Agag.2",
+"type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "अगागी"
-},
-{
-"id": "group:Jews",
-"type": "group",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "यहूदी"
+"preferred_label": "अगाग"
 },
 {
 "id": "keyterm:Lot",
@@ -3417,11 +3417,11 @@
 "preferred_label": "चिट्ठी"
 },
 {
-"id": "person:Agag.2",
-"type": "person",
+"id": "group:Agag",
+"type": "group",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "अगाग"
+"preferred_label": "अगागी"
 },
 {
 "id": "realia:Lot",
@@ -3524,18 +3524,18 @@
 "preferred_label": "फारस"
 },
 {
-"id": "person:Mordecai.2",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "मोर्दकै"
-},
-{
 "id": "place:Media",
 "type": "place",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "मादै"
+},
+{
+"id": "person:Mordecai.2",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "मोर्दकै"
 }
 ]
 }
@@ -3562,18 +3562,11 @@
 "resource": [],
 "acai": [
 {
-"id": "person:Mordecai.2",
-"type": "person",
+"id": "group:Jews",
+"type": "group",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "मोर्दकै"
-},
-{
-"id": "person:Ahasuerus",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "क्षयर्ष"
+"preferred_label": "यहूदी"
 },
 {
 "id": "keyterm:IntactState",
@@ -3583,11 +3576,18 @@
 "preferred_label": "शान्ति"
 },
 {
-"id": "group:Jews",
-"type": "group",
+"id": "person:Ahasuerus",
+"type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "यहूदी"
+"preferred_label": "क्षयर्ष"
+},
+{
+"id": "person:Mordecai.2",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "मोर्दकै"
 }
 ]
 }
@@ -3614,18 +3614,11 @@
 "resource": [],
 "acai": [
 {
-"id": "person:Mordecai.2",
-"type": "person",
+"id": "group:Jews",
+"type": "group",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "मोर्दकै"
-},
-{
-"id": "person:Ahasuerus",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "क्षयर्ष"
+"preferred_label": "यहूदी"
 },
 {
 "id": "keyterm:IntactState",
@@ -3635,11 +3628,18 @@
 "preferred_label": "शान्ति"
 },
 {
-"id": "group:Jews",
-"type": "group",
+"id": "person:Ahasuerus",
+"type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "यहूदी"
+"preferred_label": "क्षयर्ष"
+},
+{
+"id": "person:Mordecai.2",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "मोर्दकै"
 }
 ]
 }

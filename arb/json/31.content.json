@@ -28,18 +28,18 @@
 "preferred_label": "عُوبَدْيَا"
 },
 {
-"id": "place:Edom",
-"type": "place",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "أَدُوم"
-},
-{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "الرَّبّ"
+},
+{
+"id": "place:Edom",
+"type": "place",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "أَدُوم"
 }
 ]
 }
@@ -172,18 +172,18 @@
 "resource": [],
 "acai": [
 {
-"id": "keyterm:Lot",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "قرعة"
-},
-{
 "id": "place:Jerusalem",
 "type": "place",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "أُورُشَلِيم"
+},
+{
+"id": "keyterm:Lot",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "قرعة"
 }
 ]
 }
@@ -302,6 +302,13 @@
 "resource": [],
 "acai": [
 {
+"id": "place:Jerusalem",
+"type": "place",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "أُورُشَلِيم"
+},
+{
 "id": "person:Israel",
 "type": "person",
 "confidence": 0.6,
@@ -314,13 +321,6 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "يَجْرُدُ مِنْ مِلْكِهِ"
-},
-{
-"id": "place:Jerusalem",
-"type": "place",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "أُورُشَلِيم"
 }
 ]
 }
@@ -354,11 +354,11 @@
 "preferred_label": "أَدُوم"
 },
 {
-"id": "deity:Lord",
-"type": "deity",
+"id": "person:Joseph.10",
+"type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "الرَّبّ"
+"preferred_label": "يُوسُف"
 },
 {
 "id": "person:Israel",
@@ -368,18 +368,18 @@
 "preferred_label": "إِسْرَائِيل"
 },
 {
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "الرَّبّ"
+},
+{
 "id": "group:Edom",
 "type": "group",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "أدُومِيُّون"
-},
-{
-"id": "person:Joseph.10",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "يُوسُف"
 }
 ]
 }
@@ -406,13 +406,6 @@
 "resource": [],
 "acai": [
 {
-"id": "place:Samaria",
-"type": "place",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "السامرة"
-},
-{
 "id": "group:Benjamin",
 "type": "group",
 "confidence": 0.6,
@@ -420,18 +413,11 @@
 "preferred_label": "سِبْط بَنْيَامِينَ"
 },
 {
-"id": "place:Negeb",
+"id": "place:EsauMount",
 "type": "place",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "ٱلْجَنوبُ"
-},
-{
-"id": "place:Gilead",
-"type": "place",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "جِلْعَادُ"
+"preferred_label": "جَبَلُ عِيسُو"
 },
 {
 "id": "place:Philistine",
@@ -448,18 +434,18 @@
 "preferred_label": "ٱلسَّهْل"
 },
 {
-"id": "place:EsauMount",
+"id": "place:Gilead",
 "type": "place",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "جَبَلُ عِيسُو"
+"preferred_label": "جِلْعَادُ"
 },
 {
-"id": "group:Philistine",
-"type": "group",
+"id": "place:Negeb",
+"type": "place",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "الفلسطينيون"
+"preferred_label": "ٱلْجَنوبُ"
 },
 {
 "id": "person:Ephraim",
@@ -469,11 +455,25 @@
 "preferred_label": "أَفْرَايِم"
 },
 {
-"id": "keyterm:Dispossess",
-"type": "keyterm",
+"id": "group:Ephraim",
+"type": "group",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "يَجْرُدُ مِنْ مِلْكِهِ"
+"preferred_label": "سبط أفرايم"
+},
+{
+"id": "group:Philistine",
+"type": "group",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "الفلسطينيون"
+},
+{
+"id": "place:Samaria",
+"type": "place",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "السامرة"
 },
 {
 "id": "person:Benjamin",
@@ -483,11 +483,11 @@
 "preferred_label": "بَنْيَامِين"
 },
 {
-"id": "group:Ephraim",
-"type": "group",
+"id": "keyterm:Dispossess",
+"type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "سبط أفرايم"
+"preferred_label": "يَجْرُدُ مِنْ مِلْكِهِ"
 }
 ]
 }
@@ -514,18 +514,18 @@
 "resource": [],
 "acai": [
 {
-"id": "place:EsauMount",
-"type": "place",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "جَبَلُ عِيسُو"
-},
-{
 "id": "place:Jerusalem",
 "type": "place",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "أُورُشَلِيم"
+},
+{
+"id": "place:EsauMount",
+"type": "place",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "جَبَلُ عِيسُو"
 },
 {
 "id": "deity:Lord",
