@@ -66,18 +66,18 @@
 "resource": [],
 "acai": [
 {
-"id": "person:Joseph.4",
-"type": "person",
-"confidence": 0.8,
-"match_method": "canonical",
-"preferred_label": "約瑟"
-},
-{
 "id": "person:Jacob.2",
 "type": "person",
 "confidence": 0.8,
 "match_method": "canonical",
 "preferred_label": "雅各（約瑟的父親）"
+},
+{
+"id": "person:Joseph.4",
+"type": "person",
+"confidence": 0.8,
+"match_method": "canonical",
+"preferred_label": "約瑟"
 },
 {
 "id": "person:Mary",
@@ -132,18 +132,18 @@
 "preferred_label": "耶穌"
 },
 {
-"id": "person:Joseph.4",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "約瑟"
-},
-{
 "id": "keyterm:Engaged",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "訂婚（許配）"
+},
+{
+"id": "person:Joseph.4",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "約瑟"
 },
 {
 "id": "deity:HolySpirit",
@@ -253,20 +253,6 @@
 "resource": [],
 "acai": [
 {
-"id": "person:Joseph.4",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "約瑟"
-},
-{
-"id": "person:Mary",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "馬利亞（耶穌的母親）"
-},
-{
 "id": "keyterm:Fear",
 "type": "keyterm",
 "confidence": 0.6,
@@ -281,6 +267,27 @@
 "preferred_label": "大衛"
 },
 {
+"id": "person:Mary",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "馬利亞（耶穌的母親）"
+},
+{
+"id": "person:Joseph.4",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "約瑟"
+},
+{
+"id": "deity:HolySpirit",
+"type": "deity",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "聖靈"
+},
+{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.6,
@@ -293,13 +300,6 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "天使"
-},
-{
-"id": "deity:HolySpirit",
-"type": "deity",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "聖靈"
 }
 ]
 }
@@ -340,18 +340,18 @@
 "preferred_label": "耶穌"
 },
 {
-"id": "keyterm:Salvation",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "拯救"
-},
-{
 "id": "keyterm:Sin",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "犯罪"
+},
+{
+"id": "keyterm:Salvation",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "拯救"
 }
 ]
 }
@@ -475,13 +475,6 @@
 "preferred_label": "希律"
 },
 {
-"id": "place:Jerusalem",
-"type": "place",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "耶路撒冷"
-},
-{
 "id": "place:Judea",
 "type": "place",
 "confidence": 0.6,
@@ -494,6 +487,13 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "耶穌"
+},
+{
+"id": "place:Jerusalem",
+"type": "place",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "耶路撒冷"
 }
 ]
 }
@@ -641,18 +641,25 @@
 "preferred_label": "伯利恆（猶大）"
 },
 {
+"id": "person:Israel",
+"type": "person",
+"confidence": 0.375,
+"match_method": "canonical",
+"preferred_label": "以色列"
+},
+{
+"id": "place:Judea",
+"type": "place",
+"confidence": 0.375,
+"match_method": "canonical",
+"preferred_label": "猶太"
+},
+{
 "id": "group:ReligiousOfficials",
 "type": "group",
 "confidence": 0.375,
 "match_method": "canonical",
 "preferred_label": "宗教官員"
-},
-{
-"id": "person:GenericPriest",
-"type": "person",
-"confidence": 0.375,
-"match_method": "canonical",
-"preferred_label": "某祭司"
 },
 {
 "id": "person:Judah.4",
@@ -669,25 +676,11 @@
 "preferred_label": "祭司們"
 },
 {
-"id": "person:Israel",
+"id": "person:GenericPriest",
 "type": "person",
 "confidence": 0.375,
 "match_method": "canonical",
-"preferred_label": "以色列"
-},
-{
-"id": "place:Judea",
-"type": "place",
-"confidence": 0.375,
-"match_method": "canonical",
-"preferred_label": "猶太"
-},
-{
-"id": "fauna:Flock",
-"type": "fauna",
-"confidence": 0.315,
-"match_method": "canonical",
-"preferred_label": "羊群"
+"preferred_label": "某祭司"
 },
 {
 "id": "fauna:Goat",
@@ -695,6 +688,13 @@
 "confidence": 0.315,
 "match_method": "canonical",
 "preferred_label": "山羊"
+},
+{
+"id": "fauna:Flock",
+"type": "fauna",
+"confidence": 0.315,
+"match_method": "canonical",
+"preferred_label": "羊群"
 }
 ]
 }
@@ -751,18 +751,18 @@
 "preferred_label": "俯伏敬拜"
 },
 {
+"id": "realia:Myrrh",
+"type": "realia",
+"confidence": 0.74,
+"match_method": "canonical",
+"preferred_label": "沒藥"
+},
+{
 "id": "realia:MoneyBox",
 "type": "realia",
 "confidence": 0.74,
 "match_method": "canonical",
 "preferred_label": "錢箱"
-},
-{
-"id": "flora:Myrrh",
-"type": "flora",
-"confidence": 0.74,
-"match_method": "canonical",
-"preferred_label": "沒藥"
 },
 {
 "id": "flora:Frankincense",
@@ -772,8 +772,8 @@
 "preferred_label": "乳香"
 },
 {
-"id": "realia:Myrrh",
-"type": "realia",
+"id": "flora:Myrrh",
+"type": "flora",
 "confidence": 0.74,
 "match_method": "canonical",
 "preferred_label": "沒藥"
@@ -838,18 +838,18 @@
 "preferred_label": "俯伏敬拜"
 },
 {
+"id": "realia:Myrrh",
+"type": "realia",
+"confidence": 0.74,
+"match_method": "canonical",
+"preferred_label": "沒藥"
+},
+{
 "id": "realia:MoneyBox",
 "type": "realia",
 "confidence": 0.74,
 "match_method": "canonical",
 "preferred_label": "錢箱"
-},
-{
-"id": "flora:Myrrh",
-"type": "flora",
-"confidence": 0.74,
-"match_method": "canonical",
-"preferred_label": "沒藥"
 },
 {
 "id": "flora:Frankincense",
@@ -859,8 +859,8 @@
 "preferred_label": "乳香"
 },
 {
-"id": "realia:Myrrh",
-"type": "realia",
+"id": "flora:Myrrh",
+"type": "flora",
 "confidence": 0.74,
 "match_method": "canonical",
 "preferred_label": "沒藥"
@@ -949,18 +949,18 @@
 "resource": [],
 "acai": [
 {
-"id": "place:Egypt",
-"type": "place",
-"confidence": 0.8,
-"match_method": "canonical",
-"preferred_label": "埃及"
-},
-{
 "id": "person:Joseph.4",
 "type": "person",
 "confidence": 0.8,
 "match_method": "canonical",
 "preferred_label": "約瑟"
+},
+{
+"id": "place:Egypt",
+"type": "place",
+"confidence": 0.8,
+"match_method": "canonical",
+"preferred_label": "埃及"
 },
 {
 "id": "person:Herod",
@@ -1008,11 +1008,11 @@
 "resource": [],
 "acai": [
 {
-"id": "keyterm:Happen",
-"type": "keyterm",
+"id": "place:Egypt",
+"type": "place",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "使之成就"
+"preferred_label": "埃及"
 },
 {
 "id": "deity:Lord",
@@ -1022,11 +1022,11 @@
 "preferred_label": "耶和華"
 },
 {
-"id": "place:Egypt",
-"type": "place",
+"id": "keyterm:Happen",
+"type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "埃及"
+"preferred_label": "使之成就"
 },
 {
 "id": "person:Herod",
@@ -1098,18 +1098,11 @@
 "resource": [],
 "acai": [
 {
-"id": "place:Egypt",
-"type": "place",
-"confidence": 0.375,
-"match_method": "canonical",
-"preferred_label": "埃及"
-},
-{
-"id": "person:Joseph.4",
+"id": "person:Israel",
 "type": "person",
 "confidence": 0.375,
 "match_method": "canonical",
-"preferred_label": "約瑟"
+"preferred_label": "以色列"
 },
 {
 "id": "person:Herod",
@@ -1119,11 +1112,25 @@
 "preferred_label": "希律"
 },
 {
-"id": "person:Israel",
+"id": "person:Joseph.4",
 "type": "person",
 "confidence": 0.375,
 "match_method": "canonical",
-"preferred_label": "以色列"
+"preferred_label": "約瑟"
+},
+{
+"id": "place:Egypt",
+"type": "place",
+"confidence": 0.375,
+"match_method": "canonical",
+"preferred_label": "埃及"
+},
+{
+"id": "keyterm:Life",
+"type": "keyterm",
+"confidence": 0.375,
+"match_method": "canonical",
+"preferred_label": "生命"
 },
 {
 "id": "deity:Lord",
@@ -1138,13 +1145,6 @@
 "confidence": 0.375,
 "match_method": "canonical",
 "preferred_label": "天使"
-},
-{
-"id": "keyterm:Life",
-"type": "keyterm",
-"confidence": 0.375,
-"match_method": "canonical",
-"preferred_label": "生命"
 }
 ]
 }
@@ -1185,18 +1185,11 @@
 "preferred_label": "懼怕"
 },
 {
-"id": "keyterm:Happen",
-"type": "keyterm",
+"id": "place:Judea",
+"type": "place",
 "confidence": 0.375,
 "match_method": "canonical",
-"preferred_label": "使之成就"
-},
-{
-"id": "person:Herod",
-"type": "person",
-"confidence": 0.375,
-"match_method": "canonical",
-"preferred_label": "希律"
+"preferred_label": "猶太"
 },
 {
 "id": "place:Galilee",
@@ -1206,11 +1199,18 @@
 "preferred_label": "加利利"
 },
 {
-"id": "place:Judea",
-"type": "place",
+"id": "person:Herod",
+"type": "person",
 "confidence": 0.375,
 "match_method": "canonical",
-"preferred_label": "猶太"
+"preferred_label": "希律"
+},
+{
+"id": "keyterm:Happen",
+"type": "keyterm",
+"confidence": 0.375,
+"match_method": "canonical",
+"preferred_label": "使之成就"
 },
 {
 "id": "place:Nazareth",
@@ -1372,6 +1372,13 @@
 "resource": [],
 "acai": [
 {
+"id": "keyterm:Sin",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "犯罪"
+},
+{
 "id": "place:Jordan",
 "type": "place",
 "confidence": 0.6,
@@ -1384,13 +1391,6 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "洗禮"
-},
-{
-"id": "keyterm:Sin",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "犯罪"
 }
 ]
 }
@@ -1448,18 +1448,18 @@
 "resource": [],
 "acai": [
 {
-"id": "person:Abraham",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "亞伯拉罕"
-},
-{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "耶和華"
+},
+{
+"id": "person:Abraham",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "亞伯拉罕"
 }
 ]
 }
@@ -1531,18 +1531,18 @@
 "preferred_label": "悔改"
 },
 {
-"id": "keyterm:Baptism",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "洗禮"
-},
-{
 "id": "deity:HolySpirit",
 "type": "deity",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "聖靈"
+},
+{
+"id": "keyterm:Baptism",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "洗禮"
 }
 ]
 }
@@ -1569,13 +1569,6 @@
 "resource": [],
 "acai": [
 {
-"id": "keyterm:Just",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "顯為公義／行事公正"
-},
-{
 "id": "keyterm:Happen",
 "type": "keyterm",
 "confidence": 0.6,
@@ -1588,6 +1581,13 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "耶穌"
+},
+{
+"id": "keyterm:Just",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "顯為公義／行事公正"
 }
 ]
 }
@@ -1628,13 +1628,6 @@
 "preferred_label": "鴿子"
 },
 {
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "耶和華"
-},
-{
 "id": "keyterm:Heaven",
 "type": "keyterm",
 "confidence": 0.6,
@@ -1642,18 +1635,25 @@
 "preferred_label": "天"
 },
 {
-"id": "person:Jesus.2",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "耶穌"
-},
-{
 "id": "deity:HolySpirit",
 "type": "deity",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "聖靈"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "耶和華"
+},
+{
+"id": "person:Jesus.2",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "耶穌"
 }
 ]
 }
@@ -1680,18 +1680,18 @@
 "resource": [],
 "acai": [
 {
-"id": "keyterm:Heaven",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "天"
-},
-{
 "id": "keyterm:Beloved",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "所愛的"
+},
+{
+"id": "keyterm:Heaven",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "天"
 }
 ]
 }
@@ -1832,18 +1832,18 @@
 "preferred_label": "話語"
 },
 {
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "耶和華"
-},
-{
 "id": "keyterm:Life",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "生命"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "耶和華"
 }
 ]
 }
@@ -1884,18 +1884,18 @@
 "preferred_label": "吩咐（發布命令）"
 },
 {
-"id": "deity:Angel",
-"type": "deity",
-"confidence": 0.375,
-"match_method": "canonical",
-"preferred_label": "天使"
-},
-{
 "id": "keyterm:Holy",
 "type": "keyterm",
 "confidence": 0.375,
 "match_method": "canonical",
 "preferred_label": "聖潔"
+},
+{
+"id": "deity:Angel",
+"type": "deity",
+"confidence": 0.375,
+"match_method": "canonical",
+"preferred_label": "天使"
 },
 {
 "id": "realia:Temple",
@@ -1929,6 +1929,13 @@
 "resource": [],
 "acai": [
 {
+"id": "keyterm:PutToTheTest",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "試探"
+},
+{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.6,
@@ -1941,13 +1948,6 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "耶穌"
-},
-{
-"id": "keyterm:PutToTheTest",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "試探"
 }
 ]
 }
@@ -1981,18 +1981,18 @@
 "preferred_label": "榮耀（神的同在）"
 },
 {
-"id": "keyterm:Kingdom",
-"type": "keyterm",
-"confidence": 0.375,
-"match_method": "canonical",
-"preferred_label": "國度"
-},
-{
 "id": "keyterm:Ability",
 "type": "keyterm",
 "confidence": 0.375,
 "match_method": "canonical",
 "preferred_label": "能力（技能）"
+},
+{
+"id": "keyterm:Kingdom",
+"type": "keyterm",
+"confidence": 0.375,
+"match_method": "canonical",
+"preferred_label": "國度"
 },
 {
 "id": "keyterm:BowDown",
@@ -2033,20 +2033,6 @@
 "preferred_label": "俯伏敬拜"
 },
 {
-"id": "keyterm:Priesthood",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "祭司的職分"
-},
-{
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "耶和華"
-},
-{
 "id": "keyterm:Serve",
 "type": "keyterm",
 "confidence": 0.6,
@@ -2054,11 +2040,25 @@
 "preferred_label": "服事"
 },
 {
+"id": "keyterm:Priesthood",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "祭司的職分"
+},
+{
 "id": "deity:Satan",
 "type": "deity",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "撒但"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "耶和華"
 },
 {
 "id": "person:Jesus.2",
@@ -2092,13 +2092,6 @@
 "resource": [],
 "acai": [
 {
-"id": "group:Zebulun",
-"type": "group",
-"confidence": 0.375,
-"match_method": "canonical",
-"preferred_label": "西布倫支派"
-},
-{
 "id": "place:Galilee",
 "type": "place",
 "confidence": 0.375,
@@ -2106,18 +2099,18 @@
 "preferred_label": "加利利"
 },
 {
-"id": "group:Gentile",
-"type": "group",
-"confidence": 0.375,
-"match_method": "canonical",
-"preferred_label": "外邦人"
-},
-{
 "id": "person:Naphtali",
 "type": "person",
 "confidence": 0.375,
 "match_method": "canonical",
 "preferred_label": "拿弗他利"
+},
+{
+"id": "group:Zebulun",
+"type": "group",
+"confidence": 0.375,
+"match_method": "canonical",
+"preferred_label": "西布倫支派"
 },
 {
 "id": "place:Jordan",
@@ -2132,6 +2125,13 @@
 "confidence": 0.375,
 "match_method": "canonical",
 "preferred_label": "西布倫"
+},
+{
+"id": "group:Gentile",
+"type": "group",
+"confidence": 0.375,
+"match_method": "canonical",
+"preferred_label": "外邦人"
 }
 ]
 }
@@ -2172,18 +2172,18 @@
 "preferred_label": "宣告"
 },
 {
-"id": "keyterm:Kingdom",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "國度"
-},
-{
 "id": "keyterm:Heaven",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "天"
+},
+{
+"id": "keyterm:Kingdom",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "國度"
 },
 {
 "id": "person:Jesus.2",
@@ -2217,18 +2217,18 @@
 "resource": [],
 "acai": [
 {
-"id": "place:GalileeSea",
-"type": "place",
-"confidence": 0.8,
-"match_method": "canonical",
-"preferred_label": "加利利海"
-},
-{
 "id": "person:Andrew",
 "type": "person",
 "confidence": 0.8,
 "match_method": "canonical",
 "preferred_label": "安得烈"
+},
+{
+"id": "place:GalileeSea",
+"type": "place",
+"confidence": 0.8,
+"match_method": "canonical",
+"preferred_label": "加利利海"
 },
 {
 "id": "person:Peter",
@@ -2292,13 +2292,6 @@
 "resource": [],
 "acai": [
 {
-"id": "person:Zebedee",
-"type": "person",
-"confidence": 0.8,
-"match_method": "canonical",
-"preferred_label": "西庇太"
-},
-{
 "id": "person:John.2",
 "type": "person",
 "confidence": 0.8,
@@ -2313,11 +2306,11 @@
 "preferred_label": "雅各"
 },
 {
-"id": "realia:Fishnet",
-"type": "realia",
-"confidence": 0.54,
+"id": "person:Zebedee",
+"type": "person",
+"confidence": 0.8,
 "match_method": "canonical",
-"preferred_label": "漁網"
+"preferred_label": "西庇太"
 },
 {
 "id": "realia:Ship",
@@ -2332,6 +2325,13 @@
 "confidence": 0.54,
 "match_method": "canonical",
 "preferred_label": "撒網"
+},
+{
+"id": "realia:Fishnet",
+"type": "realia",
+"confidence": 0.54,
+"match_method": "canonical",
+"preferred_label": "漁網"
 }
 ]
 }
@@ -2379,6 +2379,13 @@
 "preferred_label": "會堂"
 },
 {
+"id": "keyterm:Proclaim",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "宣告"
+},
+{
 "id": "keyterm:Kingdom",
 "type": "keyterm",
 "confidence": 0.6,
@@ -2391,13 +2398,6 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "服事"
-},
-{
-"id": "keyterm:Proclaim",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "宣告"
 }
 ]
 }
@@ -2469,11 +2469,11 @@
 "preferred_label": "低加坡里"
 },
 {
-"id": "place:Jerusalem",
+"id": "place:Judea",
 "type": "place",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "耶路撒冷"
+"preferred_label": "猶太"
 },
 {
 "id": "place:Galilee",
@@ -2483,18 +2483,18 @@
 "preferred_label": "加利利"
 },
 {
-"id": "place:Judea",
-"type": "place",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "猶太"
-},
-{
 "id": "place:Jordan",
 "type": "place",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "約旦河"
+},
+{
+"id": "place:Jerusalem",
+"type": "place",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "耶路撒冷"
 }
 ]
 }
@@ -2528,18 +2528,18 @@
 "preferred_label": "有福的"
 },
 {
-"id": "keyterm:Heaven",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "天"
-},
-{
 "id": "keyterm:Kingdom",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "國度"
+},
+{
+"id": "keyterm:Heaven",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "天"
 },
 {
 "id": "keyterm:Spirit.2",
@@ -2573,11 +2573,11 @@
 "resource": [],
 "acai": [
 {
-"id": "keyterm:Happy",
+"id": "keyterm:AskFor",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "有福的"
+"preferred_label": "求（懇求）"
 },
 {
 "id": "keyterm:Encourage",
@@ -2587,11 +2587,11 @@
 "preferred_label": "勉勵"
 },
 {
-"id": "keyterm:AskFor",
+"id": "keyterm:Happy",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "求（懇求）"
+"preferred_label": "有福的"
 }
 ]
 }
@@ -2732,18 +2732,18 @@
 "preferred_label": "天"
 },
 {
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.375,
-"match_method": "canonical",
-"preferred_label": "耶和華"
-},
-{
 "id": "keyterm:Glory",
 "type": "keyterm",
 "confidence": 0.375,
 "match_method": "canonical",
 "preferred_label": "榮耀（神的同在）"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.375,
+"match_method": "canonical",
+"preferred_label": "耶和華"
 },
 {
 "id": "realia:Lampstand.2",
@@ -2822,18 +2822,18 @@
 "preferred_label": "誡命"
 },
 {
-"id": "keyterm:Heaven",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "天"
-},
-{
 "id": "keyterm:Kingdom",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "國度"
+},
+{
+"id": "keyterm:Heaven",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "天"
 }
 ]
 }
@@ -3026,6 +3026,13 @@
 "preferred_label": "地獄"
 },
 {
+"id": "keyterm:Body.3",
+"type": "keyterm",
+"confidence": 0.65,
+"match_method": "canonical",
+"preferred_label": "身體（實體）"
+},
+{
 "id": "keyterm:CauseToStumble",
 "type": "keyterm",
 "confidence": 0.65,
@@ -3038,13 +3045,6 @@
 "confidence": 0.65,
 "match_method": "canonical",
 "preferred_label": "地獄"
-},
-{
-"id": "keyterm:Body.3",
-"type": "keyterm",
-"confidence": 0.65,
-"match_method": "canonical",
-"preferred_label": "身體（實體）"
 }
 ]
 }
@@ -3217,18 +3217,18 @@
 "resource": [],
 "acai": [
 {
-"id": "keyterm:TaxCollector",
-"type": "keyterm",
-"confidence": 0.375,
-"match_method": "canonical",
-"preferred_label": "稅吏"
-},
-{
 "id": "keyterm:Love",
 "type": "keyterm",
 "confidence": 0.375,
 "match_method": "canonical",
 "preferred_label": "愛"
+},
+{
+"id": "keyterm:TaxCollector",
+"type": "keyterm",
+"confidence": 0.375,
+"match_method": "canonical",
+"preferred_label": "稅吏"
 }
 ]
 }
@@ -3255,18 +3255,18 @@
 "resource": [],
 "acai": [
 {
-"id": "keyterm:Glory",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "榮耀（神的同在）"
-},
-{
 "id": "keyterm:Surely",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "實在！"
+},
+{
+"id": "keyterm:Glory",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "榮耀（神的同在）"
 },
 {
 "id": "realia:Trumpet",
@@ -3338,6 +3338,13 @@
 "resource": [],
 "acai": [
 {
+"id": "keyterm:Pray",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "禱告"
+},
+{
 "id": "keyterm:Surely",
 "type": "keyterm",
 "confidence": 0.6,
@@ -3350,13 +3357,6 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "友誼"
-},
-{
-"id": "keyterm:Pray",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "禱告"
 },
 {
 "id": "realia:Synagogue",
@@ -3449,18 +3449,18 @@
 "resource": [],
 "acai": [
 {
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.375,
-"match_method": "canonical",
-"preferred_label": "耶和華"
-},
-{
 "id": "keyterm:Pray",
 "type": "keyterm",
 "confidence": 0.375,
 "match_method": "canonical",
 "preferred_label": "禱告"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.375,
+"match_method": "canonical",
+"preferred_label": "耶和華"
 }
 ]
 }
@@ -3570,18 +3570,18 @@
 "preferred_label": "禁食"
 },
 {
-"id": "keyterm:Surely",
-"type": "keyterm",
-"confidence": 0.3,
-"match_method": "canonical",
-"preferred_label": "實在！"
-},
-{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.3,
 "match_method": "canonical",
 "preferred_label": "耶和華"
+},
+{
+"id": "keyterm:Surely",
+"type": "keyterm",
+"confidence": 0.3,
+"match_method": "canonical",
+"preferred_label": "實在！"
 },
 {
 "id": "keyterm:Anointed",
@@ -3684,6 +3684,13 @@
 "resource": [],
 "acai": [
 {
+"id": "keyterm:Love",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "愛"
+},
+{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.6,
@@ -3696,13 +3703,6 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "作奴僕"
-},
-{
-"id": "keyterm:Love",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "愛"
 }
 ]
 }
@@ -3736,20 +3736,6 @@
 "preferred_label": "衣服"
 },
 {
-"id": "keyterm:Heaven",
-"type": "keyterm",
-"confidence": 0.375,
-"match_method": "canonical",
-"preferred_label": "天"
-},
-{
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.375,
-"match_method": "canonical",
-"preferred_label": "耶和華"
-},
-{
 "id": "keyterm:Body.3",
 "type": "keyterm",
 "confidence": 0.375,
@@ -3764,11 +3750,25 @@
 "preferred_label": "天上的"
 },
 {
+"id": "keyterm:Heaven",
+"type": "keyterm",
+"confidence": 0.375,
+"match_method": "canonical",
+"preferred_label": "天"
+},
+{
 "id": "keyterm:Life",
 "type": "keyterm",
 "confidence": 0.375,
 "match_method": "canonical",
 "preferred_label": "生命"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.375,
+"match_method": "canonical",
+"preferred_label": "耶和華"
 },
 {
 "id": "realia:Barn",
@@ -3833,18 +3833,18 @@
 "resource": [],
 "acai": [
 {
-"id": "keyterm:Just",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "顯為公義／行事公正"
-},
-{
 "id": "keyterm:Kingdom",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "國度"
+},
+{
+"id": "keyterm:Just",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "顯為公義／行事公正"
 }
 ]
 }
@@ -3909,11 +3909,11 @@
 "preferred_label": "聖潔"
 },
 {
-"id": "fauna:Pig",
+"id": "fauna:Dog",
 "type": "fauna",
 "confidence": 0.54,
 "match_method": "canonical",
-"preferred_label": "豬"
+"preferred_label": "狗"
 },
 {
 "id": "fauna:Jackal",
@@ -3923,11 +3923,11 @@
 "preferred_label": "豺狗"
 },
 {
-"id": "fauna:Dog",
+"id": "fauna:Pig",
 "type": "fauna",
 "confidence": 0.54,
 "match_method": "canonical",
-"preferred_label": "狗"
+"preferred_label": "豬"
 }
 ]
 }
@@ -3977,18 +3977,18 @@
 "resource": [],
 "acai": [
 {
-"id": "keyterm:Heaven",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "天"
-},
-{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "耶和華"
+},
+{
+"id": "keyterm:Heaven",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "天"
 }
 ]
 }
@@ -4122,13 +4122,6 @@
 "resource": [],
 "acai": [
 {
-"id": "flora:Thistle",
-"type": "flora",
-"confidence": 0.315,
-"match_method": "canonical",
-"preferred_label": "蒺藜"
-},
-{
 "id": "flora:Boxthorn",
 "type": "flora",
 "confidence": 0.315,
@@ -4136,11 +4129,11 @@
 "preferred_label": "黑刺李"
 },
 {
-"id": "flora:Acacia",
+"id": "flora:Thistle",
 "type": "flora",
 "confidence": 0.315,
 "match_method": "canonical",
-"preferred_label": "皂莢木"
+"preferred_label": "蒺藜"
 },
 {
 "id": "flora:Brier",
@@ -4150,18 +4143,32 @@
 "preferred_label": "蒺藜"
 },
 {
-"id": "flora:Fig",
-"type": "flora",
-"confidence": 0.315,
-"match_method": "canonical",
-"preferred_label": "無花果"
-},
-{
 "id": "fauna:Wolf",
 "type": "fauna",
 "confidence": 0.315,
 "match_method": "canonical",
 "preferred_label": "豺狼"
+},
+{
+"id": "flora:Acacia",
+"type": "flora",
+"confidence": 0.315,
+"match_method": "canonical",
+"preferred_label": "皂莢木"
+},
+{
+"id": "fauna:Lamb",
+"type": "fauna",
+"confidence": 0.315,
+"match_method": "canonical",
+"preferred_label": "綿羊"
+},
+{
+"id": "flora:Fig",
+"type": "flora",
+"confidence": 0.315,
+"match_method": "canonical",
+"preferred_label": "無花果"
 },
 {
 "id": "flora:Vine",
@@ -4176,13 +4183,6 @@
 "confidence": 0.315,
 "match_method": "canonical",
 "preferred_label": "衣服"
-},
-{
-"id": "fauna:Lamb",
-"type": "fauna",
-"confidence": 0.315,
-"match_method": "canonical",
-"preferred_label": "綿羊"
 }
 ]
 }
@@ -4209,18 +4209,18 @@
 "resource": [],
 "acai": [
 {
-"id": "keyterm:Heaven",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "天"
-},
-{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "耶和華"
+},
+{
+"id": "person:Jesus.2",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "耶穌"
 },
 {
 "id": "keyterm:Kingdom",
@@ -4230,11 +4230,11 @@
 "preferred_label": "國度"
 },
 {
-"id": "person:Jesus.2",
-"type": "person",
+"id": "keyterm:Heaven",
+"type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "耶穌"
+"preferred_label": "天"
 }
 ]
 }
@@ -4268,13 +4268,6 @@
 "preferred_label": "不法的（不遵行）"
 },
 {
-"id": "keyterm:Speak",
-"type": "keyterm",
-"confidence": 0.375,
-"match_method": "canonical",
-"preferred_label": "說預言"
-},
-{
 "id": "keyterm:Ability",
 "type": "keyterm",
 "confidence": 0.375,
@@ -4282,11 +4275,11 @@
 "preferred_label": "能力（技能）"
 },
 {
-"id": "deity:Demons",
-"type": "deity",
+"id": "keyterm:Speak",
+"type": "keyterm",
 "confidence": 0.375,
 "match_method": "canonical",
-"preferred_label": "鬼魔（邪靈）"
+"preferred_label": "說預言"
 },
 {
 "id": "keyterm:Name",
@@ -4294,6 +4287,13 @@
 "confidence": 0.375,
 "match_method": "canonical",
 "preferred_label": "名"
+},
+{
+"id": "deity:Demons",
+"type": "deity",
+"confidence": 0.375,
+"match_method": "canonical",
+"preferred_label": "鬼魔（邪靈）"
 },
 {
 "id": "person:Jesus.2",
@@ -4427,20 +4427,6 @@
 "resource": [],
 "acai": [
 {
-"id": "keyterm:BearWitness",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "作見證"
-},
-{
-"id": "person:Moses",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "摩西"
-},
-{
 "id": "keyterm:Offering",
 "type": "keyterm",
 "confidence": 0.6,
@@ -4448,11 +4434,25 @@
 "preferred_label": "供物"
 },
 {
+"id": "keyterm:BearWitness",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "作見證"
+},
+{
 "id": "person:Jesus.2",
 "type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "耶穌"
+},
+{
+"id": "person:Moses",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "摩西"
 }
 ]
 }
@@ -4607,6 +4607,27 @@
 "resource": [],
 "acai": [
 {
+"id": "person:Israel",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "以色列"
+},
+{
+"id": "keyterm:Heaven",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "天"
+},
+{
+"id": "person:Abraham",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "亞伯拉罕"
+},
+{
 "id": "person:Isaac",
 "type": "person",
 "confidence": 0.6,
@@ -4619,27 +4640,6 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "國度"
-},
-{
-"id": "keyterm:Heaven",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "天"
-},
-{
-"id": "person:Israel",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "以色列"
-},
-{
-"id": "person:Abraham",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "亞伯拉罕"
 }
 ]
 }
@@ -4666,18 +4666,18 @@
 "resource": [],
 "acai": [
 {
-"id": "keyterm:OuterDarkness",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "外邊的黑暗"
-},
-{
 "id": "keyterm:Kingdom",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "國度"
+},
+{
+"id": "keyterm:OuterDarkness",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "外邊的黑暗"
 }
 ]
 }
@@ -4704,11 +4704,11 @@
 "resource": [],
 "acai": [
 {
-"id": "keyterm:Serve",
-"type": "keyterm",
+"id": "person:Jesus.2",
+"type": "person",
 "confidence": 0.375,
 "match_method": "canonical",
-"preferred_label": "服事"
+"preferred_label": "耶穌"
 },
 {
 "id": "person:Peter",
@@ -4718,11 +4718,11 @@
 "preferred_label": "彼得"
 },
 {
-"id": "person:Jesus.2",
-"type": "person",
+"id": "keyterm:Serve",
+"type": "keyterm",
 "confidence": 0.375,
 "match_method": "canonical",
-"preferred_label": "耶穌"
+"preferred_label": "服事"
 },
 {
 "id": "realia:House",
@@ -4756,18 +4756,18 @@
 "resource": [],
 "acai": [
 {
-"id": "person:Isaiah",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "以賽亞"
-},
-{
 "id": "keyterm:Happen",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "使之成就"
+},
+{
+"id": "person:Isaiah",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "以賽亞"
 }
 ]
 }
@@ -4915,18 +4915,18 @@
 "resource": [],
 "acai": [
 {
-"id": "keyterm:Command",
-"type": "keyterm",
-"confidence": 0.8,
-"match_method": "canonical",
-"preferred_label": "吩咐（發布命令）"
-},
-{
 "id": "keyterm:HavingLittleFaith",
 "type": "keyterm",
 "confidence": 0.8,
 "match_method": "canonical",
 "preferred_label": "小信"
+},
+{
+"id": "keyterm:Command",
+"type": "keyterm",
+"confidence": 0.8,
+"match_method": "canonical",
+"preferred_label": "吩咐（發布命令）"
 }
 ]
 }
@@ -5051,18 +5051,18 @@
 "resource": [],
 "acai": [
 {
-"id": "fauna:Pig",
-"type": "fauna",
-"confidence": 0.54,
-"match_method": "canonical",
-"preferred_label": "豬"
-},
-{
 "id": "fauna:Jackal",
 "type": "fauna",
 "confidence": 0.54,
 "match_method": "canonical",
 "preferred_label": "豺狗"
+},
+{
+"id": "fauna:Pig",
+"type": "fauna",
+"confidence": 0.54,
+"match_method": "canonical",
+"preferred_label": "豬"
 }
 ]
 }
@@ -5134,13 +5134,6 @@
 "preferred_label": "宗教官員"
 },
 {
-"id": "keyterm:Forgive",
-"type": "keyterm",
-"confidence": 0.3,
-"match_method": "canonical",
-"preferred_label": "赦免"
-},
-{
 "id": "keyterm:Heart",
 "type": "keyterm",
 "confidence": 0.3,
@@ -5155,18 +5148,25 @@
 "preferred_label": "犯罪"
 },
 {
-"id": "person:Jesus.2",
-"type": "person",
-"confidence": 0.3,
-"match_method": "canonical",
-"preferred_label": "耶穌"
-},
-{
 "id": "keyterm:Blaspheme",
 "type": "keyterm",
 "confidence": 0.3,
 "match_method": "canonical",
 "preferred_label": "褻瀆"
+},
+{
+"id": "keyterm:Forgive",
+"type": "keyterm",
+"confidence": 0.3,
+"match_method": "canonical",
+"preferred_label": "赦免"
+},
+{
+"id": "person:Jesus.2",
+"type": "person",
+"confidence": 0.3,
+"match_method": "canonical",
+"preferred_label": "耶穌"
 }
 ]
 }
@@ -5207,13 +5207,6 @@
 "preferred_label": "犯罪"
 },
 {
-"id": "keyterm:Authority.2",
-"type": "keyterm",
-"confidence": 0.375,
-"match_method": "canonical",
-"preferred_label": "權柄（控制）"
-},
-{
 "id": "keyterm:Ability",
 "type": "keyterm",
 "confidence": 0.375,
@@ -5221,11 +5214,11 @@
 "preferred_label": "能力（技能）"
 },
 {
-"id": "realia:Temple",
-"type": "realia",
-"confidence": 0.315,
+"id": "keyterm:Authority.2",
+"type": "keyterm",
+"confidence": 0.375,
 "match_method": "canonical",
-"preferred_label": "聖殿"
+"preferred_label": "權柄（控制）"
 },
 {
 "id": "realia:Bed",
@@ -5240,6 +5233,13 @@
 "confidence": 0.315,
 "match_method": "canonical",
 "preferred_label": "房屋"
+},
+{
+"id": "realia:Temple",
+"type": "realia",
+"confidence": 0.315,
+"match_method": "canonical",
+"preferred_label": "聖殿"
 }
 ]
 }
@@ -5266,25 +5266,11 @@
 "resource": [],
 "acai": [
 {
-"id": "keyterm:Authority.2",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "權柄（控制）"
-},
-{
 "id": "keyterm:Fear",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "懼怕"
-},
-{
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "耶和華"
 },
 {
 "id": "keyterm:Ability",
@@ -5299,6 +5285,20 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "榮耀（神的同在）"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "耶和華"
+},
+{
+"id": "keyterm:Authority.2",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "權柄（控制）"
 }
 ]
 }
@@ -5429,18 +5429,18 @@
 "preferred_label": "憐憫（行動）"
 },
 {
-"id": "keyterm:Just",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "顯為公義／行事公正"
-},
-{
 "id": "keyterm:Offering",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "供物"
+},
+{
+"id": "keyterm:Just",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "顯為公義／行事公正"
 }
 ]
 }
@@ -5557,18 +5557,18 @@
 "preferred_label": "繸子"
 },
 {
-"id": "keyterm:Salvation",
-"type": "keyterm",
-"confidence": 0.375,
-"match_method": "canonical",
-"preferred_label": "拯救"
-},
-{
 "id": "keyterm:Bleed",
 "type": "keyterm",
 "confidence": 0.375,
 "match_method": "canonical",
 "preferred_label": "流血"
+},
+{
+"id": "keyterm:Salvation",
+"type": "keyterm",
+"confidence": 0.375,
+"match_method": "canonical",
+"preferred_label": "拯救"
 }
 ]
 }
@@ -5693,6 +5693,13 @@
 "resource": [],
 "acai": [
 {
+"id": "person:Jesus.2",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "耶穌"
+},
+{
 "id": "person:David",
 "type": "person",
 "confidence": 0.6,
@@ -5705,13 +5712,6 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "憐憫（行動）"
-},
-{
-"id": "person:Jesus.2",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "耶穌"
 }
 ]
 }
@@ -5769,18 +5769,18 @@
 "resource": [],
 "acai": [
 {
-"id": "group:Pharisee",
-"type": "group",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "法利賽人"
-},
-{
 "id": "deity:Demons",
 "type": "deity",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "鬼魔（邪靈）"
+},
+{
+"id": "group:Pharisee",
+"type": "group",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "法利賽人"
 }
 ]
 }
@@ -5814,18 +5814,18 @@
 "preferred_label": "慈心"
 },
 {
-"id": "fauna:Flock",
-"type": "fauna",
-"confidence": 0.54,
-"match_method": "canonical",
-"preferred_label": "羊群"
-},
-{
 "id": "fauna:Goat",
 "type": "fauna",
 "confidence": 0.54,
 "match_method": "canonical",
 "preferred_label": "山羊"
+},
+{
+"id": "fauna:Flock",
+"type": "fauna",
+"confidence": 0.54,
+"match_method": "canonical",
+"preferred_label": "羊群"
 },
 {
 "id": "fauna:Lamb",
@@ -5890,18 +5890,18 @@
 "resource": [],
 "acai": [
 {
-"id": "keyterm:Serve",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "服事"
-},
-{
 "id": "keyterm:Disciple",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "作門徒"
+},
+{
+"id": "keyterm:Serve",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "服事"
 },
 {
 "id": "keyterm:Ability",
@@ -5942,6 +5942,13 @@
 "resource": [],
 "acai": [
 {
+"id": "person:Judas.2",
+"type": "person",
+"confidence": 0.8,
+"match_method": "canonical",
+"preferred_label": "猶大"
+},
+{
 "id": "group:Zealot",
 "type": "group",
 "confidence": 0.8,
@@ -5954,13 +5961,6 @@
 "confidence": 0.8,
 "match_method": "canonical",
 "preferred_label": "西門"
-},
-{
-"id": "person:Judas.2",
-"type": "person",
-"confidence": 0.8,
-"match_method": "canonical",
-"preferred_label": "猶大"
 }
 ]
 }
@@ -6032,18 +6032,11 @@
 "preferred_label": "袋子"
 },
 {
-"id": "realia:Staff",
+"id": "realia:Belt",
 "type": "realia",
 "confidence": 0.315,
 "match_method": "canonical",
-"preferred_label": "杖"
-},
-{
-"id": "realia:Tunic.2",
-"type": "realia",
-"confidence": 0.315,
-"match_method": "canonical",
-"preferred_label": "彩衣"
+"preferred_label": "腰帶"
 },
 {
 "id": "realia:Sandal",
@@ -6053,11 +6046,18 @@
 "preferred_label": "草鞋"
 },
 {
-"id": "realia:Belt",
+"id": "realia:Tunic.2",
 "type": "realia",
 "confidence": 0.315,
 "match_method": "canonical",
-"preferred_label": "腰帶"
+"preferred_label": "彩衣"
+},
+{
+"id": "realia:Staff",
+"type": "realia",
+"confidence": 0.315,
+"match_method": "canonical",
+"preferred_label": "杖"
 }
 ]
 }
@@ -6107,25 +6107,18 @@
 "resource": [],
 "acai": [
 {
-"id": "keyterm:CourtCase",
-"type": "keyterm",
-"confidence": 0.375,
-"match_method": "canonical",
-"preferred_label": "訴訟案件"
-},
-{
-"id": "place:Sodom",
-"type": "place",
-"confidence": 0.375,
-"match_method": "canonical",
-"preferred_label": "所多瑪"
-},
-{
 "id": "keyterm:Judgment",
 "type": "keyterm",
 "confidence": 0.375,
 "match_method": "canonical",
 "preferred_label": "審判"
+},
+{
+"id": "keyterm:CourtCase",
+"type": "keyterm",
+"confidence": 0.375,
+"match_method": "canonical",
+"preferred_label": "訴訟案件"
 },
 {
 "id": "keyterm:Surely",
@@ -6140,6 +6133,13 @@
 "confidence": 0.375,
 "match_method": "canonical",
 "preferred_label": "蛾摩拉"
+},
+{
+"id": "place:Sodom",
+"type": "place",
+"confidence": 0.375,
+"match_method": "canonical",
+"preferred_label": "所多瑪"
 },
 {
 "id": "realia:House",
@@ -6173,18 +6173,18 @@
 "resource": [],
 "acai": [
 {
-"id": "keyterm:BearWitness",
-"type": "keyterm",
-"confidence": 0.375,
-"match_method": "canonical",
-"preferred_label": "作見證"
-},
-{
 "id": "group:Gentile",
 "type": "group",
 "confidence": 0.375,
 "match_method": "canonical",
 "preferred_label": "外邦人"
+},
+{
+"id": "keyterm:BearWitness",
+"type": "keyterm",
+"confidence": 0.375,
+"match_method": "canonical",
+"preferred_label": "作見證"
 },
 {
 "id": "realia:Synagogue",
@@ -6256,18 +6256,18 @@
 "resource": [],
 "acai": [
 {
-"id": "keyterm:Salvation",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "拯救"
-},
-{
 "id": "keyterm:Name",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "名"
+},
+{
+"id": "keyterm:Salvation",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "拯救"
 }
 ]
 }
@@ -6339,6 +6339,13 @@
 "preferred_label": "地獄"
 },
 {
+"id": "keyterm:Body.3",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "身體（實體）"
+},
+{
 "id": "keyterm:Fear",
 "type": "keyterm",
 "confidence": 0.6,
@@ -6351,13 +6358,6 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "地獄"
-},
-{
-"id": "keyterm:Body.3",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "身體（實體）"
 }
 ]
 }
@@ -6391,6 +6391,13 @@
 "preferred_label": "地獄"
 },
 {
+"id": "keyterm:Body.3",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "身體（實體）"
+},
+{
 "id": "keyterm:Fear",
 "type": "keyterm",
 "confidence": 0.6,
@@ -6403,13 +6410,6 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "地獄"
-},
-{
-"id": "keyterm:Body.3",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "身體（實體）"
 }
 ]
 }
@@ -6436,18 +6436,18 @@
 "resource": [],
 "acai": [
 {
-"id": "keyterm:Heaven",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "天"
-},
-{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "耶和華"
+},
+{
+"id": "keyterm:Heaven",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "天"
 }
 ]
 }
@@ -6474,18 +6474,18 @@
 "resource": [],
 "acai": [
 {
-"id": "keyterm:Heaven",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "天"
-},
-{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "耶和華"
+},
+{
+"id": "keyterm:Heaven",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "天"
 }
 ]
 }
@@ -6619,13 +6619,6 @@
 "resource": [],
 "acai": [
 {
-"id": "keyterm:Proclaim",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "宣告"
-},
-{
 "id": "keyterm:Disciple",
 "type": "keyterm",
 "confidence": 0.6,
@@ -6638,6 +6631,13 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "耶穌"
+},
+{
+"id": "keyterm:Proclaim",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "宣告"
 }
 ]
 }
@@ -6687,13 +6687,6 @@
 "resource": [],
 "acai": [
 {
-"id": "keyterm:Cleanse.2",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "潔淨"
-},
-{
 "id": "keyterm:Resurrection",
 "type": "keyterm",
 "confidence": 0.6,
@@ -6706,6 +6699,13 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "福音"
+},
+{
+"id": "keyterm:Cleanse.2",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "潔淨"
 }
 ]
 }
@@ -6863,18 +6863,18 @@
 "resource": [],
 "acai": [
 {
-"id": "keyterm:Just",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "顯為公義／行事公正"
-},
-{
 "id": "keyterm:TaxCollector",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "稅吏"
+},
+{
+"id": "keyterm:Just",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "顯為公義／行事公正"
 }
 ]
 }
@@ -6939,13 +6939,6 @@
 "resource": [],
 "acai": [
 {
-"id": "keyterm:Heaven",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "天"
-},
-{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.6,
@@ -6958,6 +6951,13 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "耶穌"
+},
+{
+"id": "keyterm:Heaven",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "天"
 }
 ]
 }
@@ -6984,13 +6984,6 @@
 "resource": [],
 "acai": [
 {
-"id": "keyterm:Heaven",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "天"
-},
-{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.6,
@@ -7003,6 +6996,13 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "耶穌"
+},
+{
+"id": "keyterm:Heaven",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "天"
 }
 ]
 }
@@ -7097,18 +7097,18 @@
 "preferred_label": "作門徒"
 },
 {
-"id": "group:Pharisee",
-"type": "group",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "法利賽人"
-},
-{
 "id": "keyterm:Sabbath",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "安息日"
+},
+{
+"id": "group:Pharisee",
+"type": "group",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "法利賽人"
 }
 ]
 }
@@ -7311,13 +7311,6 @@
 "resource": [],
 "acai": [
 {
-"id": "keyterm:Beloved",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "所愛的"
-},
-{
 "id": "group:Gentile",
 "type": "group",
 "confidence": 0.6,
@@ -7325,11 +7318,11 @@
 "preferred_label": "外邦人"
 },
 {
-"id": "keyterm:Judgment",
+"id": "keyterm:Beloved",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "審判"
+"preferred_label": "所愛的"
 },
 {
 "id": "deity:HolySpirit",
@@ -7337,6 +7330,13 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "聖靈"
+},
+{
+"id": "keyterm:Judgment",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "審判"
 }
 ]
 }
@@ -7370,18 +7370,18 @@
 "preferred_label": "審判"
 },
 {
-"id": "realia:Lamp",
-"type": "realia",
-"confidence": 0.315,
-"match_method": "canonical",
-"preferred_label": "燈盞"
-},
-{
 "id": "flora:Reed",
 "type": "flora",
 "confidence": 0.315,
 "match_method": "canonical",
 "preferred_label": "蘆葦"
+},
+{
+"id": "realia:Lamp",
+"type": "realia",
+"confidence": 0.315,
+"match_method": "canonical",
+"preferred_label": "燈盞"
 }
 ]
 }
@@ -7408,18 +7408,18 @@
 "resource": [],
 "acai": [
 {
-"id": "deity:Satan",
-"type": "deity",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "撒但"
-},
-{
 "id": "keyterm:Kingdom",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "國度"
+},
+{
+"id": "deity:Satan",
+"type": "deity",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "撒但"
 }
 ]
 }
@@ -7453,18 +7453,18 @@
 "preferred_label": "耶和華"
 },
 {
-"id": "keyterm:Kingdom",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "國度"
-},
-{
 "id": "deity:Demons",
 "type": "deity",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "鬼魔（邪靈）"
+},
+{
+"id": "keyterm:Kingdom",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "國度"
 },
 {
 "id": "deity:HolySpirit",
@@ -7512,18 +7512,18 @@
 "preferred_label": "犯罪"
 },
 {
-"id": "keyterm:Forgive",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "赦免"
-},
-{
 "id": "deity:HolySpirit",
 "type": "deity",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "聖靈"
+},
+{
+"id": "keyterm:Forgive",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "赦免"
 }
 ]
 }
@@ -7618,18 +7618,18 @@
 "preferred_label": "象徵（記號）"
 },
 {
-"id": "keyterm:Unfaithful",
-"type": "keyterm",
-"confidence": 0.375,
-"match_method": "canonical",
-"preferred_label": "行事不忠"
-},
-{
 "id": "keyterm:Heart",
 "type": "keyterm",
 "confidence": 0.375,
 "match_method": "canonical",
 "preferred_label": "心（比喻）"
+},
+{
+"id": "keyterm:Unfaithful",
+"type": "keyterm",
+"confidence": 0.375,
+"match_method": "canonical",
+"preferred_label": "行事不忠"
 },
 {
 "id": "fauna:Fish",
@@ -7670,11 +7670,11 @@
 "preferred_label": "尼尼微人"
 },
 {
-"id": "keyterm:CourtCase",
-"type": "keyterm",
+"id": "person:Jonah.2",
+"type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "訴訟案件"
+"preferred_label": "約拿"
 },
 {
 "id": "keyterm:Judgment",
@@ -7684,11 +7684,11 @@
 "preferred_label": "審判"
 },
 {
-"id": "person:Jonah.2",
-"type": "person",
+"id": "keyterm:Repent",
+"type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "約拿"
+"preferred_label": "悔改"
 },
 {
 "id": "place:Nineveh",
@@ -7698,18 +7698,18 @@
 "preferred_label": "尼尼微"
 },
 {
-"id": "keyterm:Repent",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "悔改"
-},
-{
 "id": "keyterm:Proclaim",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "宣告"
+},
+{
+"id": "keyterm:CourtCase",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "訴訟案件"
 }
 ]
 }
@@ -7743,11 +7743,11 @@
 "preferred_label": "尼尼微人"
 },
 {
-"id": "keyterm:CourtCase",
-"type": "keyterm",
+"id": "person:Jonah.2",
+"type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "訴訟案件"
+"preferred_label": "約拿"
 },
 {
 "id": "keyterm:Judgment",
@@ -7757,11 +7757,11 @@
 "preferred_label": "審判"
 },
 {
-"id": "person:Jonah.2",
-"type": "person",
+"id": "keyterm:Repent",
+"type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "約拿"
+"preferred_label": "悔改"
 },
 {
 "id": "place:Nineveh",
@@ -7771,18 +7771,18 @@
 "preferred_label": "尼尼微"
 },
 {
-"id": "keyterm:Repent",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "悔改"
-},
-{
 "id": "keyterm:Proclaim",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "宣告"
+},
+{
+"id": "keyterm:CourtCase",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "訴訟案件"
 }
 ]
 }
@@ -7816,11 +7816,11 @@
 "preferred_label": "示巴女王"
 },
 {
-"id": "keyterm:CourtCase",
+"id": "keyterm:Judgment",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "訴訟案件"
+"preferred_label": "審判"
 },
 {
 "id": "person:Solomon",
@@ -7830,11 +7830,11 @@
 "preferred_label": "所羅門"
 },
 {
-"id": "keyterm:Judgment",
+"id": "keyterm:CourtCase",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "審判"
+"preferred_label": "訴訟案件"
 }
 ]
 }
@@ -7899,6 +7899,13 @@
 "resource": [],
 "acai": [
 {
+"id": "keyterm:Disciple",
+"type": "keyterm",
+"confidence": 0.3,
+"match_method": "canonical",
+"preferred_label": "作門徒"
+},
+{
 "id": "keyterm:Heaven",
 "type": "keyterm",
 "confidence": 0.3,
@@ -7911,13 +7918,6 @@
 "confidence": 0.3,
 "match_method": "canonical",
 "preferred_label": "耶和華"
-},
-{
-"id": "keyterm:Disciple",
-"type": "keyterm",
-"confidence": 0.3,
-"match_method": "canonical",
-"preferred_label": "作門徒"
 }
 ]
 }
@@ -8211,13 +8211,6 @@
 "resource": [],
 "acai": [
 {
-"id": "keyterm:Ability",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "能力（技能）"
-},
-{
 "id": "keyterm:Always",
 "type": "keyterm",
 "confidence": 0.6,
@@ -8225,11 +8218,11 @@
 "preferred_label": "永遠"
 },
 {
-"id": "flora:Thistle",
-"type": "flora",
-"confidence": 0.54,
+"id": "keyterm:Ability",
+"type": "keyterm",
+"confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "蒺藜"
+"preferred_label": "能力（技能）"
 },
 {
 "id": "flora:Boxthorn",
@@ -8237,6 +8230,13 @@
 "confidence": 0.54,
 "match_method": "canonical",
 "preferred_label": "黑刺李"
+},
+{
+"id": "flora:Thistle",
+"type": "flora",
+"confidence": 0.54,
+"match_method": "canonical",
+"preferred_label": "蒺藜"
 },
 {
 "id": "flora:Brier",
@@ -8323,13 +8323,6 @@
 "resource": [],
 "acai": [
 {
-"id": "realia:Barn",
-"type": "realia",
-"confidence": 0.54,
-"match_method": "canonical",
-"preferred_label": "倉房"
-},
-{
 "id": "flora:Weed",
 "type": "flora",
 "confidence": 0.54,
@@ -8342,6 +8335,13 @@
 "confidence": 0.54,
 "match_method": "canonical",
 "preferred_label": "小麥"
+},
+{
+"id": "realia:Barn",
+"type": "realia",
+"confidence": 0.54,
+"match_method": "canonical",
+"preferred_label": "倉房"
 }
 ]
 }
@@ -8493,6 +8493,20 @@
 "preferred_label": "五穀"
 },
 {
+"id": "keyterm:Always",
+"type": "keyterm",
+"confidence": 0.3,
+"match_method": "canonical",
+"preferred_label": "永遠"
+},
+{
+"id": "keyterm:Ability",
+"type": "keyterm",
+"confidence": 0.3,
+"match_method": "canonical",
+"preferred_label": "能力（技能）"
+},
+{
 "id": "keyterm:Kingdom",
 "type": "keyterm",
 "confidence": 0.3,
@@ -8505,20 +8519,6 @@
 "confidence": 0.3,
 "match_method": "canonical",
 "preferred_label": "天使"
-},
-{
-"id": "keyterm:Ability",
-"type": "keyterm",
-"confidence": 0.3,
-"match_method": "canonical",
-"preferred_label": "能力（技能）"
-},
-{
-"id": "keyterm:Always",
-"type": "keyterm",
-"confidence": 0.3,
-"match_method": "canonical",
-"preferred_label": "永遠"
 },
 {
 "id": "flora:Weed",
@@ -8673,18 +8673,18 @@
 "preferred_label": "天"
 },
 {
-"id": "keyterm:Kingdom",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "國度"
-},
-{
 "id": "keyterm:CauseOfJoy",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "喜樂的由來"
+},
+{
+"id": "keyterm:Kingdom",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "國度"
 }
 ]
 }
@@ -8915,13 +8915,6 @@
 "preferred_label": "施洗者"
 },
 {
-"id": "keyterm:Resurrection",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "復活（事件）"
-},
-{
 "id": "person:John",
 "type": "person",
 "confidence": 0.6,
@@ -8934,6 +8927,13 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "能力（技能）"
+},
+{
+"id": "keyterm:Resurrection",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "復活（事件）"
 }
 ]
 }
@@ -8960,18 +8960,18 @@
 "resource": [],
 "acai": [
 {
-"id": "person:John",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "約翰（施洗約翰）"
-},
-{
 "id": "keyterm:Lawful",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "可以的"
+},
+{
+"id": "person:John",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "約翰（施洗約翰）"
 }
 ]
 }
@@ -9219,13 +9219,6 @@
 "preferred_label": "天"
 },
 {
-"id": "keyterm:Disciple",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "作門徒"
-},
-{
 "id": "keyterm:Bless",
 "type": "keyterm",
 "confidence": 0.6,
@@ -9233,11 +9226,11 @@
 "preferred_label": "賜福（認可）"
 },
 {
-"id": "fauna:Fish",
-"type": "fauna",
-"confidence": 0.54,
+"id": "keyterm:Disciple",
+"type": "keyterm",
+"confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "魚"
+"preferred_label": "作門徒"
 },
 {
 "id": "flora:Grass",
@@ -9245,6 +9238,13 @@
 "confidence": 0.54,
 "match_method": "canonical",
 "preferred_label": "草"
+},
+{
+"id": "fauna:Fish",
+"type": "fauna",
+"confidence": 0.54,
+"match_method": "canonical",
+"preferred_label": "魚"
 }
 ]
 }
@@ -9484,18 +9484,18 @@
 "resource": [],
 "acai": [
 {
-"id": "keyterm:Salvation",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "拯救"
-},
-{
 "id": "keyterm:Fear",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "懼怕"
+},
+{
+"id": "keyterm:Salvation",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "拯救"
 }
 ]
 }
@@ -9666,13 +9666,6 @@
 "resource": [],
 "acai": [
 {
-"id": "person:Isaiah",
-"type": "person",
-"confidence": 0.375,
-"match_method": "canonical",
-"preferred_label": "以賽亞"
-},
-{
 "id": "keyterm:Heart",
 "type": "keyterm",
 "confidence": 0.375,
@@ -9685,6 +9678,13 @@
 "confidence": 0.375,
 "match_method": "canonical",
 "preferred_label": "說預言"
+},
+{
+"id": "person:Isaiah",
+"type": "person",
+"confidence": 0.375,
+"match_method": "canonical",
+"preferred_label": "以賽亞"
 }
 ]
 }
@@ -9827,6 +9827,13 @@
 "resource": [],
 "acai": [
 {
+"id": "keyterm:Blaspheme",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "褻瀆"
+},
+{
 "id": "keyterm:Heart",
 "type": "keyterm",
 "confidence": 0.6,
@@ -9839,13 +9846,6 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "淫亂"
-},
-{
-"id": "keyterm:Blaspheme",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "褻瀆"
 }
 ]
 }
@@ -9872,18 +9872,18 @@
 "resource": [],
 "acai": [
 {
-"id": "keyterm:Disciple",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "作門徒"
-},
-{
 "id": "keyterm:AskFor",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "求（懇求）"
+},
+{
+"id": "keyterm:Disciple",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "作門徒"
 }
 ]
 }
@@ -10272,13 +10272,6 @@
 "resource": [],
 "acai": [
 {
-"id": "group:Sadducee",
-"type": "group",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "撒都該人"
-},
-{
 "id": "person:Jesus.2",
 "type": "person",
 "confidence": 0.6,
@@ -10291,6 +10284,13 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "法利賽人"
+},
+{
+"id": "group:Sadducee",
+"type": "group",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "撒都該人"
 }
 ]
 }
@@ -10362,13 +10362,6 @@
 "preferred_label": "凱撒利亞‧腓立比"
 },
 {
-"id": "keyterm:Disciple",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "作門徒"
-},
-{
 "id": "keyterm:AskFor",
 "type": "keyterm",
 "confidence": 0.6,
@@ -10381,6 +10374,13 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "耶穌"
+},
+{
+"id": "keyterm:Disciple",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "作門徒"
 }
 ]
 }
@@ -10407,25 +10407,25 @@
 "resource": [],
 "acai": [
 {
-"id": "person:John",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "約翰（施洗約翰）"
-},
-{
-"id": "person:Elijah",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "以利亞"
-},
-{
 "id": "person:Jeremiah.6",
 "type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "耶利米"
+},
+{
+"id": "keyterm:Baptist",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "施洗者"
+},
+{
+"id": "person:John",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "約翰（施洗約翰）"
 },
 {
 "id": "group:GenericDisciples",
@@ -10435,11 +10435,11 @@
 "preferred_label": "一群門徒"
 },
 {
-"id": "keyterm:Baptist",
-"type": "keyterm",
+"id": "person:Elijah",
+"type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "施洗者"
+"preferred_label": "以利亞"
 }
 ]
 }
@@ -10473,18 +10473,18 @@
 "preferred_label": "彼得"
 },
 {
-"id": "person:Jesus.2",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "耶穌"
-},
-{
 "id": "keyterm:Life",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "生命"
+},
+{
+"id": "person:Jesus.2",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "耶穌"
 }
 ]
 }
@@ -10511,13 +10511,6 @@
 "resource": [],
 "acai": [
 {
-"id": "person:John.4",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "約翰"
-},
-{
 "id": "keyterm:Blood",
 "type": "keyterm",
 "confidence": 0.6,
@@ -10532,20 +10525,6 @@
 "preferred_label": "有福的"
 },
 {
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "耶和華"
-},
-{
-"id": "keyterm:Heaven",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "天"
-},
-{
 "id": "keyterm:Body.3",
 "type": "keyterm",
 "confidence": 0.6,
@@ -10558,6 +10537,27 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "彼得"
+},
+{
+"id": "keyterm:Heaven",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "天"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "耶和華"
+},
+{
+"id": "person:John.4",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "約翰"
 },
 {
 "id": "person:Jesus.2",
@@ -10636,18 +10636,18 @@
 "resource": [],
 "acai": [
 {
-"id": "place:Jerusalem",
-"type": "place",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "耶路撒冷"
-},
-{
 "id": "keyterm:Disciple",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "作門徒"
+},
+{
+"id": "person:Jesus.2",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "耶穌"
 },
 {
 "id": "keyterm:Resurrection",
@@ -10657,11 +10657,11 @@
 "preferred_label": "復活（事件）"
 },
 {
-"id": "person:Jesus.2",
-"type": "person",
+"id": "place:Jerusalem",
+"type": "place",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "耶穌"
+"preferred_label": "耶路撒冷"
 }
 ]
 }
@@ -10688,25 +10688,18 @@
 "resource": [],
 "acai": [
 {
+"id": "person:Peter",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "彼得"
+},
+{
 "id": "keyterm:StumblingBlock",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "絆腳石（比喻）"
-},
-{
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "耶和華"
-},
-{
-"id": "keyterm:Think",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "思念"
 },
 {
 "id": "deity:Satan",
@@ -10716,11 +10709,18 @@
 "preferred_label": "撒但"
 },
 {
-"id": "person:Peter",
-"type": "person",
+"id": "keyterm:Think",
+"type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "彼得"
+"preferred_label": "思念"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "耶和華"
 }
 ]
 }
@@ -10792,18 +10792,18 @@
 "resource": [],
 "acai": [
 {
-"id": "keyterm:Ability",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "能力（技能）"
-},
-{
 "id": "keyterm:Life",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "生命"
+},
+{
+"id": "keyterm:Ability",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "能力（技能）"
 }
 ]
 }
@@ -10920,18 +10920,18 @@
 "resource": [],
 "acai": [
 {
-"id": "keyterm:Kingdom",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "國度"
-},
-{
 "id": "keyterm:Surely",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "實在！"
+},
+{
+"id": "keyterm:Kingdom",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "國度"
 }
 ]
 }
@@ -10965,18 +10965,18 @@
 "preferred_label": "彼得"
 },
 {
-"id": "person:Jesus.2",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "耶穌"
-},
-{
 "id": "person:James",
 "type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "雅各"
+},
+{
+"id": "person:Jesus.2",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "耶穌"
 },
 {
 "id": "person:John.2",
@@ -11086,18 +11086,18 @@
 "preferred_label": "以利亞"
 },
 {
-"id": "person:Moses",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "摩西"
-},
-{
 "id": "person:Peter",
 "type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "彼得"
+},
+{
+"id": "person:Moses",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "摩西"
 },
 {
 "id": "person:Jesus.2",
@@ -11169,13 +11169,6 @@
 "resource": [],
 "acai": [
 {
-"id": "keyterm:Resurrection",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "復活（事件）"
-},
-{
 "id": "person:Jesus.2",
 "type": "person",
 "confidence": 0.6,
@@ -11188,6 +11181,13 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "吩咐（發布命令）"
+},
+{
+"id": "keyterm:Resurrection",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "復活（事件）"
 }
 ]
 }
@@ -11259,18 +11259,18 @@
 "preferred_label": "作門徒"
 },
 {
-"id": "person:John",
-"type": "person",
-"confidence": 0.375,
-"match_method": "canonical",
-"preferred_label": "約翰（施洗約翰）"
-},
-{
 "id": "person:Elijah",
 "type": "person",
 "confidence": 0.375,
 "match_method": "canonical",
 "preferred_label": "以利亞"
+},
+{
+"id": "person:John",
+"type": "person",
+"confidence": 0.375,
+"match_method": "canonical",
+"preferred_label": "約翰（施洗約翰）"
 }
 ]
 }
@@ -11297,18 +11297,18 @@
 "resource": [],
 "acai": [
 {
-"id": "keyterm:Serve",
-"type": "keyterm",
-"confidence": 0.3,
-"match_method": "canonical",
-"preferred_label": "服事"
-},
-{
 "id": "keyterm:Disciple",
 "type": "keyterm",
 "confidence": 0.3,
 "match_method": "canonical",
 "preferred_label": "作門徒"
+},
+{
+"id": "keyterm:Serve",
+"type": "keyterm",
+"confidence": 0.3,
+"match_method": "canonical",
+"preferred_label": "服事"
 },
 {
 "id": "keyterm:Mercy",
@@ -11342,13 +11342,6 @@
 "resource": [],
 "acai": [
 {
-"id": "keyterm:Command",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "吩咐（發布命令）"
-},
-{
 "id": "keyterm:Serve",
 "type": "keyterm",
 "confidence": 0.6,
@@ -11361,6 +11354,13 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "耶穌"
+},
+{
+"id": "keyterm:Command",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "吩咐（發布命令）"
 },
 {
 "id": "deity:Demons",
@@ -11401,18 +11401,18 @@
 "preferred_label": "芥菜"
 },
 {
-"id": "keyterm:Believe",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "相信"
-},
-{
 "id": "keyterm:Surely",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "實在！"
+},
+{
+"id": "keyterm:Believe",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "相信"
 },
 {
 "id": "flora:Grain",
@@ -11446,6 +11446,13 @@
 "resource": [],
 "acai": [
 {
+"id": "person:Jesus.2",
+"type": "person",
+"confidence": 0.375,
+"match_method": "canonical",
+"preferred_label": "耶穌"
+},
+{
 "id": "place:Galilee",
 "type": "place",
 "confidence": 0.375,
@@ -11458,13 +11465,6 @@
 "confidence": 0.375,
 "match_method": "canonical",
 "preferred_label": "復活（事件）"
-},
-{
-"id": "person:Jesus.2",
-"type": "person",
-"confidence": 0.375,
-"match_method": "canonical",
-"preferred_label": "耶穌"
 }
 ]
 }
@@ -11491,18 +11491,18 @@
 "resource": [],
 "acai": [
 {
-"id": "realia:Stater",
-"type": "realia",
-"confidence": 0.74,
-"match_method": "canonical",
-"preferred_label": "斯塔特"
-},
-{
 "id": "realia:Fishhook",
 "type": "realia",
 "confidence": 0.74,
 "match_method": "canonical",
 "preferred_label": "魚鉤"
+},
+{
+"id": "realia:Stater",
+"type": "realia",
+"confidence": 0.74,
+"match_method": "canonical",
+"preferred_label": "斯塔特"
 },
 {
 "id": "fauna:Fish",
@@ -11536,6 +11536,13 @@
 "resource": [],
 "acai": [
 {
+"id": "keyterm:Surely",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "實在！"
+},
+{
 "id": "keyterm:Heaven",
 "type": "keyterm",
 "confidence": 0.6,
@@ -11548,13 +11555,6 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "國度"
-},
-{
-"id": "keyterm:Surely",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "實在！"
 }
 ]
 }
@@ -11664,18 +11664,18 @@
 "resource": [],
 "acai": [
 {
+"id": "keyterm:Life",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "生命"
+},
+{
 "id": "keyterm:Always",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "永遠"
-},
-{
-"id": "keyterm:CauseToStumble",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "叫人跌倒"
 },
 {
 "id": "keyterm:EternalFire",
@@ -11685,11 +11685,11 @@
 "preferred_label": "永火"
 },
 {
-"id": "keyterm:Life",
+"id": "keyterm:CauseToStumble",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "生命"
+"preferred_label": "叫人跌倒"
 }
 ]
 }
@@ -11761,18 +11761,18 @@
 "resource": [],
 "acai": [
 {
-"id": "keyterm:Heaven",
-"type": "keyterm",
-"confidence": 0.3,
-"match_method": "canonical",
-"preferred_label": "天"
-},
-{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.3,
 "match_method": "canonical",
 "preferred_label": "耶和華"
+},
+{
+"id": "keyterm:Heaven",
+"type": "keyterm",
+"confidence": 0.3,
+"match_method": "canonical",
+"preferred_label": "天"
 },
 {
 "id": "keyterm:Surely",
@@ -12210,13 +12210,6 @@
 "resource": [],
 "acai": [
 {
-"id": "keyterm:Heavenly",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "天上的"
-},
-{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.6,
@@ -12229,6 +12222,13 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "心（比喻）"
+},
+{
+"id": "keyterm:Heavenly",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "天上的"
 },
 {
 "id": "keyterm:Forgive",
@@ -12392,18 +12392,18 @@
 "resource": [],
 "acai": [
 {
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "耶和華"
-},
-{
 "id": "keyterm:Body.3",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "身體（實體）"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "耶和華"
 }
 ]
 }
@@ -12513,18 +12513,18 @@
 "resource": [],
 "acai": [
 {
-"id": "keyterm:Disciple",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "作門徒"
-},
-{
 "id": "keyterm:Pray",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "禱告"
+},
+{
+"id": "keyterm:Disciple",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "作門徒"
 },
 {
 "id": "keyterm:Command",
@@ -12558,11 +12558,11 @@
 "resource": [],
 "acai": [
 {
-"id": "keyterm:Heaven",
-"type": "keyterm",
+"id": "person:Jesus.2",
+"type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "天"
+"preferred_label": "耶穌"
 },
 {
 "id": "keyterm:Kingdom",
@@ -12572,11 +12572,11 @@
 "preferred_label": "國度"
 },
 {
-"id": "person:Jesus.2",
-"type": "person",
+"id": "keyterm:Heaven",
+"type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "耶穌"
+"preferred_label": "天"
 }
 ]
 }
@@ -12603,13 +12603,6 @@
 "resource": [],
 "acai": [
 {
-"id": "keyterm:Good",
-"type": "keyterm",
-"confidence": 0.65,
-"match_method": "canonical",
-"preferred_label": "好（道德）"
-},
-{
 "id": "keyterm:Life",
 "type": "keyterm",
 "confidence": 0.65,
@@ -12617,18 +12610,11 @@
 "preferred_label": "生命"
 },
 {
-"id": "keyterm:AskFor",
+"id": "keyterm:Good",
 "type": "keyterm",
-"confidence": 0.375,
+"confidence": 0.65,
 "match_method": "canonical",
-"preferred_label": "求（懇求）"
-},
-{
-"id": "person:RichYoungRuler",
-"type": "person",
-"confidence": 0.375,
-"match_method": "canonical",
-"preferred_label": "少年的官"
+"preferred_label": "好（道德）"
 },
 {
 "id": "keyterm:Always",
@@ -12638,11 +12624,25 @@
 "preferred_label": "永遠"
 },
 {
+"id": "person:RichYoungRuler",
+"type": "person",
+"confidence": 0.375,
+"match_method": "canonical",
+"preferred_label": "少年的官"
+},
+{
 "id": "keyterm:Commandment",
 "type": "keyterm",
 "confidence": 0.375,
 "match_method": "canonical",
 "preferred_label": "誡命"
+},
+{
+"id": "keyterm:AskFor",
+"type": "keyterm",
+"confidence": 0.375,
+"match_method": "canonical",
+"preferred_label": "求（懇求）"
 }
 ]
 }
@@ -12669,11 +12669,11 @@
 "resource": [],
 "acai": [
 {
-"id": "keyterm:Heaven",
-"type": "keyterm",
+"id": "person:Jesus.2",
+"type": "person",
 "confidence": 0.375,
 "match_method": "canonical",
-"preferred_label": "天"
+"preferred_label": "耶穌"
 },
 {
 "id": "person:RichYoungRuler",
@@ -12683,11 +12683,11 @@
 "preferred_label": "少年的官"
 },
 {
-"id": "person:Jesus.2",
-"type": "person",
+"id": "keyterm:Heaven",
+"type": "keyterm",
 "confidence": 0.375,
 "match_method": "canonical",
-"preferred_label": "耶穌"
+"preferred_label": "天"
 }
 ]
 }
@@ -12775,18 +12775,11 @@
 "resource": [],
 "acai": [
 {
-"id": "keyterm:NewWorld",
-"type": "keyterm",
+"id": "person:Israel",
+"type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "新世界"
-},
-{
-"id": "keyterm:Surely",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "實在！"
+"preferred_label": "以色列"
 },
 {
 "id": "keyterm:Decided",
@@ -12796,11 +12789,11 @@
 "preferred_label": "判定"
 },
 {
-"id": "person:Israel",
-"type": "person",
+"id": "keyterm:NewWorld",
+"type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "以色列"
+"preferred_label": "新世界"
 },
 {
 "id": "keyterm:Glory",
@@ -12808,6 +12801,13 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "榮耀（神的同在）"
+},
+{
+"id": "keyterm:Surely",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "實在！"
 },
 {
 "id": "person:Jesus.2",
@@ -13060,11 +13060,11 @@
 "preferred_label": "耶路撒冷"
 },
 {
-"id": "keyterm:Resurrection",
+"id": "keyterm:Condemn",
 "type": "keyterm",
 "confidence": 0.3,
 "match_method": "canonical",
-"preferred_label": "復活（事件）"
+"preferred_label": "定罪"
 },
 {
 "id": "keyterm:Disciple",
@@ -13081,18 +13081,18 @@
 "preferred_label": "外邦人"
 },
 {
-"id": "keyterm:Condemn",
-"type": "keyterm",
-"confidence": 0.3,
-"match_method": "canonical",
-"preferred_label": "定罪"
-},
-{
 "id": "person:Jesus.2",
 "type": "person",
 "confidence": 0.3,
 "match_method": "canonical",
 "preferred_label": "耶穌"
+},
+{
+"id": "keyterm:Resurrection",
+"type": "keyterm",
+"confidence": 0.3,
+"match_method": "canonical",
+"preferred_label": "復活（事件）"
 },
 {
 "id": "realia:Cross",
@@ -13133,18 +13133,18 @@
 "preferred_label": "西庇太"
 },
 {
-"id": "keyterm:Kingdom",
-"type": "keyterm",
-"confidence": 0.375,
-"match_method": "canonical",
-"preferred_label": "國度"
-},
-{
 "id": "keyterm:Command",
 "type": "keyterm",
 "confidence": 0.375,
 "match_method": "canonical",
 "preferred_label": "吩咐（發布命令）"
+},
+{
+"id": "keyterm:Kingdom",
+"type": "keyterm",
+"confidence": 0.375,
+"match_method": "canonical",
+"preferred_label": "國度"
 },
 {
 "id": "keyterm:BowDown",
@@ -13239,18 +13239,18 @@
 "preferred_label": "服事"
 },
 {
-"id": "keyterm:Ransom",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "贖價"
-},
-{
 "id": "keyterm:Life",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "生命"
+},
+{
+"id": "keyterm:Ransom",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "贖價"
 }
 ]
 }
@@ -13277,6 +13277,13 @@
 "resource": [],
 "acai": [
 {
+"id": "person:Jesus.2",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "耶穌"
+},
+{
 "id": "person:David",
 "type": "person",
 "confidence": 0.6,
@@ -13289,13 +13296,6 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "憐憫（行動）"
-},
-{
-"id": "person:Jesus.2",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "耶穌"
 }
 ]
 }
@@ -13322,18 +13322,18 @@
 "resource": [],
 "acai": [
 {
-"id": "person:Jesus.2",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "耶穌"
-},
-{
 "id": "keyterm:Affection",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "慈心"
+},
+{
+"id": "person:Jesus.2",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "耶穌"
 }
 ]
 }
@@ -13391,13 +13391,6 @@
 "resource": [],
 "acai": [
 {
-"id": "place:Jerusalem",
-"type": "place",
-"confidence": 0.375,
-"match_method": "canonical",
-"preferred_label": "耶路撒冷"
-},
-{
 "id": "keyterm:Happen",
 "type": "keyterm",
 "confidence": 0.375,
@@ -13410,6 +13403,13 @@
 "confidence": 0.375,
 "match_method": "canonical",
 "preferred_label": "吩咐（發布命令）"
+},
+{
+"id": "place:Jerusalem",
+"type": "place",
+"confidence": 0.375,
+"match_method": "canonical",
+"preferred_label": "耶路撒冷"
 },
 {
 "id": "fauna:Donkey",
@@ -13481,13 +13481,6 @@
 "preferred_label": "和散那"
 },
 {
-"id": "keyterm:Height",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "高度"
-},
-{
 "id": "person:David",
 "type": "person",
 "confidence": 0.6,
@@ -13495,11 +13488,11 @@
 "preferred_label": "大衛"
 },
 {
-"id": "deity:Lord",
-"type": "deity",
+"id": "keyterm:Height",
+"type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "耶和華"
+"preferred_label": "高度"
 },
 {
 "id": "keyterm:Bless",
@@ -13514,6 +13507,13 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "名"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "耶和華"
 }
 ]
 }
@@ -13637,6 +13637,13 @@
 "resource": [],
 "acai": [
 {
+"id": "person:Jesus.2",
+"type": "person",
+"confidence": 0.375,
+"match_method": "canonical",
+"preferred_label": "耶穌"
+},
+{
 "id": "person:David",
 "type": "person",
 "confidence": 0.375,
@@ -13649,13 +13656,6 @@
 "confidence": 0.375,
 "match_method": "canonical",
 "preferred_label": "和散那"
-},
-{
-"id": "person:Jesus.2",
-"type": "person",
-"confidence": 0.375,
-"match_method": "canonical",
-"preferred_label": "耶穌"
 },
 {
 "id": "realia:Temple",
@@ -13741,11 +13741,18 @@
 "preferred_label": "無花果"
 },
 {
-"id": "keyterm:Surely",
+"id": "keyterm:Pray",
 "type": "keyterm",
 "confidence": 0.3,
 "match_method": "canonical",
-"preferred_label": "實在！"
+"preferred_label": "禱告"
+},
+{
+"id": "keyterm:Discern",
+"type": "keyterm",
+"confidence": 0.3,
+"match_method": "canonical",
+"preferred_label": "辨識"
 },
 {
 "id": "keyterm:Disciple",
@@ -13755,11 +13762,11 @@
 "preferred_label": "作門徒"
 },
 {
-"id": "keyterm:Pray",
+"id": "keyterm:Surely",
 "type": "keyterm",
 "confidence": 0.3,
 "match_method": "canonical",
-"preferred_label": "禱告"
+"preferred_label": "實在！"
 },
 {
 "id": "person:Jesus.2",
@@ -13767,13 +13774,6 @@
 "confidence": 0.3,
 "match_method": "canonical",
 "preferred_label": "耶穌"
-},
-{
-"id": "keyterm:Discern",
-"type": "keyterm",
-"confidence": 0.3,
-"match_method": "canonical",
-"preferred_label": "辨識"
 }
 ]
 }
@@ -13845,11 +13845,11 @@
 "resource": [],
 "acai": [
 {
-"id": "keyterm:Heaven",
+"id": "keyterm:Believe",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "天"
+"preferred_label": "相信"
 },
 {
 "id": "person:John",
@@ -13859,18 +13859,18 @@
 "preferred_label": "約翰（施洗約翰）"
 },
 {
+"id": "keyterm:Heaven",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "天"
+},
+{
 "id": "keyterm:Baptism",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "洗禮"
-},
-{
-"id": "keyterm:Believe",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "相信"
 }
 ]
 }
@@ -13897,11 +13897,11 @@
 "resource": [],
 "acai": [
 {
-"id": "keyterm:Heaven",
+"id": "keyterm:Believe",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "天"
+"preferred_label": "相信"
 },
 {
 "id": "person:John",
@@ -13911,18 +13911,18 @@
 "preferred_label": "約翰（施洗約翰）"
 },
 {
+"id": "keyterm:Heaven",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "天"
+},
+{
 "id": "keyterm:Baptism",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "洗禮"
-},
-{
-"id": "keyterm:Believe",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "相信"
 }
 ]
 }
@@ -14114,6 +14114,13 @@
 "preferred_label": "稅吏"
 },
 {
+"id": "keyterm:Repent",
+"type": "keyterm",
+"confidence": 0.375,
+"match_method": "canonical",
+"preferred_label": "悔改"
+},
+{
 "id": "keyterm:Just",
 "type": "keyterm",
 "confidence": 0.375,
@@ -14121,11 +14128,11 @@
 "preferred_label": "顯為公義／行事公正"
 },
 {
-"id": "person:John",
-"type": "person",
+"id": "keyterm:Believe",
+"type": "keyterm",
 "confidence": 0.375,
 "match_method": "canonical",
-"preferred_label": "約翰（施洗約翰）"
+"preferred_label": "相信"
 },
 {
 "id": "keyterm:Surely",
@@ -14135,6 +14142,13 @@
 "preferred_label": "實在！"
 },
 {
+"id": "person:John",
+"type": "person",
+"confidence": 0.375,
+"match_method": "canonical",
+"preferred_label": "約翰（施洗約翰）"
+},
+{
 "id": "keyterm:Kingdom",
 "type": "keyterm",
 "confidence": 0.375,
@@ -14142,25 +14156,11 @@
 "preferred_label": "國度"
 },
 {
-"id": "keyterm:Repent",
-"type": "keyterm",
-"confidence": 0.375,
-"match_method": "canonical",
-"preferred_label": "悔改"
-},
-{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.375,
 "match_method": "canonical",
 "preferred_label": "耶和華"
-},
-{
-"id": "keyterm:Believe",
-"type": "keyterm",
-"confidence": 0.375,
-"match_method": "canonical",
-"preferred_label": "相信"
 },
 {
 "id": "person:Jesus.2",
@@ -14316,18 +14316,18 @@
 "preferred_label": "房角石"
 },
 {
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "耶和華"
-},
-{
 "id": "keyterm:Scripture",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "經卷（實體）"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "耶和華"
 },
 {
 "id": "person:Jesus.2",
@@ -14569,6 +14569,13 @@
 "resource": [],
 "acai": [
 {
+"id": "keyterm:Lawful",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "可以的"
+},
+{
 "id": "keyterm:PollTax",
 "type": "keyterm",
 "confidence": 0.6,
@@ -14581,13 +14588,6 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "提庇留"
-},
-{
-"id": "keyterm:Lawful",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "可以的"
 }
 ]
 }
@@ -14720,13 +14720,6 @@
 "preferred_label": "耶和華"
 },
 {
-"id": "keyterm:Ability",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "能力（技能）"
-},
-{
 "id": "person:Jesus.2",
 "type": "person",
 "confidence": 0.6,
@@ -14739,6 +14732,13 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "經卷（實體）"
+},
+{
+"id": "keyterm:Ability",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "能力（技能）"
 }
 ]
 }
@@ -14765,18 +14765,18 @@
 "resource": [],
 "acai": [
 {
-"id": "keyterm:Heaven",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "天"
-},
-{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "耶和華"
+},
+{
+"id": "keyterm:Heaven",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "天"
 },
 {
 "id": "keyterm:Resurrection",
@@ -14824,20 +14824,6 @@
 "preferred_label": "以色列"
 },
 {
-"id": "person:Isaac",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "以撒"
-},
-{
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "耶和華"
-},
-{
 "id": "person:Abraham",
 "type": "person",
 "confidence": 0.6,
@@ -14845,11 +14831,25 @@
 "preferred_label": "亞伯拉罕"
 },
 {
+"id": "person:Isaac",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "以撒"
+},
+{
 "id": "keyterm:Life",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "生命"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "耶和華"
 }
 ]
 }
@@ -14914,13 +14914,6 @@
 "resource": [],
 "acai": [
 {
-"id": "keyterm:Heart",
-"type": "keyterm",
-"confidence": 0.475,
-"match_method": "canonical",
-"preferred_label": "心（比喻）"
-},
-{
 "id": "keyterm:Mind.2",
 "type": "keyterm",
 "confidence": 0.475,
@@ -14928,11 +14921,11 @@
 "preferred_label": "心思（理解）"
 },
 {
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.375,
+"id": "keyterm:Heart",
+"type": "keyterm",
+"confidence": 0.475,
 "match_method": "canonical",
-"preferred_label": "耶和華"
+"preferred_label": "心（比喻）"
 },
 {
 "id": "keyterm:Love",
@@ -14947,6 +14940,13 @@
 "confidence": 0.375,
 "match_method": "canonical",
 "preferred_label": "誡命"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.375,
+"match_method": "canonical",
+"preferred_label": "耶和華"
 }
 ]
 }
@@ -15004,18 +15004,18 @@
 "resource": [],
 "acai": [
 {
-"id": "person:David",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "大衛"
-},
-{
 "id": "person:Jesus.2",
 "type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "耶穌"
+},
+{
+"id": "person:David",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "大衛"
 }
 ]
 }
@@ -15042,18 +15042,18 @@
 "resource": [],
 "acai": [
 {
-"id": "person:David",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "大衛"
-},
-{
 "id": "person:Jesus.2",
 "type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "耶穌"
+},
+{
+"id": "person:David",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "大衛"
 }
 ]
 }
@@ -15080,18 +15080,18 @@
 "resource": [],
 "acai": [
 {
-"id": "person:David",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "大衛"
-},
-{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "耶和華"
+},
+{
+"id": "person:David",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "大衛"
 }
 ]
 }
@@ -15247,13 +15247,6 @@
 "resource": [],
 "acai": [
 {
-"id": "keyterm:Heavenly",
-"type": "keyterm",
-"confidence": 0.3,
-"match_method": "canonical",
-"preferred_label": "天上的"
-},
-{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.3,
@@ -15266,6 +15259,13 @@
 "confidence": 0.3,
 "match_method": "canonical",
 "preferred_label": "耶穌"
+},
+{
+"id": "keyterm:Heavenly",
+"type": "keyterm",
+"confidence": 0.3,
+"match_method": "canonical",
+"preferred_label": "天上的"
 }
 ]
 }
@@ -15329,13 +15329,6 @@
 "preferred_label": "災禍"
 },
 {
-"id": "keyterm:Kingdom",
-"type": "keyterm",
-"confidence": 0.3,
-"match_method": "canonical",
-"preferred_label": "國度"
-},
-{
 "id": "keyterm:Heaven",
 "type": "keyterm",
 "confidence": 0.3,
@@ -15348,6 +15341,13 @@
 "confidence": 0.3,
 "match_method": "canonical",
 "preferred_label": "地獄"
+},
+{
+"id": "keyterm:Kingdom",
+"type": "keyterm",
+"confidence": 0.3,
+"match_method": "canonical",
+"preferred_label": "國度"
 }
 ]
 }
@@ -15374,13 +15374,6 @@
 "resource": [],
 "acai": [
 {
-"id": "keyterm:Disaster",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "災禍"
-},
-{
 "id": "keyterm:Gehenna",
 "type": "keyterm",
 "confidence": 0.6,
@@ -15393,6 +15386,13 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "法利賽人"
+},
+{
+"id": "keyterm:Disaster",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "災禍"
 }
 ]
 }
@@ -15433,18 +15433,18 @@
 "preferred_label": "成聖"
 },
 {
-"id": "keyterm:Ought",
-"type": "keyterm",
-"confidence": 0.375,
-"match_method": "canonical",
-"preferred_label": "本分"
-},
-{
 "id": "keyterm:Disaster",
 "type": "keyterm",
 "confidence": 0.375,
 "match_method": "canonical",
 "preferred_label": "災禍"
+},
+{
+"id": "keyterm:Ought",
+"type": "keyterm",
+"confidence": 0.375,
+"match_method": "canonical",
+"preferred_label": "本分"
 }
 ]
 }
@@ -15471,11 +15471,11 @@
 "resource": [],
 "acai": [
 {
-"id": "flora:Dill",
+"id": "flora:Cumin",
 "type": "flora",
 "confidence": 0.74,
 "match_method": "canonical",
-"preferred_label": "茴香"
+"preferred_label": "蒔蘿/大茴香"
 },
 {
 "id": "flora:Mint",
@@ -15485,11 +15485,11 @@
 "preferred_label": "薄荷"
 },
 {
-"id": "flora:Cumin",
+"id": "flora:Dill",
 "type": "flora",
 "confidence": 0.74,
 "match_method": "canonical",
-"preferred_label": "蒔蘿/大茴香"
+"preferred_label": "茴香"
 },
 {
 "id": "keyterm:Judgment",
@@ -15497,6 +15497,20 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "審判"
+},
+{
+"id": "keyterm:Mercy",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "憐憫（行動）"
+},
+{
+"id": "keyterm:Law",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "律法"
 },
 {
 "id": "keyterm:Believe",
@@ -15513,25 +15527,11 @@
 "preferred_label": "法利賽人"
 },
 {
-"id": "keyterm:Mercy",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "憐憫（行動）"
-},
-{
 "id": "keyterm:Disaster",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "災禍"
-},
-{
-"id": "keyterm:Law",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "律法"
 }
 ]
 }
@@ -15662,11 +15662,11 @@
 "resource": [],
 "acai": [
 {
-"id": "keyterm:Just",
+"id": "keyterm:BearWitness",
 "type": "keyterm",
 "confidence": 0.3,
 "match_method": "canonical",
-"preferred_label": "顯為公義／行事公正"
+"preferred_label": "作見證"
 },
 {
 "id": "keyterm:Blood",
@@ -15676,11 +15676,11 @@
 "preferred_label": "血"
 },
 {
-"id": "keyterm:BearWitness",
+"id": "keyterm:Just",
 "type": "keyterm",
 "confidence": 0.3,
 "match_method": "canonical",
-"preferred_label": "作見證"
+"preferred_label": "顯為公義／行事公正"
 },
 {
 "id": "group:Pharisee",
@@ -15735,13 +15735,6 @@
 "preferred_label": "地獄"
 },
 {
-"id": "keyterm:CourtCase",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "訴訟案件"
-},
-{
 "id": "keyterm:Judgment",
 "type": "keyterm",
 "confidence": 0.6,
@@ -15754,6 +15747,13 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "地獄"
+},
+{
+"id": "keyterm:CourtCase",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "訴訟案件"
 },
 {
 "id": "fauna:Snake",
@@ -15787,18 +15787,18 @@
 "resource": [],
 "acai": [
 {
-"id": "realia:Synagogue",
-"type": "realia",
-"confidence": 0.54,
-"match_method": "canonical",
-"preferred_label": "會堂"
-},
-{
 "id": "realia:Cross",
 "type": "realia",
 "confidence": 0.54,
 "match_method": "canonical",
 "preferred_label": "十字架"
+},
+{
+"id": "realia:Synagogue",
+"type": "realia",
+"confidence": 0.54,
+"match_method": "canonical",
+"preferred_label": "會堂"
 }
 ]
 }
@@ -15825,13 +15825,6 @@
 "resource": [],
 "acai": [
 {
-"id": "person:Jehoiada.2",
-"type": "person",
-"confidence": 0.8,
-"match_method": "canonical",
-"preferred_label": "耶何耶大"
-},
-{
 "id": "person:Zechariah.12",
 "type": "person",
 "confidence": 0.8,
@@ -15839,11 +15832,11 @@
 "preferred_label": "撒迦利亞"
 },
 {
-"id": "keyterm:Just",
-"type": "keyterm",
-"confidence": 0.6,
+"id": "person:Jehoiada.2",
+"type": "person",
+"confidence": 0.8,
 "match_method": "canonical",
-"preferred_label": "顯為公義／行事公正"
+"preferred_label": "耶何耶大"
 },
 {
 "id": "keyterm:Blood",
@@ -15851,6 +15844,13 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "血"
+},
+{
+"id": "keyterm:Just",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "顯為公義／行事公正"
 },
 {
 "id": "person:Abel",
@@ -16036,6 +16036,13 @@
 "resource": [],
 "acai": [
 {
+"id": "keyterm:Example",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "象徵（記號）"
+},
+{
 "id": "keyterm:Always",
 "type": "keyterm",
 "confidence": 0.6,
@@ -16048,13 +16055,6 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "作門徒"
-},
-{
-"id": "keyterm:Example",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "象徵（記號）"
 },
 {
 "id": "flora:OliveTree",
@@ -16219,13 +16219,6 @@
 "resource": [],
 "acai": [
 {
-"id": "keyterm:Kingdom",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "國度"
-},
-{
 "id": "keyterm:BearWitness",
 "type": "keyterm",
 "confidence": 0.6,
@@ -16240,6 +16233,13 @@
 "preferred_label": "能力（技能）"
 },
 {
+"id": "keyterm:Proclaim",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "宣告"
+},
+{
 "id": "keyterm:GoodNews",
 "type": "keyterm",
 "confidence": 0.6,
@@ -16247,11 +16247,11 @@
 "preferred_label": "福音"
 },
 {
-"id": "keyterm:Proclaim",
+"id": "keyterm:Kingdom",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "宣告"
+"preferred_label": "國度"
 }
 ]
 }
@@ -16285,13 +16285,6 @@
 "preferred_label": "但以理"
 },
 {
-"id": "keyterm:AbominationOfDesolation",
-"type": "keyterm",
-"confidence": 0.375,
-"match_method": "canonical",
-"preferred_label": "行毀壞的可憎之物"
-},
-{
 "id": "place:Judea",
 "type": "place",
 "confidence": 0.375,
@@ -16304,6 +16297,13 @@
 "confidence": 0.375,
 "match_method": "canonical",
 "preferred_label": "聖潔"
+},
+{
+"id": "keyterm:AbominationOfDesolation",
+"type": "keyterm",
+"confidence": 0.375,
+"match_method": "canonical",
+"preferred_label": "行毀壞的可憎之物"
 },
 {
 "id": "realia:Tabernacle",
@@ -16375,18 +16375,18 @@
 "preferred_label": "奇事"
 },
 {
-"id": "keyterm:Chosen",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "蒙揀選的"
-},
-{
 "id": "keyterm:Example",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "象徵（記號）"
+},
+{
+"id": "keyterm:Chosen",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "蒙揀選的"
 }
 ]
 }
@@ -16526,18 +16526,18 @@
 "preferred_label": "號筒"
 },
 {
-"id": "keyterm:Chosen",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "蒙揀選的"
-},
-{
 "id": "keyterm:Heaven",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "天"
+},
+{
+"id": "keyterm:Chosen",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "蒙揀選的"
 },
 {
 "id": "deity:Angel",
@@ -16633,18 +16633,18 @@
 "resource": [],
 "acai": [
 {
-"id": "keyterm:Heaven",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "天"
-},
-{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "耶和華"
+},
+{
+"id": "keyterm:Heaven",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "天"
 },
 {
 "id": "deity:Angel",
@@ -16915,18 +16915,18 @@
 "preferred_label": "器皿"
 },
 {
-"id": "realia:OliveOil",
-"type": "realia",
-"confidence": 0.54,
-"match_method": "canonical",
-"preferred_label": "橄欖油"
-},
-{
 "id": "realia:Lamp",
 "type": "realia",
 "confidence": 0.54,
 "match_method": "canonical",
 "preferred_label": "燈盞"
+},
+{
+"id": "realia:OliveOil",
+"type": "realia",
+"confidence": 0.54,
+"match_method": "canonical",
+"preferred_label": "橄欖油"
 }
 ]
 }
@@ -17235,13 +17235,6 @@
 "resource": [],
 "acai": [
 {
-"id": "deity:Angel",
-"type": "deity",
-"confidence": 0.375,
-"match_method": "canonical",
-"preferred_label": "天使"
-},
-{
 "id": "keyterm:Glory",
 "type": "keyterm",
 "confidence": 0.375,
@@ -17249,11 +17242,11 @@
 "preferred_label": "榮耀（神的同在）"
 },
 {
-"id": "fauna:Lamb",
-"type": "fauna",
-"confidence": 0.315,
+"id": "deity:Angel",
+"type": "deity",
+"confidence": 0.375,
 "match_method": "canonical",
-"preferred_label": "綿羊"
+"preferred_label": "天使"
 },
 {
 "id": "realia:Throne",
@@ -17263,11 +17256,11 @@
 "preferred_label": "寶座"
 },
 {
-"id": "fauna:Kid",
+"id": "fauna:Goat",
 "type": "fauna",
 "confidence": 0.315,
 "match_method": "canonical",
-"preferred_label": "山羊羔"
+"preferred_label": "山羊"
 },
 {
 "id": "fauna:Flock",
@@ -17277,11 +17270,18 @@
 "preferred_label": "羊群"
 },
 {
-"id": "fauna:Goat",
+"id": "fauna:Kid",
 "type": "fauna",
 "confidence": 0.315,
 "match_method": "canonical",
-"preferred_label": "山羊"
+"preferred_label": "山羊羔"
+},
+{
+"id": "fauna:Lamb",
+"type": "fauna",
+"confidence": 0.315,
+"match_method": "canonical",
+"preferred_label": "綿羊"
 }
 ]
 }
@@ -17308,18 +17308,18 @@
 "resource": [],
 "acai": [
 {
+"id": "keyterm:Bless",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "賜福（認可）"
+},
+{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "耶和華"
-},
-{
-"id": "keyterm:Kingdom",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "國度"
 },
 {
 "id": "keyterm:Ability",
@@ -17329,11 +17329,11 @@
 "preferred_label": "能力（技能）"
 },
 {
-"id": "keyterm:Bless",
+"id": "keyterm:Kingdom",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "賜福（認可）"
+"preferred_label": "國度"
 }
 ]
 }
@@ -17398,18 +17398,18 @@
 "preferred_label": "永遠"
 },
 {
-"id": "deity:Angel",
-"type": "deity",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "天使"
-},
-{
 "id": "keyterm:EternalFire",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "永火"
+},
+{
+"id": "deity:Angel",
+"type": "deity",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "天使"
 }
 ]
 }
@@ -17594,8 +17594,8 @@
 "preferred_label": "玉瓶"
 },
 {
-"id": "flora:Myrrh",
-"type": "flora",
+"id": "realia:Myrrh",
+"type": "realia",
 "confidence": 0.2025,
 "match_method": "canonical",
 "preferred_label": "沒藥"
@@ -17608,8 +17608,8 @@
 "preferred_label": "房屋"
 },
 {
-"id": "realia:Myrrh",
-"type": "realia",
+"id": "flora:Myrrh",
+"type": "flora",
 "confidence": 0.2025,
 "match_method": "canonical",
 "preferred_label": "沒藥"
@@ -17815,6 +17815,13 @@
 "preferred_label": "身體（實體）"
 },
 {
+"id": "keyterm:Bless",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "賜福（認可）"
+},
+{
 "id": "keyterm:Disciple",
 "type": "keyterm",
 "confidence": 0.6,
@@ -17827,13 +17834,6 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "耶穌"
-},
-{
-"id": "keyterm:Bless",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "賜福（認可）"
 }
 ]
 }
@@ -17874,18 +17874,18 @@
 "preferred_label": "犯罪"
 },
 {
-"id": "keyterm:Forgive",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "赦免"
-},
-{
 "id": "keyterm:Covenant",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "約"
+},
+{
+"id": "keyterm:Forgive",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "赦免"
 }
 ]
 }
@@ -17919,18 +17919,18 @@
 "preferred_label": "耶穌"
 },
 {
-"id": "fauna:Lamb",
-"type": "fauna",
-"confidence": 0.315,
-"match_method": "canonical",
-"preferred_label": "綿羊"
-},
-{
 "id": "flora:OliveTree",
 "type": "flora",
 "confidence": 0.315,
 "match_method": "canonical",
 "preferred_label": "橄欖樹"
+},
+{
+"id": "fauna:Goat",
+"type": "fauna",
+"confidence": 0.315,
+"match_method": "canonical",
+"preferred_label": "山羊"
 },
 {
 "id": "fauna:Flock",
@@ -17940,11 +17940,11 @@
 "preferred_label": "羊群"
 },
 {
-"id": "fauna:Goat",
+"id": "fauna:Lamb",
 "type": "fauna",
 "confidence": 0.315,
 "match_method": "canonical",
-"preferred_label": "山羊"
+"preferred_label": "綿羊"
 }
 ]
 }
@@ -18023,18 +18023,18 @@
 "resource": [],
 "acai": [
 {
-"id": "person:Zebedee",
-"type": "person",
-"confidence": 0.375,
-"match_method": "canonical",
-"preferred_label": "西庇太"
-},
-{
 "id": "person:Peter",
 "type": "person",
 "confidence": 0.375,
 "match_method": "canonical",
 "preferred_label": "彼得"
+},
+{
+"id": "person:Zebedee",
+"type": "person",
+"confidence": 0.375,
+"match_method": "canonical",
+"preferred_label": "西庇太"
 }
 ]
 }
@@ -18061,18 +18061,18 @@
 "resource": [],
 "acai": [
 {
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "耶和華"
-},
-{
 "id": "keyterm:Pray",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "禱告"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "耶和華"
 }
 ]
 }
@@ -18099,18 +18099,18 @@
 "resource": [],
 "acai": [
 {
-"id": "keyterm:Disciple",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "作門徒"
-},
-{
 "id": "person:Peter",
 "type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "彼得"
+},
+{
+"id": "keyterm:Disciple",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "作門徒"
 }
 ]
 }
@@ -18137,18 +18137,18 @@
 "resource": [],
 "acai": [
 {
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "耶和華"
-},
-{
 "id": "keyterm:Pray",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "禱告"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "耶和華"
 }
 ]
 }
@@ -18282,18 +18282,18 @@
 "resource": [],
 "acai": [
 {
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "耶和華"
-},
-{
 "id": "keyterm:AskFor",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "求（懇求）"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "耶和華"
 },
 {
 "id": "deity:Angel",
@@ -18365,18 +18365,18 @@
 "resource": [],
 "acai": [
 {
-"id": "keyterm:Disciple",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "作門徒"
-},
-{
 "id": "keyterm:Happen",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "使之成就"
+},
+{
+"id": "keyterm:Disciple",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "作門徒"
 },
 {
 "id": "keyterm:Scripture",
@@ -18441,6 +18441,13 @@
 "resource": [],
 "acai": [
 {
+"id": "keyterm:Life",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "生命"
+},
+{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.6,
@@ -18453,13 +18460,6 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "耶穌"
-},
-{
-"id": "keyterm:Life",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "生命"
 }
 ]
 }
@@ -18486,11 +18486,11 @@
 "resource": [],
 "acai": [
 {
-"id": "keyterm:Heaven",
-"type": "keyterm",
+"id": "person:Jesus.2",
+"type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "天"
+"preferred_label": "耶穌"
 },
 {
 "id": "keyterm:Ability",
@@ -18500,11 +18500,11 @@
 "preferred_label": "能力（技能）"
 },
 {
-"id": "person:Jesus.2",
-"type": "person",
+"id": "keyterm:Heaven",
+"type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "耶穌"
+"preferred_label": "天"
 }
 ]
 }
@@ -18531,11 +18531,11 @@
 "resource": [],
 "acai": [
 {
-"id": "keyterm:Heaven",
-"type": "keyterm",
+"id": "person:Jesus.2",
+"type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "天"
+"preferred_label": "耶穌"
 },
 {
 "id": "keyterm:Ability",
@@ -18545,11 +18545,11 @@
 "preferred_label": "能力（技能）"
 },
 {
-"id": "person:Jesus.2",
-"type": "person",
+"id": "keyterm:Heaven",
+"type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "耶穌"
+"preferred_label": "天"
 }
 ]
 }
@@ -18576,18 +18576,18 @@
 "resource": [],
 "acai": [
 {
-"id": "keyterm:Witness",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "見證"
-},
-{
 "id": "keyterm:Blaspheme",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "褻瀆"
+},
+{
+"id": "keyterm:Witness",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "見證"
 },
 {
 "id": "realia:Cloak",
@@ -18658,6 +18658,13 @@
 "preferred_label": "公雞"
 },
 {
+"id": "keyterm:Word",
+"type": "keyterm",
+"confidence": 0.3,
+"match_method": "canonical",
+"preferred_label": "話語"
+},
+{
 "id": "person:GenericServant",
 "type": "person",
 "confidence": 0.3,
@@ -18672,11 +18679,11 @@
 "preferred_label": "一群人"
 },
 {
-"id": "keyterm:Word",
-"type": "keyterm",
+"id": "person:Jesus.2",
+"type": "person",
 "confidence": 0.3,
 "match_method": "canonical",
-"preferred_label": "話語"
+"preferred_label": "耶穌"
 },
 {
 "id": "keyterm:True",
@@ -18684,13 +18691,6 @@
 "confidence": 0.3,
 "match_method": "canonical",
 "preferred_label": "真實的"
-},
-{
-"id": "person:Jesus.2",
-"type": "person",
-"confidence": 0.3,
-"match_method": "canonical",
-"preferred_label": "耶穌"
 }
 ]
 }
@@ -18838,13 +18838,6 @@
 "preferred_label": "血"
 },
 {
-"id": "person:Judas.2",
-"type": "person",
-"confidence": 0.3,
-"match_method": "canonical",
-"preferred_label": "猶大"
-},
-{
 "id": "keyterm:Repent",
 "type": "keyterm",
 "confidence": 0.3,
@@ -18852,18 +18845,25 @@
 "preferred_label": "悔改"
 },
 {
-"id": "keyterm:Sin",
-"type": "keyterm",
-"confidence": 0.3,
-"match_method": "canonical",
-"preferred_label": "犯罪"
-},
-{
 "id": "keyterm:Condemn",
 "type": "keyterm",
 "confidence": 0.3,
 "match_method": "canonical",
 "preferred_label": "定罪"
+},
+{
+"id": "person:Judas.2",
+"type": "person",
+"confidence": 0.3,
+"match_method": "canonical",
+"preferred_label": "猶大"
+},
+{
+"id": "keyterm:Sin",
+"type": "keyterm",
+"confidence": 0.3,
+"match_method": "canonical",
+"preferred_label": "犯罪"
 },
 {
 "id": "realia:Temple",
@@ -18918,18 +18918,18 @@
 "preferred_label": "血"
 },
 {
-"id": "group:GenericPriests",
-"type": "group",
-"confidence": 0.375,
-"match_method": "canonical",
-"preferred_label": "祭司們"
-},
-{
 "id": "place:Akeldama",
 "type": "place",
 "confidence": 0.375,
 "match_method": "canonical",
 "preferred_label": "亞革大馬"
+},
+{
+"id": "group:GenericPriests",
+"type": "group",
+"confidence": 0.375,
+"match_method": "canonical",
+"preferred_label": "祭司們"
 },
 {
 "id": "realia:Treasury",
@@ -18963,25 +18963,18 @@
 "resource": [],
 "acai": [
 {
-"id": "keyterm:Happen",
-"type": "keyterm",
-"confidence": 0.375,
-"match_method": "canonical",
-"preferred_label": "使之成就"
-},
-{
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.375,
-"match_method": "canonical",
-"preferred_label": "耶和華"
-},
-{
 "id": "person:Israel",
 "type": "person",
 "confidence": 0.375,
 "match_method": "canonical",
 "preferred_label": "以色列"
+},
+{
+"id": "keyterm:Happen",
+"type": "keyterm",
+"confidence": 0.375,
+"match_method": "canonical",
+"preferred_label": "使之成就"
 },
 {
 "id": "person:Jeremiah.6",
@@ -18996,6 +18989,13 @@
 "confidence": 0.375,
 "match_method": "canonical",
 "preferred_label": "亞革大馬"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.375,
+"match_method": "canonical",
+"preferred_label": "耶和華"
 }
 ]
 }
@@ -19167,6 +19167,13 @@
 "resource": [],
 "acai": [
 {
+"id": "keyterm:Persuade",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "勸導"
+},
+{
 "id": "person:Jesus.2",
 "type": "person",
 "confidence": 0.6,
@@ -19179,13 +19186,6 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "巴拉巴"
-},
-{
-"id": "keyterm:Persuade",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "勸導"
 }
 ]
 }
@@ -19212,13 +19212,6 @@
 "resource": [],
 "acai": [
 {
-"id": "person:Pilate",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "彼拉多"
-},
-{
 "id": "group:GenericGroup",
 "type": "group",
 "confidence": 0.6,
@@ -19231,6 +19224,13 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "耶穌"
+},
+{
+"id": "person:Pilate",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "彼拉多"
 },
 {
 "id": "realia:Cross",
@@ -19264,18 +19264,18 @@
 "resource": [],
 "acai": [
 {
-"id": "person:Pilate",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "彼拉多"
-},
-{
 "id": "keyterm:Blood",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "血"
+},
+{
+"id": "person:Pilate",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "彼拉多"
 }
 ]
 }
@@ -19347,18 +19347,18 @@
 "preferred_label": "蒺藜"
 },
 {
-"id": "flora:Acacia",
-"type": "flora",
-"confidence": 0.3067,
-"match_method": "canonical",
-"preferred_label": "皂莢木"
-},
-{
 "id": "realia:Crown.2",
 "type": "realia",
 "confidence": 0.3067,
 "match_method": "canonical",
 "preferred_label": "冠冕"
+},
+{
+"id": "flora:Acacia",
+"type": "flora",
+"confidence": 0.3067,
+"match_method": "canonical",
+"preferred_label": "皂莢木"
 },
 {
 "id": "realia:Crown",
@@ -19382,11 +19382,11 @@
 "preferred_label": "耶穌"
 },
 {
-"id": "flora:Reed",
+"id": "flora:Boxthorn",
 "type": "flora",
 "confidence": 0.24,
 "match_method": "canonical",
-"preferred_label": "蘆葦"
+"preferred_label": "黑刺李"
 },
 {
 "id": "realia:Palace",
@@ -19396,11 +19396,11 @@
 "preferred_label": "王宮"
 },
 {
-"id": "flora:Boxthorn",
+"id": "flora:Reed",
 "type": "flora",
 "confidence": 0.24,
 "match_method": "canonical",
-"preferred_label": "黑刺李"
+"preferred_label": "蘆葦"
 },
 {
 "id": "realia:Cloak",
@@ -19517,11 +19517,11 @@
 "resource": [],
 "acai": [
 {
-"id": "realia:Lot",
+"id": "realia:Cross",
 "type": "realia",
 "confidence": 0.315,
 "match_method": "canonical",
-"preferred_label": "鬮"
+"preferred_label": "十字架"
 },
 {
 "id": "realia:Clothing",
@@ -19531,11 +19531,11 @@
 "preferred_label": "衣服"
 },
 {
-"id": "realia:Cross",
+"id": "realia:Lot",
 "type": "realia",
 "confidence": 0.315,
 "match_method": "canonical",
-"preferred_label": "十字架"
+"preferred_label": "鬮"
 }
 ]
 }
@@ -19631,18 +19631,18 @@
 "resource": [],
 "acai": [
 {
-"id": "keyterm:Salvation",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "拯救"
-},
-{
 "id": "person:Israel",
 "type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "以色列"
+},
+{
+"id": "keyterm:Salvation",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "拯救"
 },
 {
 "id": "keyterm:Believe",
@@ -19744,18 +19744,18 @@
 "resource": [],
 "acai": [
 {
-"id": "keyterm:Spirit.2",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "心靈"
-},
-{
 "id": "person:Jesus.2",
 "type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "耶穌"
+},
+{
+"id": "keyterm:Spirit.2",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "心靈"
 }
 ]
 }
@@ -19924,13 +19924,6 @@
 "preferred_label": "耶穌"
 },
 {
-"id": "person:Joseph.6",
-"type": "person",
-"confidence": 0.475,
-"match_method": "canonical",
-"preferred_label": "約瑟"
-},
-{
 "id": "place:Arimathea",
 "type": "place",
 "confidence": 0.475,
@@ -19938,11 +19931,18 @@
 "preferred_label": "亞利馬太"
 },
 {
-"id": "keyterm:Disciple",
-"type": "keyterm",
+"id": "person:Joseph.6",
+"type": "person",
+"confidence": 0.475,
+"match_method": "canonical",
+"preferred_label": "約瑟"
+},
+{
+"id": "person:Pilate",
+"type": "person",
 "confidence": 0.375,
 "match_method": "canonical",
-"preferred_label": "作門徒"
+"preferred_label": "彼拉多"
 },
 {
 "id": "keyterm:Body.3",
@@ -19952,11 +19952,11 @@
 "preferred_label": "身體（實體）"
 },
 {
-"id": "person:Pilate",
-"type": "person",
+"id": "keyterm:Disciple",
+"type": "keyterm",
 "confidence": 0.375,
 "match_method": "canonical",
-"preferred_label": "彼拉多"
+"preferred_label": "作門徒"
 },
 {
 "id": "keyterm:Name",
@@ -20028,6 +20028,13 @@
 "preferred_label": "復活（事件）"
 },
 {
+"id": "person:Pilate",
+"type": "person",
+"confidence": 0.3,
+"match_method": "canonical",
+"preferred_label": "彼拉多"
+},
+{
 "id": "keyterm:Disciple",
 "type": "keyterm",
 "confidence": 0.3,
@@ -20040,13 +20047,6 @@
 "confidence": 0.3,
 "match_method": "canonical",
 "preferred_label": "法利賽人"
-},
-{
-"id": "person:Pilate",
-"type": "person",
-"confidence": 0.3,
-"match_method": "canonical",
-"preferred_label": "彼拉多"
 },
 {
 "id": "keyterm:Life",
@@ -20146,18 +20146,18 @@
 "preferred_label": "抹大拉的馬利亞"
 },
 {
-"id": "person:Mary.2",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "馬利亞"
-},
-{
 "id": "keyterm:Sabbath",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "安息日"
+},
+{
+"id": "person:Mary.2",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "馬利亞"
 },
 {
 "id": "realia:Grave",
@@ -20191,18 +20191,18 @@
 "resource": [],
 "acai": [
 {
-"id": "keyterm:Heaven",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "天"
-},
-{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "耶和華"
+},
+{
+"id": "keyterm:Heaven",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "天"
 },
 {
 "id": "deity:Angel",
@@ -20295,18 +20295,18 @@
 "preferred_label": "加利利"
 },
 {
-"id": "keyterm:Disciple",
-"type": "keyterm",
-"confidence": 0.3,
-"match_method": "canonical",
-"preferred_label": "作門徒"
-},
-{
 "id": "deity:Angel",
 "type": "deity",
 "confidence": 0.3,
 "match_method": "canonical",
 "preferred_label": "天使"
+},
+{
+"id": "keyterm:Disciple",
+"type": "keyterm",
+"confidence": 0.3,
+"match_method": "canonical",
+"preferred_label": "作門徒"
 },
 {
 "id": "person:Jesus.2",
@@ -20347,13 +20347,6 @@
 "resource": [],
 "acai": [
 {
-"id": "keyterm:CauseOfJoy",
-"type": "keyterm",
-"confidence": 0.375,
-"match_method": "canonical",
-"preferred_label": "喜樂的由來"
-},
-{
 "id": "keyterm:Fear",
 "type": "keyterm",
 "confidence": 0.375,
@@ -20380,6 +20373,13 @@
 "confidence": 0.375,
 "match_method": "canonical",
 "preferred_label": "耶穌"
+},
+{
+"id": "keyterm:CauseOfJoy",
+"type": "keyterm",
+"confidence": 0.375,
+"match_method": "canonical",
+"preferred_label": "喜樂的由來"
 },
 {
 "id": "realia:Grave",
@@ -20489,18 +20489,18 @@
 "preferred_label": "天"
 },
 {
-"id": "keyterm:Ability",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "能力（技能）"
-},
-{
 "id": "person:Jesus.2",
 "type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "耶穌"
+},
+{
+"id": "keyterm:Ability",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "能力（技能）"
 }
 ]
 }
@@ -20534,20 +20534,6 @@
 "preferred_label": "作門徒"
 },
 {
-"id": "keyterm:Baptism",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "洗禮"
-},
-{
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "耶和華"
-},
-{
 "id": "keyterm:Name",
 "type": "keyterm",
 "confidence": 0.6,
@@ -20560,6 +20546,20 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "聖靈"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "耶和華"
+},
+{
+"id": "keyterm:Baptism",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "洗禮"
 }
 ]
 }
@@ -20593,20 +20593,6 @@
 "preferred_label": "作門徒"
 },
 {
-"id": "keyterm:Baptism",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "洗禮"
-},
-{
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "耶和華"
-},
-{
 "id": "keyterm:Name",
 "type": "keyterm",
 "confidence": 0.6,
@@ -20619,6 +20605,20 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "聖靈"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "耶和華"
+},
+{
+"id": "keyterm:Baptism",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "洗禮"
 }
 ]
 }
