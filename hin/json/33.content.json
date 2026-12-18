@@ -35,18 +35,25 @@
 "preferred_label": "मीका"
 },
 {
-"id": "place:Jerusalem",
-"type": "place",
+"id": "keyterm:WordOfTheLord",
+"type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "यरूशलेम"
+"preferred_label": "यहोवा का वचन"
 },
 {
-"id": "person:Judah.4",
+"id": "person:Ahaz",
 "type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "यहूदा"
+"preferred_label": "आहाज"
+},
+{
+"id": "person:Jotham.2",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "योताम"
 },
 {
 "id": "person:Hezekiah",
@@ -54,6 +61,20 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "हिजकिय्याह"
+},
+{
+"id": "group:Judah",
+"type": "group",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "यहूदा का गोत्र"
+},
+{
+"id": "person:Judah.4",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "यहूदा"
 },
 {
 "id": "keyterm:HaveAVision",
@@ -70,27 +91,6 @@
 "preferred_label": "यहोवा"
 },
 {
-"id": "keyterm:WordOfTheLord",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "यहोवा का वचन"
-},
-{
-"id": "person:Jotham.2",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "योताम"
-},
-{
-"id": "person:Ahaz",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "आहाज"
-},
-{
 "id": "place:Samaria",
 "type": "place",
 "confidence": 0.6,
@@ -98,11 +98,11 @@
 "preferred_label": "सामरिया"
 },
 {
-"id": "group:Judah",
-"type": "group",
+"id": "place:Jerusalem",
+"type": "place",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "यहूदा का गोत्र"
+"preferred_label": "यरूशलेम"
 }
 ]
 }
@@ -160,18 +160,11 @@
 "resource": [],
 "acai": [
 {
-"id": "place:Jerusalem",
-"type": "place",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "यरूशलेम"
-},
-{
-"id": "person:Judah.4",
+"id": "person:Israel",
 "type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "यहूदा"
+"preferred_label": "इस्राएल"
 },
 {
 "id": "keyterm:Rebel",
@@ -181,6 +174,13 @@
 "preferred_label": "बलवा करना"
 },
 {
+"id": "group:Judah",
+"type": "group",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "यहूदा का गोत्र"
+},
+{
 "id": "keyterm:Sin",
 "type": "keyterm",
 "confidence": 0.6,
@@ -188,11 +188,11 @@
 "preferred_label": "पाप करना"
 },
 {
-"id": "person:Israel",
+"id": "person:Judah.4",
 "type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "इस्राएल"
+"preferred_label": "यहूदा"
 },
 {
 "id": "place:Samaria",
@@ -202,18 +202,11 @@
 "preferred_label": "सामरिया"
 },
 {
-"id": "group:Judah",
-"type": "group",
+"id": "place:Jerusalem",
+"type": "place",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "यहूदा का गोत्र"
-},
-{
-"id": "realia:HighPlace",
-"type": "realia",
-"confidence": 0.54,
-"match_method": "canonical",
-"preferred_label": "ऊँचा स्थान"
+"preferred_label": "यरूशलेम"
 },
 {
 "id": "flora:Pine",
@@ -221,6 +214,13 @@
 "confidence": 0.54,
 "match_method": "canonical",
 "preferred_label": "स्टोन पाइन"
+},
+{
+"id": "realia:HighPlace",
+"type": "realia",
+"confidence": 0.54,
+"match_method": "canonical",
+"preferred_label": "ऊँचा स्थान"
 }
 ]
 }
@@ -247,18 +247,18 @@
 "resource": [],
 "acai": [
 {
-"id": "realia:Image",
-"type": "realia",
-"confidence": 0.54,
-"match_method": "canonical",
-"preferred_label": "प्रतिमा"
-},
-{
 "id": "realia:GravenImage",
 "type": "realia",
 "confidence": 0.54,
 "match_method": "canonical",
 "preferred_label": "खुदी हुई मूर्ति"
+},
+{
+"id": "realia:Image",
+"type": "realia",
+"confidence": 0.54,
+"match_method": "canonical",
+"preferred_label": "प्रतिमा"
 }
 ]
 }
@@ -476,6 +476,13 @@
 "preferred_label": "इस्राएल"
 },
 {
+"id": "fauna:Goat",
+"type": "fauna",
+"confidence": 0.54,
+"match_method": "canonical",
+"preferred_label": "बकरी"
+},
+{
 "id": "fauna:Flock",
 "type": "fauna",
 "confidence": 0.54,
@@ -488,13 +495,6 @@
 "confidence": 0.54,
 "match_method": "canonical",
 "preferred_label": "भेड़शाला"
-},
-{
-"id": "fauna:Goat",
-"type": "fauna",
-"confidence": 0.54,
-"match_method": "canonical",
-"preferred_label": "बकरी"
 }
 ]
 }
@@ -651,18 +651,18 @@
 "resource": [],
 "acai": [
 {
-"id": "place:Jerusalem",
-"type": "place",
+"id": "person:Israel",
+"type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "यरूशलेम"
+"preferred_label": "इस्राएल"
 },
 {
-"id": "keyterm:TheWay",
+"id": "keyterm:WordOfTheLord",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "पंथ"
+"preferred_label": "यहोवा का वचन"
 },
 {
 "id": "keyterm:Instruction",
@@ -672,11 +672,11 @@
 "preferred_label": "शिक्षा"
 },
 {
-"id": "person:Israel",
-"type": "person",
+"id": "keyterm:TheWay",
+"type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "इस्राएल"
+"preferred_label": "पंथ"
 },
 {
 "id": "deity:Lord",
@@ -686,11 +686,11 @@
 "preferred_label": "यहोवा"
 },
 {
-"id": "keyterm:WordOfTheLord",
-"type": "keyterm",
+"id": "place:Jerusalem",
+"type": "place",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "यहोवा का वचन"
+"preferred_label": "यरूशलेम"
 },
 {
 "id": "realia:House",
@@ -1060,6 +1060,13 @@
 "resource": [],
 "acai": [
 {
+"id": "keyterm:Love",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "प्रेम"
+},
+{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.6,
@@ -1072,13 +1079,6 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "करुणा"
-},
-{
-"id": "keyterm:Love",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "प्रेम"
 }
 ]
 }
@@ -1320,18 +1320,18 @@
 "resource": [],
 "acai": [
 {
-"id": "keyterm:Decree",
-"type": "keyterm",
-"confidence": 0.375,
-"match_method": "canonical",
-"preferred_label": "विधि"
-},
-{
 "id": "place:Egypt",
 "type": "place",
 "confidence": 0.375,
 "match_method": "canonical",
 "preferred_label": "मिस्र"
+},
+{
+"id": "place:Euphrates",
+"type": "place",
+"confidence": 0.375,
+"match_method": "canonical",
+"preferred_label": "फरात नदी"
 },
 {
 "id": "place:Assyria",
@@ -1341,11 +1341,11 @@
 "preferred_label": "अश्शूर"
 },
 {
-"id": "place:Euphrates",
-"type": "place",
+"id": "keyterm:Decree",
+"type": "keyterm",
 "confidence": 0.375,
 "match_method": "canonical",
-"preferred_label": "फरात नदी"
+"preferred_label": "विधि"
 }
 ]
 }
@@ -1372,11 +1372,11 @@
 "resource": [],
 "acai": [
 {
-"id": "keyterm:Possess",
-"type": "keyterm",
+"id": "place:Bashan",
+"type": "place",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "अधिकारी बनाना"
+"preferred_label": "बाशान"
 },
 {
 "id": "place:Gilead",
@@ -1386,11 +1386,39 @@
 "preferred_label": "गिलाद"
 },
 {
-"id": "place:Bashan",
-"type": "place",
+"id": "keyterm:Possess",
+"type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "बाशान"
+"preferred_label": "अधिकारी बनाना"
+},
+{
+"id": "realia:Rod",
+"type": "realia",
+"confidence": 0.54,
+"match_method": "canonical",
+"preferred_label": "छड़ी"
+},
+{
+"id": "flora:Sandalwood",
+"type": "flora",
+"confidence": 0.54,
+"match_method": "canonical",
+"preferred_label": "चन्दन"
+},
+{
+"id": "fauna:Goat",
+"type": "fauna",
+"confidence": 0.54,
+"match_method": "canonical",
+"preferred_label": "बकरी"
+},
+{
+"id": "fauna:Flock",
+"type": "fauna",
+"confidence": 0.54,
+"match_method": "canonical",
+"preferred_label": "झुंड"
 },
 {
 "id": "fauna:Lamb",
@@ -1405,34 +1433,6 @@
 "confidence": 0.54,
 "match_method": "canonical",
 "preferred_label": "लाठी"
-},
-{
-"id": "flora:Sandalwood",
-"type": "flora",
-"confidence": 0.54,
-"match_method": "canonical",
-"preferred_label": "चन्दन"
-},
-{
-"id": "fauna:Flock",
-"type": "fauna",
-"confidence": 0.54,
-"match_method": "canonical",
-"preferred_label": "झुंड"
-},
-{
-"id": "fauna:Goat",
-"type": "fauna",
-"confidence": 0.54,
-"match_method": "canonical",
-"preferred_label": "बकरी"
-},
-{
-"id": "realia:Rod",
-"type": "realia",
-"confidence": 0.54,
-"match_method": "canonical",
-"preferred_label": "छड़ी"
 }
 ]
 }
@@ -1558,20 +1558,6 @@
 "resource": [],
 "acai": [
 {
-"id": "keyterm:Forgive",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "क्षमा करना"
-},
-{
-"id": "keyterm:Possess",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "अधिकारी बनाना"
-},
-{
 "id": "keyterm:Rebel",
 "type": "keyterm",
 "confidence": 0.6,
@@ -1584,6 +1570,20 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "जलन"
+},
+{
+"id": "keyterm:Possess",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "अधिकारी बनाना"
+},
+{
+"id": "keyterm:Forgive",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "क्षमा करना"
 },
 {
 "id": "deity:Lord",

@@ -44,11 +44,11 @@
 "resource": [],
 "acai": [
 {
-"id": "person:Judah.4",
-"type": "person",
+"id": "keyterm:Work",
+"type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "猶大"
+"preferred_label": "做工"
 },
 {
 "id": "group:Judah",
@@ -58,11 +58,11 @@
 "preferred_label": "猶大支派"
 },
 {
-"id": "keyterm:Work",
-"type": "keyterm",
+"id": "person:Judah.4",
+"type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "做工"
+"preferred_label": "猶大"
 }
 ]
 }
@@ -304,6 +304,20 @@
 "resource": [],
 "acai": [
 {
+"id": "keyterm:MightyOne",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "勇士"
+},
+{
+"id": "group:Judah",
+"type": "group",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "猶大支派"
+},
+{
 "id": "person:Judah.4",
 "type": "person",
 "confidence": 0.6,
@@ -316,20 +330,6 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "耶和華"
-},
-{
-"id": "group:Judah",
-"type": "group",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "猶大支派"
-},
-{
-"id": "keyterm:MightyOne",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "勇士"
 },
 {
 "id": "realia:Winepress",
@@ -424,18 +424,18 @@
 "resource": [],
 "acai": [
 {
-"id": "keyterm:Deceit",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "詭詐（行為）"
-},
-{
 "id": "keyterm:Love",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "愛"
+},
+{
+"id": "keyterm:Deceit",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "詭詐（行為）"
 }
 ]
 }
@@ -592,18 +592,11 @@
 "preferred_label": "耶和華"
 },
 {
-"id": "place:Jerusalem",
-"type": "place",
-"confidence": 0.375,
-"match_method": "canonical",
-"preferred_label": "耶路撒冷"
-},
-{
-"id": "person:Judah.4",
+"id": "person:Israel",
 "type": "person",
 "confidence": 0.375,
 "match_method": "canonical",
-"preferred_label": "猶大"
+"preferred_label": "以色列"
 },
 {
 "id": "keyterm:AppointedFeast",
@@ -613,11 +606,18 @@
 "preferred_label": "節期"
 },
 {
-"id": "person:Israel",
+"id": "group:Judah",
+"type": "group",
+"confidence": 0.375,
+"match_method": "canonical",
+"preferred_label": "猶大支派"
+},
+{
+"id": "person:Judah.4",
 "type": "person",
 "confidence": 0.375,
 "match_method": "canonical",
-"preferred_label": "以色列"
+"preferred_label": "猶大"
 },
 {
 "id": "keyterm:Sabbath",
@@ -627,11 +627,11 @@
 "preferred_label": "安息日"
 },
 {
-"id": "group:Judah",
-"type": "group",
+"id": "place:Jerusalem",
+"type": "place",
 "confidence": 0.375,
 "match_method": "canonical",
-"preferred_label": "猶大支派"
+"preferred_label": "耶路撒冷"
 }
 ]
 }
@@ -679,21 +679,7 @@
 "preferred_label": "石壇"
 },
 {
-"id": "realia:House",
-"type": "realia",
-"confidence": 0.54,
-"match_method": "canonical",
-"preferred_label": "房屋"
-},
-{
 "id": "realia:TempleAltar",
-"type": "realia",
-"confidence": 0.54,
-"match_method": "canonical",
-"preferred_label": "祭壇"
-},
-{
-"id": "realia:Altar",
 "type": "realia",
 "confidence": 0.54,
 "match_method": "canonical",
@@ -705,6 +691,20 @@
 "confidence": 0.54,
 "match_method": "canonical",
 "preferred_label": "帳幕的壇"
+},
+{
+"id": "realia:Altar",
+"type": "realia",
+"confidence": 0.54,
+"match_method": "canonical",
+"preferred_label": "祭壇"
+},
+{
+"id": "realia:House",
+"type": "realia",
+"confidence": 0.54,
+"match_method": "canonical",
+"preferred_label": "房屋"
 }
 ]
 }
@@ -731,6 +731,13 @@
 "resource": [],
 "acai": [
 {
+"id": "group:Gentile",
+"type": "group",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "外邦人"
+},
+{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.6,
@@ -743,13 +750,6 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "訓誨"
-},
-{
-"id": "group:Gentile",
-"type": "group",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "外邦人"
 }
 ]
 }
@@ -914,18 +914,18 @@
 "resource": [],
 "acai": [
 {
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.375,
-"match_method": "canonical",
-"preferred_label": "耶和華"
-},
-{
 "id": "keyterm:AppointedFeast",
 "type": "keyterm",
 "confidence": 0.375,
 "match_method": "canonical",
 "preferred_label": "節期"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.375,
+"match_method": "canonical",
+"preferred_label": "耶和華"
 }
 ]
 }
@@ -998,18 +998,18 @@
 "resource": [],
 "acai": [
 {
-"id": "fauna:Lion",
-"type": "fauna",
-"confidence": 0.54,
-"match_method": "canonical",
-"preferred_label": "獅子"
-},
-{
 "id": "fauna:Bear",
 "type": "fauna",
 "confidence": 0.54,
 "match_method": "canonical",
 "preferred_label": "熊"
+},
+{
+"id": "fauna:Lion",
+"type": "fauna",
+"confidence": 0.54,
+"match_method": "canonical",
+"preferred_label": "獅子"
 }
 ]
 }
@@ -1090,18 +1090,18 @@
 "resource": [],
 "acai": [
 {
-"id": "flora:PoisonousHemlock",
-"type": "flora",
-"confidence": 0.315,
-"match_method": "canonical",
-"preferred_label": "毒草"
-},
-{
 "id": "flora:Wormwood",
 "type": "flora",
 "confidence": 0.315,
 "match_method": "canonical",
 "preferred_label": "茵蔯"
+},
+{
+"id": "flora:PoisonousHemlock",
+"type": "flora",
+"confidence": 0.315,
+"match_method": "canonical",
+"preferred_label": "毒草"
 }
 ]
 }
@@ -1442,18 +1442,18 @@
 "resource": [],
 "acai": [
 {
-"id": "keyterm:Fear",
-"type": "keyterm",
-"confidence": 0.3,
-"match_method": "canonical",
-"preferred_label": "懼怕"
-},
-{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.3,
 "match_method": "canonical",
 "preferred_label": "耶和華"
+},
+{
+"id": "keyterm:Fear",
+"type": "keyterm",
+"confidence": 0.3,
+"match_method": "canonical",
+"preferred_label": "懼怕"
 },
 {
 "id": "realia:Pit",
@@ -1741,11 +1741,11 @@
 "resource": [],
 "acai": [
 {
-"id": "keyterm:Punishment",
+"id": "keyterm:Ardour",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "懲罰"
+"preferred_label": "熱情"
 },
 {
 "id": "place:Sodom",
@@ -1755,11 +1755,11 @@
 "preferred_label": "所多瑪"
 },
 {
-"id": "keyterm:Ardour",
+"id": "keyterm:Punishment",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "熱情"
+"preferred_label": "懲罰"
 }
 ]
 }
@@ -1855,18 +1855,18 @@
 "resource": [],
 "acai": [
 {
-"id": "place:Jerusalem",
-"type": "place",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "耶路撒冷"
-},
-{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "耶和華"
+},
+{
+"id": "place:Jerusalem",
+"type": "place",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "耶路撒冷"
 }
 ]
 }
@@ -1893,18 +1893,18 @@
 "resource": [],
 "acai": [
 {
-"id": "place:Jerusalem",
-"type": "place",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "耶路撒冷"
-},
-{
 "id": "keyterm:BelieveIn",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "信靠"
+},
+{
+"id": "place:Jerusalem",
+"type": "place",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "耶路撒冷"
 }
 ]
 }
@@ -2261,25 +2261,11 @@
 "resource": [],
 "acai": [
 {
-"id": "place:Jerusalem",
-"type": "place",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "耶路撒冷"
-},
-{
-"id": "keyterm:Complete",
+"id": "keyterm:Appoint",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "完全"
-},
-{
-"id": "place:Edom",
-"type": "place",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "以東"
+"preferred_label": "委派"
 },
 {
 "id": "keyterm:Ardour",
@@ -2296,11 +2282,25 @@
 "preferred_label": "犯罪"
 },
 {
-"id": "keyterm:Appoint",
+"id": "place:Edom",
+"type": "place",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "以東"
+},
+{
+"id": "keyterm:Complete",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "委派"
+"preferred_label": "完全"
+},
+{
+"id": "place:Jerusalem",
+"type": "place",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "耶路撒冷"
 }
 ]
 }
@@ -2327,25 +2327,11 @@
 "resource": [],
 "acai": [
 {
-"id": "place:Jerusalem",
-"type": "place",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "耶路撒冷"
-},
-{
-"id": "keyterm:Complete",
+"id": "keyterm:Appoint",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "完全"
-},
-{
-"id": "place:Edom",
-"type": "place",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "以東"
+"preferred_label": "委派"
 },
 {
 "id": "keyterm:Ardour",
@@ -2362,11 +2348,25 @@
 "preferred_label": "犯罪"
 },
 {
-"id": "keyterm:Appoint",
+"id": "place:Edom",
+"type": "place",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "以東"
+},
+{
+"id": "keyterm:Complete",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "委派"
+"preferred_label": "完全"
+},
+{
+"id": "place:Jerusalem",
+"type": "place",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "耶路撒冷"
 }
 ]
 }
@@ -2584,18 +2584,18 @@
 "resource": [],
 "acai": [
 {
-"id": "person:Judah.4",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "猶大"
-},
-{
 "id": "group:Judah",
 "type": "group",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "猶大支派"
+},
+{
+"id": "person:Judah.4",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "猶大"
 },
 {
 "id": "place:Jerusalem",

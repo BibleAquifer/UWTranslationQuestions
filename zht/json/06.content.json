@@ -28,11 +28,25 @@
 "preferred_label": "摩西"
 },
 {
+"id": "person:Israel",
+"type": "person",
+"confidence": 0.3,
+"match_method": "canonical",
+"preferred_label": "以色列"
+},
+{
 "id": "person:Joshua.2",
 "type": "person",
 "confidence": 0.3,
 "match_method": "canonical",
 "preferred_label": "約書亞"
+},
+{
+"id": "place:Jordan",
+"type": "place",
+"confidence": 0.3,
+"match_method": "canonical",
+"preferred_label": "約旦河"
 },
 {
 "id": "person:Nun",
@@ -42,25 +56,11 @@
 "preferred_label": "嫩"
 },
 {
-"id": "person:Israel",
-"type": "person",
-"confidence": 0.3,
-"match_method": "canonical",
-"preferred_label": "以色列"
-},
-{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.3,
 "match_method": "canonical",
 "preferred_label": "耶和華"
-},
-{
-"id": "place:Jordan",
-"type": "place",
-"confidence": 0.3,
-"match_method": "canonical",
-"preferred_label": "約旦河"
 }
 ]
 }
@@ -429,25 +429,11 @@
 "resource": [],
 "acai": [
 {
-"id": "place:Egypt",
-"type": "place",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "埃及"
-},
-{
 "id": "person:Sihon",
 "type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "西宏"
-},
-{
-"id": "person:Og",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "噩"
 },
 {
 "id": "group:Amorites",
@@ -457,13 +443,6 @@
 "preferred_label": "亞摩利人"
 },
 {
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "耶和華"
-},
-{
 "id": "place:RedSea",
 "type": "place",
 "confidence": 0.6,
@@ -471,11 +450,32 @@
 "preferred_label": "紅海"
 },
 {
+"id": "person:Og",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "噩"
+},
+{
 "id": "place:Jordan",
 "type": "place",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "約旦河"
+},
+{
+"id": "place:Egypt",
+"type": "place",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "埃及"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "耶和華"
 },
 {
 "id": "keyterm:Proscribe.2",
@@ -654,6 +654,13 @@
 "resource": [],
 "acai": [
 {
+"id": "person:Joshua.2",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "約書亞"
+},
+{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.6,
@@ -666,13 +673,6 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "聖潔"
-},
-{
-"id": "person:Joshua.2",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "約書亞"
 }
 ]
 }
@@ -768,20 +768,6 @@
 "resource": [],
 "acai": [
 {
-"id": "keyterm:Covenant",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "約"
-},
-{
-"id": "keyterm:Complete",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "完全"
-},
-{
 "id": "person:Israel",
 "type": "person",
 "confidence": 0.6,
@@ -789,11 +775,18 @@
 "preferred_label": "以色列"
 },
 {
-"id": "deity:Lord",
-"type": "deity",
+"id": "keyterm:Covenant",
+"type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "耶和華"
+"preferred_label": "約"
+},
+{
+"id": "place:Jordan",
+"type": "place",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "約旦河"
 },
 {
 "id": "keyterm:CovenantBox",
@@ -803,11 +796,18 @@
 "preferred_label": "約櫃"
 },
 {
-"id": "place:Jordan",
-"type": "place",
+"id": "deity:Lord",
+"type": "deity",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "約旦河"
+"preferred_label": "耶和華"
+},
+{
+"id": "keyterm:Complete",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "完全"
 },
 {
 "id": "realia:ArkOfTheCovenant",
@@ -910,18 +910,18 @@
 "resource": [],
 "acai": [
 {
-"id": "place:Jericho",
-"type": "place",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "耶利哥（舊約）"
-},
-{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "耶和華"
+},
+{
+"id": "place:Jericho",
+"type": "place",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "耶利哥（舊約）"
 }
 ]
 }
@@ -971,6 +971,13 @@
 "resource": [],
 "acai": [
 {
+"id": "person:Joshua.2",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "約書亞"
+},
+{
 "id": "place:Gilgal.2",
 "type": "place",
 "confidence": 0.6,
@@ -983,13 +990,6 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "約旦河"
-},
-{
-"id": "person:Joshua.2",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "約書亞"
 }
 ]
 }
@@ -1123,11 +1123,11 @@
 "resource": [],
 "acai": [
 {
-"id": "place:Gilgal.2",
-"type": "place",
+"id": "keyterm:Passover",
+"type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "吉甲（靠近示劍）"
+"preferred_label": "逾越節祭物"
 },
 {
 "id": "person:Israel",
@@ -1144,11 +1144,11 @@
 "preferred_label": "耶利哥（舊約）"
 },
 {
-"id": "keyterm:Passover",
-"type": "keyterm",
+"id": "place:Gilgal.2",
+"type": "place",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "逾越節祭物"
+"preferred_label": "吉甲（靠近示劍）"
 }
 ]
 }
@@ -1259,18 +1259,18 @@
 "resource": [],
 "acai": [
 {
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "耶和華"
-},
-{
 "id": "person:Joshua.2",
 "type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "約書亞"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "耶和華"
 }
 ]
 }
@@ -1519,18 +1519,18 @@
 "resource": [],
 "acai": [
 {
-"id": "keyterm:Swear",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "起誓"
-},
-{
 "id": "person:Joshua.2",
 "type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "約書亞"
+},
+{
+"id": "keyterm:Swear",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "起誓"
 },
 {
 "id": "realia:House",
@@ -1594,18 +1594,18 @@
 "preferred_label": "迦米"
 },
 {
-"id": "keyterm:SomethingDevotedToGod",
-"type": "keyterm",
-"confidence": 0.8,
-"match_method": "canonical",
-"preferred_label": "當滅的物"
-},
-{
 "id": "person:Achan",
 "type": "person",
 "confidence": 0.8,
 "match_method": "canonical",
 "preferred_label": "亞干"
+},
+{
+"id": "keyterm:SomethingDevotedToGod",
+"type": "keyterm",
+"confidence": 0.8,
+"match_method": "canonical",
+"preferred_label": "當滅的物"
 },
 {
 "id": "person:Zabdi",
@@ -1615,11 +1615,11 @@
 "preferred_label": "撒底"
 },
 {
-"id": "person:Judah.4",
+"id": "person:Israel",
 "type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "猶大"
+"preferred_label": "以色列"
 },
 {
 "id": "keyterm:Unfaithful",
@@ -1636,11 +1636,18 @@
 "preferred_label": "謝拉"
 },
 {
-"id": "person:Israel",
+"id": "group:Judah",
+"type": "group",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "猶大支派"
+},
+{
+"id": "person:Judah.4",
 "type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "以色列"
+"preferred_label": "猶大"
 },
 {
 "id": "deity:Lord",
@@ -1648,13 +1655,6 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "耶和華"
-},
-{
-"id": "group:Judah",
-"type": "group",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "猶大支派"
 }
 ]
 }
@@ -1856,6 +1856,13 @@
 "preferred_label": "示拿"
 },
 {
+"id": "realia:Money",
+"type": "realia",
+"confidence": 0.54,
+"match_method": "canonical",
+"preferred_label": "金錢"
+},
+{
 "id": "realia:Shekel",
 "type": "realia",
 "confidence": 0.54,
@@ -1868,13 +1875,6 @@
 "confidence": 0.54,
 "match_method": "canonical",
 "preferred_label": "帳棚"
-},
-{
-"id": "realia:Money",
-"type": "realia",
-"confidence": 0.54,
-"match_method": "canonical",
-"preferred_label": "金錢"
 }
 ]
 }
@@ -1993,18 +1993,18 @@
 "resource": [],
 "acai": [
 {
-"id": "place:Ai",
-"type": "place",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "艾"
-},
-{
 "id": "person:Joshua.2",
 "type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "約書亞"
+},
+{
+"id": "place:Ai",
+"type": "place",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "艾"
 }
 ]
 }
@@ -2123,18 +2123,18 @@
 "resource": [],
 "acai": [
 {
-"id": "place:Ai",
-"type": "place",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "艾"
-},
-{
 "id": "person:Joshua.2",
 "type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "約書亞"
+},
+{
+"id": "place:Ai",
+"type": "place",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "艾"
 }
 ]
 }
@@ -2290,32 +2290,11 @@
 "preferred_label": "狡詐"
 },
 {
-"id": "fauna:Donkey",
-"type": "fauna",
-"confidence": 0.315,
-"match_method": "canonical",
-"preferred_label": "驢"
-},
-{
 "id": "realia:Wine",
 "type": "realia",
 "confidence": 0.315,
 "match_method": "canonical",
 "preferred_label": "酒"
-},
-{
-"id": "realia:Bag",
-"type": "realia",
-"confidence": 0.315,
-"match_method": "canonical",
-"preferred_label": "袋子"
-},
-{
-"id": "realia:Cloak",
-"type": "realia",
-"confidence": 0.315,
-"match_method": "canonical",
-"preferred_label": "外衣"
 },
 {
 "id": "realia:Patch",
@@ -2330,6 +2309,27 @@
 "confidence": 0.315,
 "match_method": "canonical",
 "preferred_label": "葡萄樹"
+},
+{
+"id": "realia:Cloak",
+"type": "realia",
+"confidence": 0.315,
+"match_method": "canonical",
+"preferred_label": "外衣"
+},
+{
+"id": "fauna:Donkey",
+"type": "fauna",
+"confidence": 0.315,
+"match_method": "canonical",
+"preferred_label": "驢"
+},
+{
+"id": "realia:Bag",
+"type": "realia",
+"confidence": 0.315,
+"match_method": "canonical",
+"preferred_label": "袋子"
 }
 ]
 }
@@ -2379,11 +2379,11 @@
 "resource": [],
 "acai": [
 {
-"id": "place:Gilgal.2",
-"type": "place",
+"id": "person:Joshua.2",
+"type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "吉甲（靠近示劍）"
+"preferred_label": "約書亞"
 },
 {
 "id": "person:Israel",
@@ -2400,11 +2400,11 @@
 "preferred_label": "約"
 },
 {
-"id": "person:Joshua.2",
-"type": "person",
+"id": "place:Gilgal.2",
+"type": "place",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "約書亞"
+"preferred_label": "吉甲（靠近示劍）"
 }
 ]
 }
@@ -2859,11 +2859,11 @@
 "preferred_label": "南地"
 },
 {
-"id": "place:Shephelah",
-"type": "place",
+"id": "person:Israel",
+"type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "謝非拉"
+"preferred_label": "以色列"
 },
 {
 "id": "person:Joshua.2",
@@ -2873,11 +2873,11 @@
 "preferred_label": "約書亞"
 },
 {
-"id": "person:Israel",
-"type": "person",
+"id": "place:Shephelah",
+"type": "place",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "以色列"
+"preferred_label": "謝非拉"
 },
 {
 "id": "deity:Lord",
@@ -2918,6 +2918,13 @@
 "resource": [],
 "acai": [
 {
+"id": "person:Joshua.2",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "約書亞"
+},
+{
 "id": "person:Israel",
 "type": "person",
 "confidence": 0.6,
@@ -2930,13 +2937,6 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "耶和華"
-},
-{
-"id": "person:Joshua.2",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "約書亞"
 }
 ]
 }
@@ -3285,6 +3285,13 @@
 "resource": [],
 "acai": [
 {
+"id": "person:Joshua.2",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "約書亞"
+},
+{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.6,
@@ -3297,13 +3304,6 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "趕逐奪業"
-},
-{
-"id": "person:Joshua.2",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "約書亞"
 }
 ]
 }
@@ -3399,6 +3399,20 @@
 "resource": [],
 "acai": [
 {
+"id": "person:Israel",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "以色列"
+},
+{
+"id": "keyterm:Offering",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "供物"
+},
+{
 "id": "person:Levi.3",
 "type": "person",
 "confidence": 0.6,
@@ -3413,11 +3427,11 @@
 "preferred_label": "使…為業"
 },
 {
-"id": "keyterm:Offering",
-"type": "keyterm",
+"id": "deity:Lord",
+"type": "deity",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "供物"
+"preferred_label": "耶和華"
 },
 {
 "id": "group:Levi",
@@ -3425,20 +3439,6 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "利未支派"
-},
-{
-"id": "person:Israel",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "以色列"
-},
-{
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "耶和華"
 }
 ]
 }
@@ -4071,18 +4071,18 @@
 "resource": [],
 "acai": [
 {
-"id": "group:Benjamin",
-"type": "group",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "便雅憫支派"
-},
-{
-"id": "person:Judah.4",
+"id": "person:Joseph.10",
 "type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "猶大"
+"preferred_label": "約瑟"
+},
+{
+"id": "group:Judah",
+"type": "group",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "猶大支派"
 },
 {
 "id": "keyterm:Lot",
@@ -4092,11 +4092,18 @@
 "preferred_label": "鬮（物件）"
 },
 {
-"id": "person:Joseph.10",
+"id": "person:Judah.4",
 "type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "約瑟"
+"preferred_label": "猶大"
+},
+{
+"id": "group:Benjamin",
+"type": "group",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "便雅憫支派"
 },
 {
 "id": "person:Benjamin",
@@ -4104,13 +4111,6 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "便雅憫"
-},
-{
-"id": "group:Judah",
-"type": "group",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "猶大支派"
 }
 ]
 }
@@ -4513,6 +4513,13 @@
 "resource": [],
 "acai": [
 {
+"id": "person:Israel",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "以色列"
+},
+{
 "id": "person:Levi.3",
 "type": "person",
 "confidence": 0.6,
@@ -4527,13 +4534,6 @@
 "preferred_label": "摩西"
 },
 {
-"id": "group:Levi",
-"type": "group",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "利未支派"
-},
-{
 "id": "keyterm:Lot",
 "type": "keyterm",
 "confidence": 0.6,
@@ -4541,18 +4541,18 @@
 "preferred_label": "鬮（物件）"
 },
 {
-"id": "person:Israel",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "以色列"
-},
-{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "耶和華"
+},
+{
+"id": "group:Levi",
+"type": "group",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "利未支派"
 }
 ]
 }
@@ -4831,18 +4831,18 @@
 "resource": [],
 "acai": [
 {
-"id": "person:Israel",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "以色列"
-},
-{
 "id": "place:Shiloh",
 "type": "place",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "示羅"
+},
+{
+"id": "person:Israel",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "以色列"
 }
 ]
 }

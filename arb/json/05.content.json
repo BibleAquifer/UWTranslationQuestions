@@ -21,11 +21,11 @@
 "resource": [],
 "acai": [
 {
-"id": "place:Dizahab",
+"id": "place:Hazeroth",
 "type": "place",
 "confidence": 0.8,
 "match_method": "canonical",
-"preferred_label": "ذُو ذَهَبٍ"
+"preferred_label": "حَضَيْرُوتَ"
 },
 {
 "id": "place:Suph",
@@ -35,13 +35,6 @@
 "preferred_label": "سوف"
 },
 {
-"id": "place:Tophel",
-"type": "place",
-"confidence": 0.8,
-"match_method": "canonical",
-"preferred_label": "تُوفَل"
-},
-{
 "id": "place:Laban",
 "type": "place",
 "confidence": 0.8,
@@ -49,32 +42,18 @@
 "preferred_label": "لَابَان"
 },
 {
-"id": "place:Hazeroth",
+"id": "place:Dizahab",
 "type": "place",
 "confidence": 0.8,
 "match_method": "canonical",
-"preferred_label": "حَضَيْرُوتَ"
+"preferred_label": "ذُو ذَهَبٍ"
 },
 {
-"id": "place:Paran",
+"id": "place:Tophel",
 "type": "place",
-"confidence": 0.6,
+"confidence": 0.8,
 "match_method": "canonical",
-"preferred_label": "فَارَانُ"
-},
-{
-"id": "person:Moses",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "مُوسَى"
-},
-{
-"id": "place:Arabah",
-"type": "place",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "ٱلْعَرَبَةُ"
+"preferred_label": "تُوفَل"
 },
 {
 "id": "person:Israel",
@@ -84,11 +63,32 @@
 "preferred_label": "إِسْرَائِيل"
 },
 {
+"id": "place:Paran",
+"type": "place",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "فَارَانُ"
+},
+{
+"id": "place:Arabah",
+"type": "place",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "ٱلْعَرَبَةُ"
+},
+{
 "id": "place:Jordan",
 "type": "place",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "نهر الأردن"
+},
+{
+"id": "person:Moses",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "مُوسَى"
 }
 ]
 }
@@ -160,11 +160,11 @@
 "resource": [],
 "acai": [
 {
-"id": "person:Isaac",
-"type": "person",
+"id": "keyterm:Dispossess",
+"type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "إِسْحَاق"
+"preferred_label": "يَجْرُدُ مِنْ مِلْكِهِ"
 },
 {
 "id": "person:Israel",
@@ -174,11 +174,11 @@
 "preferred_label": "إِسْرَائِيل"
 },
 {
-"id": "deity:Lord",
-"type": "deity",
+"id": "person:Abraham",
+"type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "الرَّبّ"
+"preferred_label": "إِبْرَاهِيمَ"
 },
 {
 "id": "keyterm:Swear",
@@ -188,18 +188,18 @@
 "preferred_label": "حلف"
 },
 {
-"id": "person:Abraham",
+"id": "person:Isaac",
 "type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "إِبْرَاهِيمَ"
+"preferred_label": "إِسْحَاق"
 },
 {
-"id": "keyterm:Dispossess",
-"type": "keyterm",
+"id": "deity:Lord",
+"type": "deity",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "يَجْرُدُ مِنْ مِلْكِهِ"
+"preferred_label": "الرَّبّ"
 }
 ]
 }
@@ -295,6 +295,13 @@
 "resource": [],
 "acai": [
 {
+"id": "keyterm:Fear",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "خوف"
+},
+{
 "id": "group:Amorites",
 "type": "group",
 "confidence": 0.6,
@@ -302,11 +309,11 @@
 "preferred_label": "الأموريون"
 },
 {
-"id": "keyterm:Fear",
-"type": "keyterm",
+"id": "place:Kadesh-barnea",
+"type": "place",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "خوف"
+"preferred_label": "قادش برنيع"
 },
 {
 "id": "deity:Lord",
@@ -321,13 +328,6 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "جَبَلُ سيناءَ"
-},
-{
-"id": "place:Kadesh-barnea",
-"type": "place",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "قادش برنيع"
 }
 ]
 }
@@ -407,18 +407,18 @@
 "preferred_label": "الرَّبّ"
 },
 {
-"id": "flora:Sorghum",
-"type": "flora",
-"confidence": 0.54,
-"match_method": "canonical",
-"preferred_label": "ذُرَة بيضاء"
-},
-{
 "id": "flora:Wheat",
 "type": "flora",
 "confidence": 0.54,
 "match_method": "canonical",
 "preferred_label": "قَمْح"
+},
+{
+"id": "flora:Sorghum",
+"type": "flora",
+"confidence": 0.54,
+"match_method": "canonical",
+"preferred_label": "ذُرَة بيضاء"
 }
 ]
 }
@@ -445,13 +445,6 @@
 "resource": [],
 "acai": [
 {
-"id": "group:Amorites",
-"type": "group",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "الأموريون"
-},
-{
 "id": "place:Egypt",
 "type": "place",
 "confidence": 0.6,
@@ -464,6 +457,13 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "الرَّبّ"
+},
+{
+"id": "group:Amorites",
+"type": "group",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "الأموريون"
 },
 {
 "id": "realia:Tent",
@@ -603,18 +603,18 @@
 "resource": [],
 "acai": [
 {
-"id": "person:Israel",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "إِسْرَائِيل"
-},
-{
 "id": "person:Joshua.2",
 "type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "يَشُوعُ"
+},
+{
+"id": "person:Israel",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "إِسْرَائِيل"
 },
 {
 "id": "person:Nun",
@@ -768,18 +768,18 @@
 "preferred_label": "أَدُوم"
 },
 {
-"id": "keyterm:Possess",
-"type": "keyterm",
-"confidence": 0.375,
-"match_method": "canonical",
-"preferred_label": "يُمَلِّكُ"
-},
-{
 "id": "keyterm:Fear",
 "type": "keyterm",
 "confidence": 0.375,
 "match_method": "canonical",
 "preferred_label": "خوف"
+},
+{
+"id": "place:Seir",
+"type": "place",
+"confidence": 0.375,
+"match_method": "canonical",
+"preferred_label": "سِعِير"
 },
 {
 "id": "place:SeirMount",
@@ -789,11 +789,11 @@
 "preferred_label": "جبل سِعِير"
 },
 {
-"id": "place:Seir",
-"type": "place",
+"id": "keyterm:Possess",
+"type": "keyterm",
 "confidence": 0.375,
 "match_method": "canonical",
-"preferred_label": "سِعِير"
+"preferred_label": "يُمَلِّكُ"
 }
 ]
 }
@@ -1047,13 +1047,6 @@
 "preferred_label": "سِيحُونُ"
 },
 {
-"id": "place:Kedemoth",
-"type": "place",
-"confidence": 0.375,
-"match_method": "canonical",
-"preferred_label": "قَدِيموتَ"
-},
-{
 "id": "place:Heshbon",
 "type": "place",
 "confidence": 0.375,
@@ -1061,18 +1054,25 @@
 "preferred_label": "حَشْبُونُ"
 },
 {
-"id": "deity:Angel",
-"type": "deity",
-"confidence": 0.375,
-"match_method": "canonical",
-"preferred_label": "مَلَاك"
-},
-{
 "id": "keyterm:IntactState",
 "type": "keyterm",
 "confidence": 0.375,
 "match_method": "canonical",
 "preferred_label": "سلام"
+},
+{
+"id": "place:Kedemoth",
+"type": "place",
+"confidence": 0.375,
+"match_method": "canonical",
+"preferred_label": "قَدِيموتَ"
+},
+{
+"id": "deity:Angel",
+"type": "deity",
+"confidence": 0.375,
+"match_method": "canonical",
+"preferred_label": "مَلَاك"
 }
 ]
 }
@@ -1122,6 +1122,13 @@
 "resource": [],
 "acai": [
 {
+"id": "person:Sihon",
+"type": "person",
+"confidence": 0.375,
+"match_method": "canonical",
+"preferred_label": "سِيحُونُ"
+},
+{
 "id": "place:Jahaz",
 "type": "place",
 "confidence": 0.375,
@@ -1134,13 +1141,6 @@
 "confidence": 0.375,
 "match_method": "canonical",
 "preferred_label": "الرَّبّ"
-},
-{
-"id": "person:Sihon",
-"type": "person",
-"confidence": 0.375,
-"match_method": "canonical",
-"preferred_label": "سِيحُونُ"
 }
 ]
 }
@@ -1205,18 +1205,18 @@
 "preferred_label": "عوج"
 },
 {
-"id": "place:Edrei",
-"type": "place",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "إِذْرَعِي"
-},
-{
 "id": "place:Bashan",
 "type": "place",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "بَاشَان"
+},
+{
+"id": "place:Edrei",
+"type": "place",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "إِذْرَعِي"
 }
 ]
 }
@@ -1311,11 +1311,39 @@
 "preferred_label": "أَرْجُوبُ"
 },
 {
+"id": "place:Bashan",
+"type": "place",
+"confidence": 0.375,
+"match_method": "canonical",
+"preferred_label": "بَاشَان"
+},
+{
+"id": "keyterm:Dispossess",
+"type": "keyterm",
+"confidence": 0.375,
+"match_method": "canonical",
+"preferred_label": "يَجْرُدُ مِنْ مِلْكِهِ"
+},
+{
 "id": "person:Gad",
 "type": "person",
 "confidence": 0.375,
 "match_method": "canonical",
 "preferred_label": "جَاد"
+},
+{
+"id": "person:Reuben",
+"type": "person",
+"confidence": 0.375,
+"match_method": "canonical",
+"preferred_label": "رَأُوبَيْن"
+},
+{
+"id": "group:Rephaim",
+"type": "group",
+"confidence": 0.375,
+"match_method": "canonical",
+"preferred_label": "الرفائيون"
 },
 {
 "id": "group:Manasseh",
@@ -1332,13 +1360,6 @@
 "preferred_label": "عوج"
 },
 {
-"id": "place:Aroer.2",
-"type": "place",
-"confidence": 0.375,
-"match_method": "canonical",
-"preferred_label": "عَرُوعِيرُ"
-},
-{
 "id": "person:Manasseh",
 "type": "person",
 "confidence": 0.375,
@@ -1346,18 +1367,11 @@
 "preferred_label": "مَنَسَّى"
 },
 {
-"id": "place:Bashan",
+"id": "place:Aroer.2",
 "type": "place",
 "confidence": 0.375,
 "match_method": "canonical",
-"preferred_label": "بَاشَان"
-},
-{
-"id": "group:Rephaim",
-"type": "group",
-"confidence": 0.375,
-"match_method": "canonical",
-"preferred_label": "الرفائيون"
+"preferred_label": "عَرُوعِيرُ"
 },
 {
 "id": "place:Arnon",
@@ -1365,20 +1379,6 @@
 "confidence": 0.375,
 "match_method": "canonical",
 "preferred_label": "أَرْنُونُ"
-},
-{
-"id": "person:Reuben",
-"type": "person",
-"confidence": 0.375,
-"match_method": "canonical",
-"preferred_label": "رَأُوبَيْن"
-},
-{
-"id": "keyterm:Dispossess",
-"type": "keyterm",
-"confidence": 0.375,
-"match_method": "canonical",
-"preferred_label": "يَجْرُدُ مِنْ مِلْكِهِ"
 },
 {
 "id": "group:Reuben",
@@ -1412,18 +1412,18 @@
 "resource": [],
 "acai": [
 {
-"id": "person:Israel",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "إِسْرَائِيل"
-},
-{
 "id": "keyterm:Dispossess",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "يَجْرُدُ مِنْ مِلْكِهِ"
+},
+{
+"id": "person:Israel",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "إِسْرَائِيل"
 },
 {
 "id": "deity:Lord",
@@ -1457,11 +1457,11 @@
 "resource": [],
 "acai": [
 {
-"id": "place:Jordan",
-"type": "place",
+"id": "keyterm:Dispossess",
+"type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "نهر الأردن"
+"preferred_label": "يَجْرُدُ مِنْ مِلْكِهِ"
 },
 {
 "id": "deity:Lord",
@@ -1471,11 +1471,11 @@
 "preferred_label": "الرَّبّ"
 },
 {
-"id": "keyterm:Dispossess",
-"type": "keyterm",
+"id": "place:Jordan",
+"type": "place",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "يَجْرُدُ مِنْ مِلْكِهِ"
+"preferred_label": "نهر الأردن"
 },
 {
 "id": "keyterm:Possess",
@@ -1699,6 +1699,13 @@
 "preferred_label": "فريضة"
 },
 {
+"id": "keyterm:Dispossess",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "يَجْرُدُ مِنْ مِلْكِهِ"
+},
+{
 "id": "person:Israel",
 "type": "person",
 "confidence": 0.6,
@@ -1711,13 +1718,6 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "الرَّبّ"
-},
-{
-"id": "keyterm:Dispossess",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "يَجْرُدُ مِنْ مِلْكِهِ"
 }
 ]
 }
@@ -2143,13 +2143,6 @@
 "resource": [],
 "acai": [
 {
-"id": "keyterm:Example",
-"type": "keyterm",
-"confidence": 0.8,
-"match_method": "canonical",
-"preferred_label": "رمز"
-},
-{
 "id": "keyterm:MiraculousSign",
 "type": "keyterm",
 "confidence": 0.8,
@@ -2157,11 +2150,11 @@
 "preferred_label": "آية إعجازية"
 },
 {
-"id": "place:Egypt",
-"type": "place",
-"confidence": 0.6,
+"id": "keyterm:Example",
+"type": "keyterm",
+"confidence": 0.8,
 "match_method": "canonical",
-"preferred_label": "مِصْر"
+"preferred_label": "رمز"
 },
 {
 "id": "keyterm:Fear",
@@ -2169,6 +2162,13 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "خوف"
+},
+{
+"id": "place:Egypt",
+"type": "place",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "مِصْر"
 },
 {
 "id": "deity:Lord",
@@ -2240,11 +2240,11 @@
 "preferred_label": "يُمَلِّكُ"
 },
 {
-"id": "place:Egypt",
-"type": "place",
+"id": "keyterm:Dispossess",
+"type": "keyterm",
 "confidence": 0.375,
 "match_method": "canonical",
-"preferred_label": "مِصْر"
+"preferred_label": "يَجْرُدُ مِنْ مِلْكِهِ"
 },
 {
 "id": "keyterm:Love",
@@ -2254,18 +2254,18 @@
 "preferred_label": "محبة"
 },
 {
-"id": "keyterm:Dispossess",
-"type": "keyterm",
-"confidence": 0.375,
-"match_method": "canonical",
-"preferred_label": "يَجْرُدُ مِنْ مِلْكِهِ"
-},
-{
 "id": "keyterm:Strength",
 "type": "keyterm",
 "confidence": 0.375,
 "match_method": "canonical",
 "preferred_label": "قوة"
+},
+{
+"id": "place:Egypt",
+"type": "place",
+"confidence": 0.375,
+"match_method": "canonical",
+"preferred_label": "مِصْر"
 }
 ]
 }
@@ -2292,6 +2292,13 @@
 "resource": [],
 "acai": [
 {
+"id": "keyterm:Intention",
+"type": "keyterm",
+"confidence": 0.375,
+"match_method": "canonical",
+"preferred_label": "قصد"
+},
+{
 "id": "place:Jordan",
 "type": "place",
 "confidence": 0.375,
@@ -2304,13 +2311,6 @@
 "confidence": 0.375,
 "match_method": "canonical",
 "preferred_label": "مُوسَى"
-},
-{
-"id": "keyterm:Intention",
-"type": "keyterm",
-"confidence": 0.375,
-"match_method": "canonical",
-"preferred_label": "قصد"
 }
 ]
 }
@@ -2429,18 +2429,18 @@
 "resource": [],
 "acai": [
 {
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "الرَّبّ"
-},
-{
 "id": "place:Egypt",
 "type": "place",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "مِصْر"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "الرَّبّ"
 }
 ]
 }
@@ -2536,18 +2536,18 @@
 "resource": [],
 "acai": [
 {
-"id": "keyterm:PronounceInnocent",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "تَبْرِئَة"
-},
-{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "الرَّبّ"
+},
+{
+"id": "keyterm:PronounceInnocent",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "تَبْرِئَة"
 }
 ]
 }
@@ -2602,18 +2602,18 @@
 "preferred_label": "مقدس"
 },
 {
-"id": "fauna:Donkey",
-"type": "fauna",
-"confidence": 0.24,
-"match_method": "canonical",
-"preferred_label": "حمار"
-},
-{
 "id": "fauna:Bull",
 "type": "fauna",
 "confidence": 0.24,
 "match_method": "canonical",
 "preferred_label": "بَقَر"
+},
+{
+"id": "fauna:Donkey",
+"type": "fauna",
+"confidence": 0.24,
+"match_method": "canonical",
+"preferred_label": "حمار"
 }
 ]
 }
@@ -2640,18 +2640,18 @@
 "resource": [],
 "acai": [
 {
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "الرَّبّ"
-},
-{
 "id": "place:Egypt",
 "type": "place",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "مِصْر"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "الرَّبّ"
 },
 {
 "id": "keyterm:Sabbath",
@@ -2930,18 +2930,18 @@
 "resource": [],
 "acai": [
 {
-"id": "person:Israel",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "إِسْرَائِيل"
-},
-{
 "id": "keyterm:LandFlowingOfMilkAndHoney",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "أَرْضٌ تَفيضُ لَبَنًا وعَسَلًا"
+},
+{
+"id": "person:Israel",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "إِسْرَائِيل"
 },
 {
 "id": "deity:Lord",
@@ -3120,13 +3120,6 @@
 "preferred_label": "الرَّبّ"
 },
 {
-"id": "place:Egypt",
-"type": "place",
-"confidence": 0.425,
-"match_method": "canonical",
-"preferred_label": "مِصْر"
-},
-{
 "id": "person:Pharaoh.6",
 "type": "person",
 "confidence": 0.425,
@@ -3134,11 +3127,11 @@
 "preferred_label": "فِرْعَوْن"
 },
 {
-"id": "keyterm:Example",
-"type": "keyterm",
-"confidence": 0.2625,
+"id": "place:Egypt",
+"type": "place",
+"confidence": 0.425,
 "match_method": "canonical",
-"preferred_label": "رمز"
+"preferred_label": "مِصْر"
 },
 {
 "id": "keyterm:MiraculousSign",
@@ -3148,11 +3141,11 @@
 "preferred_label": "آية إعجازية"
 },
 {
-"id": "keyterm:Swear",
+"id": "keyterm:Example",
 "type": "keyterm",
 "confidence": 0.2625,
 "match_method": "canonical",
-"preferred_label": "حلف"
+"preferred_label": "رمز"
 },
 {
 "id": "keyterm:Decree",
@@ -3160,6 +3153,13 @@
 "confidence": 0.2625,
 "match_method": "canonical",
 "preferred_label": "فريضة"
+},
+{
+"id": "keyterm:Swear",
+"type": "keyterm",
+"confidence": 0.2625,
+"match_method": "canonical",
+"preferred_label": "حلف"
 },
 {
 "id": "keyterm:Precept",
@@ -3337,6 +3337,13 @@
 "resource": [],
 "acai": [
 {
+"id": "keyterm:BeFirm",
+"type": "keyterm",
+"confidence": 0.8,
+"match_method": "canonical",
+"preferred_label": "ثَابِت"
+},
+{
 "id": "keyterm:Kindness",
 "type": "keyterm",
 "confidence": 0.8,
@@ -3344,11 +3351,11 @@
 "preferred_label": "إحْسان"
 },
 {
-"id": "keyterm:BeFirm",
+"id": "keyterm:Love",
 "type": "keyterm",
-"confidence": 0.8,
+"confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "ثَابِت"
+"preferred_label": "محبة"
 },
 {
 "id": "keyterm:Covenant",
@@ -3363,13 +3370,6 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "الرَّبّ"
-},
-{
-"id": "keyterm:Love",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "محبة"
 }
 ]
 }
@@ -3410,6 +3410,20 @@
 "preferred_label": "حُبُوب"
 },
 {
+"id": "keyterm:Love",
+"type": "keyterm",
+"confidence": 0.375,
+"match_method": "canonical",
+"preferred_label": "محبة"
+},
+{
+"id": "keyterm:Bless",
+"type": "keyterm",
+"confidence": 0.375,
+"match_method": "canonical",
+"preferred_label": "يبارك"
+},
+{
 "id": "keyterm:Covenant",
 "type": "keyterm",
 "confidence": 0.375,
@@ -3431,46 +3445,11 @@
 "preferred_label": "إحْسان"
 },
 {
-"id": "keyterm:Bless",
-"type": "keyterm",
-"confidence": 0.375,
-"match_method": "canonical",
-"preferred_label": "يبارك"
-},
-{
-"id": "keyterm:Love",
-"type": "keyterm",
-"confidence": 0.375,
-"match_method": "canonical",
-"preferred_label": "محبة"
-},
-{
 "id": "realia:OliveOil",
 "type": "realia",
 "confidence": 0.315,
 "match_method": "canonical",
 "preferred_label": "زيت زيتون"
-},
-{
-"id": "flora:Wheat",
-"type": "flora",
-"confidence": 0.315,
-"match_method": "canonical",
-"preferred_label": "قَمْح"
-},
-{
-"id": "fauna:Mule",
-"type": "fauna",
-"confidence": 0.315,
-"match_method": "canonical",
-"preferred_label": "بغل"
-},
-{
-"id": "fauna:Bull",
-"type": "fauna",
-"confidence": 0.315,
-"match_method": "canonical",
-"preferred_label": "بَقَر"
 },
 {
 "id": "flora:OliveTree",
@@ -3480,11 +3459,18 @@
 "preferred_label": "شَجَرَةُ زَيْتُونٍ"
 },
 {
-"id": "fauna:Flock",
+"id": "fauna:Bull",
 "type": "fauna",
 "confidence": 0.315,
 "match_method": "canonical",
-"preferred_label": "قطيع"
+"preferred_label": "بَقَر"
+},
+{
+"id": "flora:Wheat",
+"type": "flora",
+"confidence": 0.315,
+"match_method": "canonical",
+"preferred_label": "قَمْح"
 },
 {
 "id": "realia:Must",
@@ -3492,20 +3478,6 @@
 "confidence": 0.315,
 "match_method": "canonical",
 "preferred_label": "مسطار"
-},
-{
-"id": "flora:Vine",
-"type": "flora",
-"confidence": 0.315,
-"match_method": "canonical",
-"preferred_label": "كَرْمَة"
-},
-{
-"id": "realia:AnointingOil",
-"type": "realia",
-"confidence": 0.315,
-"match_method": "canonical",
-"preferred_label": "دُهْنُ المَسْحَة"
 },
 {
 "id": "flora:Sorghum",
@@ -3520,6 +3492,34 @@
 "confidence": 0.315,
 "match_method": "canonical",
 "preferred_label": "مَاعِز"
+},
+{
+"id": "fauna:Flock",
+"type": "fauna",
+"confidence": 0.315,
+"match_method": "canonical",
+"preferred_label": "قطيع"
+},
+{
+"id": "flora:Vine",
+"type": "flora",
+"confidence": 0.315,
+"match_method": "canonical",
+"preferred_label": "كَرْمَة"
+},
+{
+"id": "fauna:Mule",
+"type": "fauna",
+"confidence": 0.315,
+"match_method": "canonical",
+"preferred_label": "بغل"
+},
+{
+"id": "realia:AnointingOil",
+"type": "realia",
+"confidence": 0.315,
+"match_method": "canonical",
+"preferred_label": "دُهْنُ المَسْحَة"
 }
 ]
 }
@@ -3560,11 +3560,11 @@
 "preferred_label": "الرَّبّ"
 },
 {
-"id": "place:Egypt",
-"type": "place",
+"id": "keyterm:Dispossess",
+"type": "keyterm",
 "confidence": 0.3,
 "match_method": "canonical",
-"preferred_label": "مِصْر"
+"preferred_label": "يَجْرُدُ مِنْ مِلْكِهِ"
 },
 {
 "id": "keyterm:Example",
@@ -3574,13 +3574,6 @@
 "preferred_label": "رمز"
 },
 {
-"id": "keyterm:MiraculousSign",
-"type": "keyterm",
-"confidence": 0.3,
-"match_method": "canonical",
-"preferred_label": "آية إعجازية"
-},
-{
 "id": "person:Pharaoh.6",
 "type": "person",
 "confidence": 0.3,
@@ -3588,11 +3581,18 @@
 "preferred_label": "فِرْعَوْن"
 },
 {
-"id": "keyterm:Dispossess",
+"id": "place:Egypt",
+"type": "place",
+"confidence": 0.3,
+"match_method": "canonical",
+"preferred_label": "مِصْر"
+},
+{
+"id": "keyterm:MiraculousSign",
 "type": "keyterm",
 "confidence": 0.3,
 "match_method": "canonical",
-"preferred_label": "يَجْرُدُ مِنْ مِلْكِهِ"
+"preferred_label": "آية إعجازية"
 }
 ]
 }
@@ -3910,20 +3910,6 @@
 "preferred_label": "الرَّبّ"
 },
 {
-"id": "fauna:Flock",
-"type": "fauna",
-"confidence": 0.315,
-"match_method": "canonical",
-"preferred_label": "قطيع"
-},
-{
-"id": "realia:Money",
-"type": "realia",
-"confidence": 0.315,
-"match_method": "canonical",
-"preferred_label": "مال"
-},
-{
 "id": "fauna:Bull",
 "type": "fauna",
 "confidence": 0.315,
@@ -3936,6 +3922,20 @@
 "confidence": 0.315,
 "match_method": "canonical",
 "preferred_label": "مَاعِز"
+},
+{
+"id": "fauna:Flock",
+"type": "fauna",
+"confidence": 0.315,
+"match_method": "canonical",
+"preferred_label": "قطيع"
+},
+{
+"id": "realia:Money",
+"type": "realia",
+"confidence": 0.315,
+"match_method": "canonical",
+"preferred_label": "مال"
 }
 ]
 }
@@ -3976,18 +3976,18 @@
 "preferred_label": "خوف"
 },
 {
-"id": "fauna:Viper",
-"type": "fauna",
-"confidence": 0.315,
-"match_method": "canonical",
-"preferred_label": "أفعى"
-},
-{
 "id": "fauna:Snake",
 "type": "fauna",
 "confidence": 0.315,
 "match_method": "canonical",
 "preferred_label": "حية"
+},
+{
+"id": "fauna:Viper",
+"type": "fauna",
+"confidence": 0.315,
+"match_method": "canonical",
+"preferred_label": "أفعى"
 }
 ]
 }
@@ -4052,11 +4052,11 @@
 "resource": [],
 "acai": [
 {
-"id": "place:Jordan",
-"type": "place",
+"id": "keyterm:Dispossess",
+"type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "نهر الأردن"
+"preferred_label": "يَجْرُدُ مِنْ مِلْكِهِ"
 },
 {
 "id": "person:Israel",
@@ -4066,11 +4066,11 @@
 "preferred_label": "إِسْرَائِيل"
 },
 {
-"id": "keyterm:Dispossess",
-"type": "keyterm",
+"id": "place:Jordan",
+"type": "place",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "يَجْرُدُ مِنْ مِلْكِهِ"
+"preferred_label": "نهر الأردن"
 }
 ]
 }
@@ -4097,18 +4097,18 @@
 "resource": [],
 "acai": [
 {
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "الرَّبّ"
-},
-{
 "id": "keyterm:Dispossess",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "يَجْرُدُ مِنْ مِلْكِهِ"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "الرَّبّ"
 }
 ]
 }
@@ -4135,18 +4135,18 @@
 "resource": [],
 "acai": [
 {
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "الرَّبّ"
-},
-{
 "id": "keyterm:Dispossess",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "يَجْرُدُ مِنْ مِلْكِهِ"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "الرَّبّ"
 }
 ]
 }
@@ -4271,6 +4271,13 @@
 "preferred_label": "تمثال مسبوك"
 },
 {
+"id": "place:Egypt",
+"type": "place",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "مِصْر"
+},
+{
 "id": "keyterm:TheWay",
 "type": "keyterm",
 "confidence": 0.6,
@@ -4283,13 +4290,6 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "الرَّبّ"
-},
-{
-"id": "place:Egypt",
-"type": "place",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "مِصْر"
 }
 ]
 }
@@ -4362,18 +4362,18 @@
 "resource": [],
 "acai": [
 {
-"id": "keyterm:Sin",
-"type": "keyterm",
-"confidence": 0.375,
-"match_method": "canonical",
-"preferred_label": "أَنْ يُخْطِئَ"
-},
-{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.375,
 "match_method": "canonical",
 "preferred_label": "الرَّبّ"
+},
+{
+"id": "keyterm:Sin",
+"type": "keyterm",
+"confidence": 0.375,
+"match_method": "canonical",
+"preferred_label": "أَنْ يُخْطِئَ"
 },
 {
 "id": "realia:Tablet",
@@ -4511,18 +4511,18 @@
 "preferred_label": "قَبَرُوتَ هَتَّأَوَةَ"
 },
 {
-"id": "place:Massah",
-"type": "place",
-"confidence": 0.3,
-"match_method": "canonical",
-"preferred_label": "مَسَّةَ"
-},
-{
 "id": "keyterm:Dispossess",
 "type": "keyterm",
 "confidence": 0.3,
 "match_method": "canonical",
 "preferred_label": "يَجْرُدُ مِنْ مِلْكِهِ"
+},
+{
+"id": "place:Kadesh-barnea",
+"type": "place",
+"confidence": 0.3,
+"match_method": "canonical",
+"preferred_label": "قادش برنيع"
 },
 {
 "id": "keyterm:BelieveIn",
@@ -4532,11 +4532,11 @@
 "preferred_label": "يؤمن بـ"
 },
 {
-"id": "place:Kadesh-barnea",
+"id": "place:Massah",
 "type": "place",
 "confidence": 0.3,
 "match_method": "canonical",
-"preferred_label": "قادش برنيع"
+"preferred_label": "مَسَّةَ"
 }
 ]
 }
@@ -4616,18 +4616,18 @@
 "preferred_label": "تابوت العهد"
 },
 {
-"id": "realia:ArkOfTheCovenant",
-"type": "realia",
-"confidence": 0.54,
-"match_method": "canonical",
-"preferred_label": "تَابُوتُ ٱلْعَهْدِ"
-},
-{
 "id": "realia:Tablet",
 "type": "realia",
 "confidence": 0.54,
 "match_method": "canonical",
 "preferred_label": "لوح"
+},
+{
+"id": "realia:ArkOfTheCovenant",
+"type": "realia",
+"confidence": 0.54,
+"match_method": "canonical",
+"preferred_label": "تَابُوتُ ٱلْعَهْدِ"
 }
 ]
 }
@@ -4691,18 +4691,18 @@
 "preferred_label": "تابوت العهد"
 },
 {
-"id": "realia:ArkOfTheCovenant",
-"type": "realia",
-"confidence": 0.54,
-"match_method": "canonical",
-"preferred_label": "تَابُوتُ ٱلْعَهْدِ"
-},
-{
 "id": "realia:Tablet",
 "type": "realia",
 "confidence": 0.54,
 "match_method": "canonical",
 "preferred_label": "لوح"
+},
+{
+"id": "realia:ArkOfTheCovenant",
+"type": "realia",
+"confidence": 0.54,
+"match_method": "canonical",
+"preferred_label": "تَابُوتُ ٱلْعَهْدِ"
 }
 ]
 }
@@ -4752,11 +4752,11 @@
 "resource": [],
 "acai": [
 {
-"id": "person:Levi.3",
-"type": "person",
+"id": "keyterm:Bless",
+"type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "لَاوِي"
+"preferred_label": "يبارك"
 },
 {
 "id": "keyterm:Covenant",
@@ -4766,11 +4766,18 @@
 "preferred_label": "عهد"
 },
 {
-"id": "group:Levi",
-"type": "group",
+"id": "person:Levi.3",
+"type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "سبط لاوي"
+"preferred_label": "لَاوِي"
+},
+{
+"id": "keyterm:CovenantBox",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "تابوت العهد"
 },
 {
 "id": "deity:Lord",
@@ -4780,18 +4787,11 @@
 "preferred_label": "الرَّبّ"
 },
 {
-"id": "keyterm:Bless",
-"type": "keyterm",
+"id": "group:Levi",
+"type": "group",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "يبارك"
-},
-{
-"id": "keyterm:CovenantBox",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "تابوت العهد"
+"preferred_label": "سبط لاوي"
 },
 {
 "id": "realia:ArkOfTheCovenant",
@@ -4863,13 +4863,6 @@
 "preferred_label": "الرَّبّ"
 },
 {
-"id": "keyterm:TheWay",
-"type": "keyterm",
-"confidence": 0.375,
-"match_method": "canonical",
-"preferred_label": "الطَّرِيق"
-},
-{
 "id": "keyterm:Fear",
 "type": "keyterm",
 "confidence": 0.375,
@@ -4896,6 +4889,13 @@
 "confidence": 0.375,
 "match_method": "canonical",
 "preferred_label": "محبة"
+},
+{
+"id": "keyterm:TheWay",
+"type": "keyterm",
+"confidence": 0.375,
+"match_method": "canonical",
+"preferred_label": "الطَّرِيق"
 }
 ]
 }
@@ -5052,6 +5052,13 @@
 "resource": [],
 "acai": [
 {
+"id": "place:RedSea",
+"type": "place",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "بحر سوف"
+},
+{
 "id": "place:Egypt",
 "type": "place",
 "confidence": 0.6,
@@ -5066,18 +5073,11 @@
 "preferred_label": "الرَّبّ"
 },
 {
-"id": "place:RedSea",
-"type": "place",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "بحر سوف"
-},
-{
-"id": "flora:Cattails",
-"type": "flora",
+"id": "fauna:Horse",
+"type": "fauna",
 "confidence": 0.54,
 "match_method": "canonical",
-"preferred_label": "حَلْفاء"
+"preferred_label": "حِصان"
 },
 {
 "id": "realia:Chariot",
@@ -5087,11 +5087,11 @@
 "preferred_label": "مَرْكَبَة"
 },
 {
-"id": "fauna:Horse",
-"type": "fauna",
+"id": "flora:Cattails",
+"type": "flora",
 "confidence": 0.54,
 "match_method": "canonical",
-"preferred_label": "حِصان"
+"preferred_label": "حَلْفاء"
 }
 ]
 }
@@ -5371,11 +5371,11 @@
 "resource": [],
 "acai": [
 {
-"id": "place:Jordan",
-"type": "place",
+"id": "keyterm:Dispossess",
+"type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "نهر الأردن"
+"preferred_label": "يَجْرُدُ مِنْ مِلْكِهِ"
 },
 {
 "id": "deity:Lord",
@@ -5385,11 +5385,11 @@
 "preferred_label": "الرَّبّ"
 },
 {
-"id": "keyterm:Dispossess",
-"type": "keyterm",
+"id": "place:Jordan",
+"type": "place",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "يَجْرُدُ مِنْ مِلْكِهِ"
+"preferred_label": "نهر الأردن"
 }
 ]
 }
@@ -5416,18 +5416,18 @@
 "resource": [],
 "acai": [
 {
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "الرَّبّ"
-},
-{
 "id": "keyterm:Dispossess",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "يَجْرُدُ مِنْ مِلْكِهِ"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "الرَّبّ"
 },
 {
 "id": "keyterm:EnticedToServe",
@@ -5537,18 +5537,18 @@
 "resource": [],
 "acai": [
 {
-"id": "place:Jordan",
-"type": "place",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "نهر الأردن"
-},
-{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "الرَّبّ"
+},
+{
+"id": "place:Jordan",
+"type": "place",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "نهر الأردن"
 },
 {
 "id": "keyterm:Safety",
@@ -5582,18 +5582,18 @@
 "resource": [],
 "acai": [
 {
-"id": "fauna:Gazelle",
-"type": "fauna",
-"confidence": 0.74,
-"match_method": "canonical",
-"preferred_label": "ظبي"
-},
-{
 "id": "fauna:Deer",
 "type": "fauna",
 "confidence": 0.74,
 "match_method": "canonical",
 "preferred_label": "أيَّل"
+},
+{
+"id": "fauna:Gazelle",
+"type": "fauna",
+"confidence": 0.74,
+"match_method": "canonical",
+"preferred_label": "ظبي"
 },
 {
 "id": "keyterm:Pure",
@@ -5603,11 +5603,11 @@
 "preferred_label": "طَاهِر"
 },
 {
-"id": "deity:Lord",
-"type": "deity",
+"id": "keyterm:Bless",
+"type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "الرَّبّ"
+"preferred_label": "يبارك"
 },
 {
 "id": "keyterm:Defilement",
@@ -5617,11 +5617,11 @@
 "preferred_label": "تنجيس"
 },
 {
-"id": "keyterm:Bless",
-"type": "keyterm",
+"id": "deity:Lord",
+"type": "deity",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "يبارك"
+"preferred_label": "الرَّبّ"
 }
 ]
 }
@@ -5694,18 +5694,18 @@
 "resource": [],
 "acai": [
 {
-"id": "person:Levi.3",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "لَاوِي"
-},
-{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "الرَّبّ"
+},
+{
+"id": "person:Levi.3",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "لَاوِي"
 },
 {
 "id": "group:Levi",
@@ -5800,18 +5800,18 @@
 "preferred_label": "الرَّبّ"
 },
 {
-"id": "fauna:Bull",
-"type": "fauna",
-"confidence": 0.54,
-"match_method": "canonical",
-"preferred_label": "بَقَر"
-},
-{
 "id": "fauna:Goat",
 "type": "fauna",
 "confidence": 0.54,
 "match_method": "canonical",
 "preferred_label": "مَاعِز"
+},
+{
+"id": "fauna:Bull",
+"type": "fauna",
+"confidence": 0.54,
+"match_method": "canonical",
+"preferred_label": "بَقَر"
 },
 {
 "id": "fauna:Flock",
@@ -6029,20 +6029,6 @@
 "resource": [],
 "acai": [
 {
-"id": "keyterm:TheWay",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "الطَّرِيق"
-},
-{
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "الرَّبّ"
-},
-{
 "id": "place:Egypt",
 "type": "place",
 "confidence": 0.6,
@@ -6055,6 +6041,20 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "فدى"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "الرَّبّ"
+},
+{
+"id": "keyterm:TheWay",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "الطَّرِيق"
 }
 ]
 }
@@ -6104,18 +6104,18 @@
 "resource": [],
 "acai": [
 {
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "الرَّبّ"
-},
-{
 "id": "place:Egypt",
 "type": "place",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "مِصْر"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "الرَّبّ"
 }
 ]
 }
@@ -6172,18 +6172,18 @@
 "preferred_label": "التحريم للهلاك"
 },
 {
-"id": "fauna:Bull",
-"type": "fauna",
-"confidence": 0.54,
-"match_method": "canonical",
-"preferred_label": "بَقَر"
-},
-{
 "id": "realia:Sword",
 "type": "realia",
 "confidence": 0.54,
 "match_method": "canonical",
 "preferred_label": "سيف"
+},
+{
+"id": "fauna:Bull",
+"type": "fauna",
+"confidence": 0.54,
+"match_method": "canonical",
+"preferred_label": "بَقَر"
 }
 ]
 }
@@ -6294,18 +6294,18 @@
 "preferred_label": "تنجيس"
 },
 {
-"id": "fauna:Pig",
-"type": "fauna",
-"confidence": 0.54,
-"match_method": "canonical",
-"preferred_label": "خنزير"
-},
-{
 "id": "fauna:Jackal",
 "type": "fauna",
 "confidence": 0.54,
 "match_method": "canonical",
 "preferred_label": "ابْن آوَى"
+},
+{
+"id": "fauna:Pig",
+"type": "fauna",
+"confidence": 0.54,
+"match_method": "canonical",
+"preferred_label": "خنزير"
 }
 ]
 }
@@ -6400,18 +6400,18 @@
 "preferred_label": "مقدس"
 },
 {
-"id": "fauna:Goat",
-"type": "fauna",
-"confidence": 0.54,
-"match_method": "canonical",
-"preferred_label": "مَاعِز"
-},
-{
 "id": "fauna:Kid",
 "type": "fauna",
 "confidence": 0.54,
 "match_method": "canonical",
 "preferred_label": "جَدْي"
+},
+{
+"id": "fauna:Goat",
+"type": "fauna",
+"confidence": 0.54,
+"match_method": "canonical",
+"preferred_label": "مَاعِز"
 }
 ]
 }
@@ -6452,18 +6452,18 @@
 "preferred_label": "مقدس"
 },
 {
-"id": "fauna:Goat",
-"type": "fauna",
-"confidence": 0.54,
-"match_method": "canonical",
-"preferred_label": "مَاعِز"
-},
-{
 "id": "fauna:Kid",
 "type": "fauna",
 "confidence": 0.54,
 "match_method": "canonical",
 "preferred_label": "جَدْي"
+},
+{
+"id": "fauna:Goat",
+"type": "fauna",
+"confidence": 0.54,
+"match_method": "canonical",
+"preferred_label": "مَاعِز"
 }
 ]
 }
@@ -6596,13 +6596,6 @@
 "resource": [],
 "acai": [
 {
-"id": "keyterm:Possess",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "يُمَلِّكُ"
-},
-{
 "id": "person:Levi.3",
 "type": "person",
 "confidence": 0.6,
@@ -6615,6 +6608,13 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "سبط لاوي"
+},
+{
+"id": "keyterm:Possess",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "يُمَلِّكُ"
 }
 ]
 }
@@ -6641,6 +6641,13 @@
 "resource": [],
 "acai": [
 {
+"id": "keyterm:Bless",
+"type": "keyterm",
+"confidence": 0.375,
+"match_method": "canonical",
+"preferred_label": "يبارك"
+},
+{
 "id": "person:Levi.3",
 "type": "person",
 "confidence": 0.375,
@@ -6655,13 +6662,6 @@
 "preferred_label": "يُمَلِّكُ"
 },
 {
-"id": "group:Levi",
-"type": "group",
-"confidence": 0.375,
-"match_method": "canonical",
-"preferred_label": "سبط لاوي"
-},
-{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.375,
@@ -6669,11 +6669,11 @@
 "preferred_label": "الرَّبّ"
 },
 {
-"id": "keyterm:Bless",
-"type": "keyterm",
+"id": "group:Levi",
+"type": "group",
 "confidence": 0.375,
 "match_method": "canonical",
-"preferred_label": "يبارك"
+"preferred_label": "سبط لاوي"
 }
 ]
 }
@@ -6800,18 +6800,18 @@
 "resource": [],
 "acai": [
 {
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "الرَّبّ"
-},
-{
 "id": "keyterm:Bless",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "يبارك"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "الرَّبّ"
 }
 ]
 }
@@ -6976,13 +6976,6 @@
 "resource": [],
 "acai": [
 {
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "الرَّبّ"
-},
-{
 "id": "place:Egypt",
 "type": "place",
 "confidence": 0.6,
@@ -6995,6 +6988,13 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "فدى"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "الرَّبّ"
 }
 ]
 }
@@ -7044,6 +7044,13 @@
 "resource": [],
 "acai": [
 {
+"id": "keyterm:Bless",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "يبارك"
+},
+{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.6,
@@ -7056,13 +7063,6 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "إغواء للخدمة"
-},
-{
-"id": "keyterm:Bless",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "يبارك"
 }
 ]
 }
@@ -7195,13 +7195,6 @@
 "preferred_label": "الرَّبّ"
 },
 {
-"id": "fauna:Flock",
-"type": "fauna",
-"confidence": 0.54,
-"match_method": "canonical",
-"preferred_label": "قطيع"
-},
-{
 "id": "fauna:Bull",
 "type": "fauna",
 "confidence": 0.54,
@@ -7214,6 +7207,13 @@
 "confidence": 0.54,
 "match_method": "canonical",
 "preferred_label": "مَاعِز"
+},
+{
+"id": "fauna:Flock",
+"type": "fauna",
+"confidence": 0.54,
+"match_method": "canonical",
+"preferred_label": "قطيع"
 }
 ]
 }
@@ -7286,13 +7286,6 @@
 "resource": [],
 "acai": [
 {
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "الرَّبّ"
-},
-{
 "id": "place:Egypt",
 "type": "place",
 "confidence": 0.6,
@@ -7305,6 +7298,13 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "فِصْح"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "الرَّبّ"
 }
 ]
 }
@@ -7331,13 +7331,6 @@
 "resource": [],
 "acai": [
 {
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "الرَّبّ"
-},
-{
 "id": "place:Egypt",
 "type": "place",
 "confidence": 0.6,
@@ -7350,6 +7343,13 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "فِصْح"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "الرَّبّ"
 }
 ]
 }
@@ -7466,18 +7466,18 @@
 "preferred_label": "تَقْدِمَة"
 },
 {
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.375,
-"match_method": "canonical",
-"preferred_label": "الرَّبّ"
-},
-{
 "id": "keyterm:Bless",
 "type": "keyterm",
 "confidence": 0.375,
 "match_method": "canonical",
 "preferred_label": "يبارك"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.375,
+"match_method": "canonical",
+"preferred_label": "الرَّبّ"
 },
 {
 "id": "realia:Sickle",
@@ -7525,6 +7525,13 @@
 "preferred_label": "عيد الأسابيع"
 },
 {
+"id": "keyterm:Bless",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "يبارك"
+},
+{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.6,
@@ -7537,13 +7544,6 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "تَقْدِمَة"
-},
-{
-"id": "keyterm:Bless",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "يبارك"
 }
 ]
 }
@@ -7600,18 +7600,18 @@
 "preferred_label": "عيد المظال"
 },
 {
-"id": "realia:ThreshingFloor",
-"type": "realia",
-"confidence": 0.54,
-"match_method": "canonical",
-"preferred_label": "بَيْدَر"
-},
-{
 "id": "realia:Winepress",
 "type": "realia",
 "confidence": 0.54,
 "match_method": "canonical",
 "preferred_label": "مِعْصَرَة"
+},
+{
+"id": "realia:ThreshingFloor",
+"type": "realia",
+"confidence": 0.54,
+"match_method": "canonical",
+"preferred_label": "بَيْدَر"
 }
 ]
 }
@@ -7645,18 +7645,18 @@
 "preferred_label": "عيد الأسابيع"
 },
 {
-"id": "keyterm:FeastOfTabernacles",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "عيد المظال"
-},
-{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "الرَّبّ"
+},
+{
+"id": "keyterm:FeastOfTabernacles",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "عيد المظال"
 },
 {
 "id": "realia:UnleavenedBread",
@@ -7767,18 +7767,18 @@
 "resource": [],
 "acai": [
 {
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "الرَّبّ"
-},
-{
 "id": "keyterm:Dispossess",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "يَجْرُدُ مِنْ مِلْكِهِ"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "الرَّبّ"
 }
 ]
 }
@@ -7833,20 +7833,6 @@
 "preferred_label": "مذبح حجري"
 },
 {
-"id": "realia:TempleAltar",
-"type": "realia",
-"confidence": 0.315,
-"match_method": "canonical",
-"preferred_label": "مذبح الهيكل"
-},
-{
-"id": "realia:Altar",
-"type": "realia",
-"confidence": 0.315,
-"match_method": "canonical",
-"preferred_label": "مَذْبَح"
-},
-{
 "id": "realia:SacredPillar",
 "type": "realia",
 "confidence": 0.315,
@@ -7854,11 +7840,25 @@
 "preferred_label": "نُصُب مُقَدَّس"
 },
 {
+"id": "realia:TempleAltar",
+"type": "realia",
+"confidence": 0.315,
+"match_method": "canonical",
+"preferred_label": "مذبح الهيكل"
+},
+{
 "id": "realia:TabernacleAltar",
 "type": "realia",
 "confidence": 0.315,
 "match_method": "canonical",
 "preferred_label": "مذبح المسكن"
+},
+{
+"id": "realia:Altar",
+"type": "realia",
+"confidence": 0.315,
+"match_method": "canonical",
+"preferred_label": "مَذْبَح"
 }
 ]
 }
@@ -8221,11 +8221,11 @@
 "preferred_label": "الرَّبّ"
 },
 {
-"id": "person:Levi.3",
+"id": "person:Israel",
 "type": "person",
 "confidence": 0.375,
 "match_method": "canonical",
-"preferred_label": "لَاوِي"
+"preferred_label": "إِسْرَائِيل"
 },
 {
 "id": "keyterm:Offering",
@@ -8235,18 +8235,18 @@
 "preferred_label": "تَقْدِمَة"
 },
 {
+"id": "person:Levi.3",
+"type": "person",
+"confidence": 0.375,
+"match_method": "canonical",
+"preferred_label": "لَاوِي"
+},
+{
 "id": "group:Levi",
 "type": "group",
 "confidence": 0.375,
 "match_method": "canonical",
 "preferred_label": "سبط لاوي"
-},
-{
-"id": "person:Israel",
-"type": "person",
-"confidence": 0.375,
-"match_method": "canonical",
-"preferred_label": "إِسْرَائِيل"
 }
 ]
 }
@@ -8287,18 +8287,11 @@
 "preferred_label": "زيت زيتون"
 },
 {
-"id": "fauna:Lamb",
-"type": "fauna",
+"id": "flora:OliveTree",
+"type": "flora",
 "confidence": 0.315,
 "match_method": "canonical",
-"preferred_label": "حَمَل"
-},
-{
-"id": "fauna:Mule",
-"type": "fauna",
-"confidence": 0.315,
-"match_method": "canonical",
-"preferred_label": "بغل"
+"preferred_label": "شَجَرَةُ زَيْتُونٍ"
 },
 {
 "id": "fauna:Bull",
@@ -8308,11 +8301,18 @@
 "preferred_label": "بَقَر"
 },
 {
-"id": "flora:OliveTree",
-"type": "flora",
+"id": "realia:Must",
+"type": "realia",
 "confidence": 0.315,
 "match_method": "canonical",
-"preferred_label": "شَجَرَةُ زَيْتُونٍ"
+"preferred_label": "مسطار"
+},
+{
+"id": "fauna:Goat",
+"type": "fauna",
+"confidence": 0.315,
+"match_method": "canonical",
+"preferred_label": "مَاعِز"
 },
 {
 "id": "fauna:Flock",
@@ -8322,11 +8322,11 @@
 "preferred_label": "قطيع"
 },
 {
-"id": "realia:Must",
-"type": "realia",
+"id": "flora:Grain",
+"type": "flora",
 "confidence": 0.315,
 "match_method": "canonical",
-"preferred_label": "مسطار"
+"preferred_label": "حُبُوب"
 },
 {
 "id": "flora:Vine",
@@ -8336,25 +8336,25 @@
 "preferred_label": "كَرْمَة"
 },
 {
+"id": "fauna:Mule",
+"type": "fauna",
+"confidence": 0.315,
+"match_method": "canonical",
+"preferred_label": "بغل"
+},
+{
+"id": "fauna:Lamb",
+"type": "fauna",
+"confidence": 0.315,
+"match_method": "canonical",
+"preferred_label": "حَمَل"
+},
+{
 "id": "realia:AnointingOil",
 "type": "realia",
 "confidence": 0.315,
 "match_method": "canonical",
 "preferred_label": "دُهْنُ المَسْحَة"
-},
-{
-"id": "flora:Grain",
-"type": "flora",
-"confidence": 0.315,
-"match_method": "canonical",
-"preferred_label": "حُبُوب"
-},
-{
-"id": "fauna:Goat",
-"type": "fauna",
-"confidence": 0.315,
-"match_method": "canonical",
-"preferred_label": "مَاعِز"
 }
 ]
 }
@@ -8809,18 +8809,18 @@
 "resource": [],
 "acai": [
 {
-"id": "place:Egypt",
-"type": "place",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "مِصْر"
-},
-{
 "id": "keyterm:Fear",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "خوف"
+},
+{
+"id": "place:Egypt",
+"type": "place",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "مِصْر"
 },
 {
 "id": "deity:Lord",
@@ -8830,18 +8830,18 @@
 "preferred_label": "الرَّبّ"
 },
 {
-"id": "realia:Chariot",
-"type": "realia",
-"confidence": 0.54,
-"match_method": "canonical",
-"preferred_label": "مَرْكَبَة"
-},
-{
 "id": "fauna:Horse",
 "type": "fauna",
 "confidence": 0.54,
 "match_method": "canonical",
 "preferred_label": "حِصان"
+},
+{
+"id": "realia:Chariot",
+"type": "realia",
+"confidence": 0.54,
+"match_method": "canonical",
+"preferred_label": "مَرْكَبَة"
 }
 ]
 }
@@ -8868,13 +8868,6 @@
 "resource": [],
 "acai": [
 {
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.3,
-"match_method": "canonical",
-"preferred_label": "الرَّبّ"
-},
-{
 "id": "person:Israel",
 "type": "person",
 "confidence": 0.3,
@@ -8887,6 +8880,13 @@
 "confidence": 0.3,
 "match_method": "canonical",
 "preferred_label": "خوف"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.3,
+"match_method": "canonical",
+"preferred_label": "الرَّبّ"
 }
 ]
 }
@@ -9065,25 +9065,11 @@
 "preferred_label": "الرَّبّ"
 },
 {
-"id": "group:Perizzites",
+"id": "group:Hittite",
 "type": "group",
 "confidence": 0.3,
 "match_method": "canonical",
-"preferred_label": "الفِرِزِّيون"
-},
-{
-"id": "place:Canaan",
-"type": "place",
-"confidence": 0.3,
-"match_method": "canonical",
-"preferred_label": "كَنْعَان"
-},
-{
-"id": "keyterm:Possess",
-"type": "keyterm",
-"confidence": 0.3,
-"match_method": "canonical",
-"preferred_label": "يُمَلِّكُ"
+"preferred_label": "الحثيون"
 },
 {
 "id": "group:Amorites",
@@ -9093,11 +9079,25 @@
 "preferred_label": "الأموريون"
 },
 {
-"id": "group:Canaan",
+"id": "group:Hivites",
 "type": "group",
 "confidence": 0.3,
 "match_method": "canonical",
-"preferred_label": "الكنعانيون"
+"preferred_label": "الحويون"
+},
+{
+"id": "keyterm:Proscribe.2",
+"type": "keyterm",
+"confidence": 0.3,
+"match_method": "canonical",
+"preferred_label": "التحريم للهلاك"
+},
+{
+"id": "group:Perizzites",
+"type": "group",
+"confidence": 0.3,
+"match_method": "canonical",
+"preferred_label": "الفِرِزِّيون"
 },
 {
 "id": "person:Heth",
@@ -9121,25 +9121,25 @@
 "preferred_label": "أَنْ يُخْطِئَ"
 },
 {
-"id": "group:Hittite",
-"type": "group",
-"confidence": 0.3,
-"match_method": "canonical",
-"preferred_label": "الحثيون"
-},
-{
-"id": "keyterm:Proscribe.2",
+"id": "keyterm:Possess",
 "type": "keyterm",
 "confidence": 0.3,
 "match_method": "canonical",
-"preferred_label": "التحريم للهلاك"
+"preferred_label": "يُمَلِّكُ"
 },
 {
-"id": "group:Hivites",
+"id": "place:Canaan",
+"type": "place",
+"confidence": 0.3,
+"match_method": "canonical",
+"preferred_label": "كَنْعَان"
+},
+{
+"id": "group:Canaan",
 "type": "group",
 "confidence": 0.3,
 "match_method": "canonical",
-"preferred_label": "الحويون"
+"preferred_label": "الكنعانيون"
 }
 ]
 }
@@ -9173,11 +9173,11 @@
 "preferred_label": "تحت الحصار"
 },
 {
-"id": "realia:Axe",
+"id": "realia:Siege-works",
 "type": "realia",
 "confidence": 0.315,
 "match_method": "canonical",
-"preferred_label": "فَأْس"
+"preferred_label": "أَعْمَالُ ٱلْحِصَارِ"
 },
 {
 "id": "realia:SiegeTower",
@@ -9187,11 +9187,11 @@
 "preferred_label": "بُرْجُ حِصَارٍ"
 },
 {
-"id": "realia:Siege-works",
+"id": "realia:Axe",
 "type": "realia",
 "confidence": 0.315,
 "match_method": "canonical",
-"preferred_label": "أَعْمَالُ ٱلْحِصَارِ"
+"preferred_label": "فَأْس"
 }
 ]
 }
@@ -9218,18 +9218,18 @@
 "resource": [],
 "acai": [
 {
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.375,
-"match_method": "canonical",
-"preferred_label": "الرَّبّ"
-},
-{
 "id": "keyterm:Dispossess",
 "type": "keyterm",
 "confidence": 0.375,
 "match_method": "canonical",
 "preferred_label": "يَجْرُدُ مِنْ مِلْكِهِ"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.375,
+"match_method": "canonical",
+"preferred_label": "الرَّبّ"
 }
 ]
 }
@@ -9517,18 +9517,18 @@
 "resource": [],
 "acai": [
 {
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.375,
-"match_method": "canonical",
-"preferred_label": "الرَّبّ"
-},
-{
 "id": "keyterm:Defilement",
 "type": "keyterm",
 "confidence": 0.375,
 "match_method": "canonical",
 "preferred_label": "تنجيس"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.375,
+"match_method": "canonical",
+"preferred_label": "الرَّبّ"
 },
 {
 "id": "keyterm:Possess",
@@ -9792,6 +9792,20 @@
 "resource": [],
 "acai": [
 {
+"id": "person:Israel",
+"type": "person",
+"confidence": 0.375,
+"match_method": "canonical",
+"preferred_label": "إِسْرَائِيل"
+},
+{
+"id": "keyterm:Truth",
+"type": "keyterm",
+"confidence": 0.375,
+"match_method": "canonical",
+"preferred_label": "حق"
+},
+{
 "id": "keyterm:Foolish",
 "type": "keyterm",
 "confidence": 0.375,
@@ -9804,20 +9818,6 @@
 "confidence": 0.375,
 "match_method": "canonical",
 "preferred_label": "الزنى"
-},
-{
-"id": "keyterm:Truth",
-"type": "keyterm",
-"confidence": 0.375,
-"match_method": "canonical",
-"preferred_label": "حق"
-},
-{
-"id": "person:Israel",
-"type": "person",
-"confidence": 0.375,
-"match_method": "canonical",
-"preferred_label": "إِسْرَائِيل"
 },
 {
 "id": "realia:House",
@@ -10012,18 +10012,11 @@
 "preferred_label": "فَتُورُ"
 },
 {
-"id": "place:Egypt",
-"type": "place",
+"id": "group:Ammon",
+"type": "group",
 "confidence": 0.375,
 "match_method": "canonical",
-"preferred_label": "مِصْر"
-},
-{
-"id": "person:Balaam",
-"type": "person",
-"confidence": 0.375,
-"match_method": "canonical",
-"preferred_label": "بَلْعَامُ"
+"preferred_label": "العمونيون"
 },
 {
 "id": "place:Ammon",
@@ -10033,11 +10026,11 @@
 "preferred_label": "عَمُّون"
 },
 {
-"id": "group:Ammon",
-"type": "group",
+"id": "person:Balaam",
+"type": "person",
 "confidence": 0.375,
 "match_method": "canonical",
-"preferred_label": "العمونيون"
+"preferred_label": "بَلْعَامُ"
 },
 {
 "id": "person:Beor.2",
@@ -10045,6 +10038,20 @@
 "confidence": 0.375,
 "match_method": "canonical",
 "preferred_label": "بَعُور"
+},
+{
+"id": "place:Mesopotamia",
+"type": "place",
+"confidence": 0.375,
+"match_method": "canonical",
+"preferred_label": "مَا بَيْنَ ٱلنَّهْرَيْنِ"
+},
+{
+"id": "place:Egypt",
+"type": "place",
+"confidence": 0.375,
+"match_method": "canonical",
+"preferred_label": "مِصْر"
 },
 {
 "id": "deity:Lord",
@@ -10059,13 +10066,6 @@
 "confidence": 0.375,
 "match_method": "canonical",
 "preferred_label": "موآب"
-},
-{
-"id": "place:Mesopotamia",
-"type": "place",
-"confidence": 0.375,
-"match_method": "canonical",
-"preferred_label": "مَا بَيْنَ ٱلنَّهْرَيْنِ"
 }
 ]
 }
@@ -10092,11 +10092,11 @@
 "resource": [],
 "acai": [
 {
-"id": "deity:Lord",
-"type": "deity",
+"id": "keyterm:Bless",
+"type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "الرَّبّ"
+"preferred_label": "يبارك"
 },
 {
 "id": "person:Balaam",
@@ -10106,11 +10106,11 @@
 "preferred_label": "بَلْعَامُ"
 },
 {
-"id": "keyterm:Bless",
-"type": "keyterm",
+"id": "deity:Lord",
+"type": "deity",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "يبارك"
+"preferred_label": "الرَّبّ"
 },
 {
 "id": "keyterm:Love",
@@ -10282,11 +10282,11 @@
 "resource": [],
 "acai": [
 {
-"id": "deity:Lord",
-"type": "deity",
+"id": "keyterm:Bless",
+"type": "keyterm",
 "confidence": 0.375,
 "match_method": "canonical",
-"preferred_label": "الرَّبّ"
+"preferred_label": "يبارك"
 },
 {
 "id": "keyterm:Dispossess",
@@ -10296,11 +10296,11 @@
 "preferred_label": "يَجْرُدُ مِنْ مِلْكِهِ"
 },
 {
-"id": "keyterm:Bless",
-"type": "keyterm",
+"id": "deity:Lord",
+"type": "deity",
 "confidence": 0.375,
 "match_method": "canonical",
-"preferred_label": "يبارك"
+"preferred_label": "الرَّبّ"
 },
 {
 "id": "realia:Money",
@@ -10577,6 +10577,20 @@
 "resource": [],
 "acai": [
 {
+"id": "person:Miriam",
+"type": "person",
+"confidence": 0.375,
+"match_method": "canonical",
+"preferred_label": "مَرْيَم"
+},
+{
+"id": "keyterm:InfectiousSkinDisease",
+"type": "keyterm",
+"confidence": 0.375,
+"match_method": "canonical",
+"preferred_label": "مَرَضٌ جِلْدِيٌّ مُعْدٍ"
+},
+{
 "id": "person:Levi.3",
 "type": "person",
 "confidence": 0.375,
@@ -10591,20 +10605,6 @@
 "preferred_label": "مِصْر"
 },
 {
-"id": "keyterm:InfectiousSkinDisease",
-"type": "keyterm",
-"confidence": 0.375,
-"match_method": "canonical",
-"preferred_label": "مَرَضٌ جِلْدِيٌّ مُعْدٍ"
-},
-{
-"id": "group:Levi",
-"type": "group",
-"confidence": 0.375,
-"match_method": "canonical",
-"preferred_label": "سبط لاوي"
-},
-{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.375,
@@ -10612,11 +10612,11 @@
 "preferred_label": "الرَّبّ"
 },
 {
-"id": "person:Miriam",
-"type": "person",
+"id": "group:Levi",
+"type": "group",
 "confidence": 0.375,
 "match_method": "canonical",
-"preferred_label": "مَرْيَم"
+"preferred_label": "سبط لاوي"
 }
 ]
 }
@@ -10765,13 +10765,6 @@
 "resource": [],
 "acai": [
 {
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.375,
-"match_method": "canonical",
-"preferred_label": "الرَّبّ"
-},
-{
 "id": "place:Egypt",
 "type": "place",
 "confidence": 0.375,
@@ -10784,6 +10777,13 @@
 "confidence": 0.375,
 "match_method": "canonical",
 "preferred_label": "فدى"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.375,
+"match_method": "canonical",
+"preferred_label": "الرَّبّ"
 }
 ]
 }
@@ -10810,18 +10810,18 @@
 "resource": [],
 "acai": [
 {
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.375,
-"match_method": "canonical",
-"preferred_label": "الرَّبّ"
-},
-{
 "id": "keyterm:Bless",
 "type": "keyterm",
 "confidence": 0.375,
 "match_method": "canonical",
 "preferred_label": "يبارك"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.375,
+"match_method": "canonical",
+"preferred_label": "الرَّبّ"
 },
 {
 "id": "flora:Barley",
@@ -11067,18 +11067,11 @@
 "preferred_label": "الرَّبّ"
 },
 {
-"id": "place:Egypt",
-"type": "place",
-"confidence": 0.3,
-"match_method": "canonical",
-"preferred_label": "مِصْر"
-},
-{
-"id": "keyterm:Possess",
+"id": "keyterm:Dispossess",
 "type": "keyterm",
 "confidence": 0.3,
 "match_method": "canonical",
-"preferred_label": "يُمَلِّكُ"
+"preferred_label": "يَجْرُدُ مِنْ مِلْكِهِ"
 },
 {
 "id": "keyterm:Fear",
@@ -11088,11 +11081,18 @@
 "preferred_label": "خوف"
 },
 {
-"id": "keyterm:Dispossess",
+"id": "keyterm:Possess",
 "type": "keyterm",
 "confidence": 0.3,
 "match_method": "canonical",
-"preferred_label": "يَجْرُدُ مِنْ مِلْكِهِ"
+"preferred_label": "يُمَلِّكُ"
+},
+{
+"id": "place:Egypt",
+"type": "place",
+"confidence": 0.3,
+"match_method": "canonical",
+"preferred_label": "مِصْر"
 }
 ]
 }
@@ -11126,13 +11126,6 @@
 "preferred_label": "الرَّبّ"
 },
 {
-"id": "keyterm:Possess",
-"type": "keyterm",
-"confidence": 0.375,
-"match_method": "canonical",
-"preferred_label": "يُمَلِّكُ"
-},
-{
 "id": "keyterm:Dispossess",
 "type": "keyterm",
 "confidence": 0.375,
@@ -11140,11 +11133,11 @@
 "preferred_label": "يَجْرُدُ مِنْ مِلْكِهِ"
 },
 {
-"id": "flora:Wheat",
-"type": "flora",
-"confidence": 0.315,
+"id": "keyterm:Possess",
+"type": "keyterm",
+"confidence": 0.375,
 "match_method": "canonical",
-"preferred_label": "قَمْح"
+"preferred_label": "يُمَلِّكُ"
 },
 {
 "id": "realia:Basket",
@@ -11152,6 +11145,13 @@
 "confidence": 0.315,
 "match_method": "canonical",
 "preferred_label": "سَلَّة"
+},
+{
+"id": "flora:Wheat",
+"type": "flora",
+"confidence": 0.315,
+"match_method": "canonical",
+"preferred_label": "قَمْح"
 },
 {
 "id": "flora:Sorghum",
@@ -11208,18 +11208,18 @@
 "resource": [],
 "acai": [
 {
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "الرَّبّ"
-},
-{
 "id": "place:Egypt",
 "type": "place",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "مِصْر"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "الرَّبّ"
 },
 {
 "id": "place:Paddan-aram",
@@ -11260,13 +11260,6 @@
 "resource": [],
 "acai": [
 {
-"id": "keyterm:Work",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "عَمَل"
-},
-{
 "id": "place:Egypt",
 "type": "place",
 "confidence": 0.6,
@@ -11279,6 +11272,13 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "مِصْرِيُّون"
+},
+{
+"id": "keyterm:Work",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "عَمَل"
 }
 ]
 }
@@ -11425,18 +11425,18 @@
 "resource": [],
 "acai": [
 {
+"id": "keyterm:Bless",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "يبارك"
+},
+{
 "id": "person:Israel",
 "type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "إِسْرَائِيل"
-},
-{
-"id": "keyterm:LandFlowingOfMilkAndHoney",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "أَرْضٌ تَفيضُ لَبَنًا وعَسَلًا"
 },
 {
 "id": "keyterm:Swear",
@@ -11446,11 +11446,11 @@
 "preferred_label": "حلف"
 },
 {
-"id": "keyterm:Bless",
+"id": "keyterm:LandFlowingOfMilkAndHoney",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "يبارك"
+"preferred_label": "أَرْضٌ تَفيضُ لَبَنًا وعَسَلًا"
 }
 ]
 }
@@ -11712,6 +11712,13 @@
 "preferred_label": "فريضة"
 },
 {
+"id": "person:Israel",
+"type": "person",
+"confidence": 0.375,
+"match_method": "canonical",
+"preferred_label": "إِسْرَائِيل"
+},
+{
 "id": "person:Levi.3",
 "type": "person",
 "confidence": 0.375,
@@ -11731,13 +11738,6 @@
 "confidence": 0.375,
 "match_method": "canonical",
 "preferred_label": "سبط لاوي"
-},
-{
-"id": "person:Israel",
-"type": "person",
-"confidence": 0.375,
-"match_method": "canonical",
-"preferred_label": "إِسْرَائِيل"
 }
 ]
 }
@@ -11771,74 +11771,11 @@
 "preferred_label": "جَبَل جِرِزِّيمَ"
 },
 {
-"id": "place:Jordan",
-"type": "place",
-"confidence": 0.375,
-"match_method": "canonical",
-"preferred_label": "نهر الأردن"
-},
-{
-"id": "person:Levi.3",
-"type": "person",
-"confidence": 0.375,
-"match_method": "canonical",
-"preferred_label": "لَاوِي"
-},
-{
-"id": "group:Benjamin",
-"type": "group",
-"confidence": 0.375,
-"match_method": "canonical",
-"preferred_label": "سِبْط بَنْيَامِينَ"
-},
-{
-"id": "person:Simeon.5",
-"type": "person",
-"confidence": 0.375,
-"match_method": "canonical",
-"preferred_label": "شِمْعون"
-},
-{
-"id": "person:Judah.4",
-"type": "person",
-"confidence": 0.375,
-"match_method": "canonical",
-"preferred_label": "يهوذا"
-},
-{
-"id": "group:Issachar",
-"type": "group",
-"confidence": 0.375,
-"match_method": "canonical",
-"preferred_label": "سبط يساكر"
-},
-{
 "id": "group:Simeon",
 "type": "group",
 "confidence": 0.375,
 "match_method": "canonical",
 "preferred_label": "سبط شمعون"
-},
-{
-"id": "person:Moses",
-"type": "person",
-"confidence": 0.375,
-"match_method": "canonical",
-"preferred_label": "مُوسَى"
-},
-{
-"id": "group:Levi",
-"type": "group",
-"confidence": 0.375,
-"match_method": "canonical",
-"preferred_label": "سبط لاوي"
-},
-{
-"id": "person:Issachar",
-"type": "person",
-"confidence": 0.375,
-"match_method": "canonical",
-"preferred_label": "يَسَّاكَر"
 },
 {
 "id": "person:Joseph.10",
@@ -11848,6 +11785,20 @@
 "preferred_label": "يُوسُف"
 },
 {
+"id": "person:Issachar",
+"type": "person",
+"confidence": 0.375,
+"match_method": "canonical",
+"preferred_label": "يَسَّاكَر"
+},
+{
+"id": "person:Simeon.5",
+"type": "person",
+"confidence": 0.375,
+"match_method": "canonical",
+"preferred_label": "شِمْعون"
+},
+{
 "id": "keyterm:Bless",
 "type": "keyterm",
 "confidence": 0.375,
@@ -11855,18 +11806,67 @@
 "preferred_label": "يبارك"
 },
 {
-"id": "person:Benjamin",
-"type": "person",
-"confidence": 0.375,
-"match_method": "canonical",
-"preferred_label": "بَنْيَامِين"
-},
-{
 "id": "group:Judah",
 "type": "group",
 "confidence": 0.375,
 "match_method": "canonical",
 "preferred_label": "سِبْطُ يَهوذَا"
+},
+{
+"id": "person:Levi.3",
+"type": "person",
+"confidence": 0.375,
+"match_method": "canonical",
+"preferred_label": "لَاوِي"
+},
+{
+"id": "place:Jordan",
+"type": "place",
+"confidence": 0.375,
+"match_method": "canonical",
+"preferred_label": "نهر الأردن"
+},
+{
+"id": "person:Judah.4",
+"type": "person",
+"confidence": 0.375,
+"match_method": "canonical",
+"preferred_label": "يهوذا"
+},
+{
+"id": "person:Moses",
+"type": "person",
+"confidence": 0.375,
+"match_method": "canonical",
+"preferred_label": "مُوسَى"
+},
+{
+"id": "group:Benjamin",
+"type": "group",
+"confidence": 0.375,
+"match_method": "canonical",
+"preferred_label": "سِبْط بَنْيَامِينَ"
+},
+{
+"id": "group:Issachar",
+"type": "group",
+"confidence": 0.375,
+"match_method": "canonical",
+"preferred_label": "سبط يساكر"
+},
+{
+"id": "group:Levi",
+"type": "group",
+"confidence": 0.375,
+"match_method": "canonical",
+"preferred_label": "سبط لاوي"
+},
+{
+"id": "person:Benjamin",
+"type": "person",
+"confidence": 0.375,
+"match_method": "canonical",
+"preferred_label": "بَنْيَامِين"
 }
 ]
 }
@@ -12065,18 +12065,18 @@
 "resource": [],
 "acai": [
 {
-"id": "keyterm:Curse",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "لَعْن"
-},
-{
 "id": "keyterm:Instruction",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "تعليم"
+},
+{
+"id": "keyterm:Curse",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "لَعْن"
 },
 {
 "id": "keyterm:Surely",
@@ -12430,18 +12430,18 @@
 "resource": [],
 "acai": [
 {
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "الرَّبّ"
-},
-{
 "id": "keyterm:Saying",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "مَثَل"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "الرَّبّ"
 }
 ]
 }
@@ -12475,13 +12475,6 @@
 "preferred_label": "إغواء للخدمة"
 },
 {
-"id": "fauna:Locust",
-"type": "fauna",
-"confidence": 0.315,
-"match_method": "canonical",
-"preferred_label": "جَرَاد"
-},
-{
 "id": "flora:Barley",
 "type": "flora",
 "confidence": 0.315,
@@ -12489,11 +12482,11 @@
 "preferred_label": "شعير"
 },
 {
-"id": "fauna:Maggot",
+"id": "fauna:Locust",
 "type": "fauna",
 "confidence": 0.315,
 "match_method": "canonical",
-"preferred_label": "دودة"
+"preferred_label": "جَرَاد"
 },
 {
 "id": "realia:Wine",
@@ -12503,6 +12496,13 @@
 "preferred_label": "خَمْر"
 },
 {
+"id": "flora:Coriander",
+"type": "flora",
+"confidence": 0.315,
+"match_method": "canonical",
+"preferred_label": "كُزْبَرَة"
+},
+{
 "id": "flora:Vine",
 "type": "flora",
 "confidence": 0.315,
@@ -12510,11 +12510,11 @@
 "preferred_label": "كَرْمَة"
 },
 {
-"id": "flora:Coriander",
-"type": "flora",
+"id": "fauna:Maggot",
+"type": "fauna",
 "confidence": 0.315,
 "match_method": "canonical",
-"preferred_label": "كُزْبَرَة"
+"preferred_label": "دودة"
 }
 ]
 }
@@ -12632,18 +12632,18 @@
 "resource": [],
 "acai": [
 {
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.3,
-"match_method": "canonical",
-"preferred_label": "الرَّبّ"
-},
-{
 "id": "keyterm:KindlyDisposed",
 "type": "keyterm",
 "confidence": 0.3,
 "match_method": "canonical",
 "preferred_label": "يترأف"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.3,
+"match_method": "canonical",
+"preferred_label": "الرَّبّ"
 },
 {
 "id": "realia:OliveOil",
@@ -12653,32 +12653,11 @@
 "preferred_label": "زيت زيتون"
 },
 {
-"id": "flora:Wheat",
-"type": "flora",
-"confidence": 0.24,
-"match_method": "canonical",
-"preferred_label": "قَمْح"
-},
-{
-"id": "fauna:Mule",
-"type": "fauna",
-"confidence": 0.24,
-"match_method": "canonical",
-"preferred_label": "بغل"
-},
-{
 "id": "fauna:Vulture",
 "type": "fauna",
 "confidence": 0.24,
 "match_method": "canonical",
 "preferred_label": "نسر"
-},
-{
-"id": "fauna:Bull",
-"type": "fauna",
-"confidence": 0.24,
-"match_method": "canonical",
-"preferred_label": "بَقَر"
 },
 {
 "id": "flora:OliveTree",
@@ -12688,11 +12667,18 @@
 "preferred_label": "شَجَرَةُ زَيْتُونٍ"
 },
 {
-"id": "fauna:Flock",
+"id": "fauna:Bull",
 "type": "fauna",
 "confidence": 0.24,
 "match_method": "canonical",
-"preferred_label": "قطيع"
+"preferred_label": "بَقَر"
+},
+{
+"id": "flora:Wheat",
+"type": "flora",
+"confidence": 0.24,
+"match_method": "canonical",
+"preferred_label": "قَمْح"
 },
 {
 "id": "realia:Must",
@@ -12700,27 +12686,6 @@
 "confidence": 0.24,
 "match_method": "canonical",
 "preferred_label": "مسطار"
-},
-{
-"id": "flora:Vine",
-"type": "flora",
-"confidence": 0.24,
-"match_method": "canonical",
-"preferred_label": "كَرْمَة"
-},
-{
-"id": "realia:AnointingOil",
-"type": "realia",
-"confidence": 0.24,
-"match_method": "canonical",
-"preferred_label": "دُهْنُ المَسْحَة"
-},
-{
-"id": "flora:Grain",
-"type": "flora",
-"confidence": 0.24,
-"match_method": "canonical",
-"preferred_label": "حُبُوب"
 },
 {
 "id": "flora:Sorghum",
@@ -12735,6 +12700,41 @@
 "confidence": 0.24,
 "match_method": "canonical",
 "preferred_label": "مَاعِز"
+},
+{
+"id": "fauna:Flock",
+"type": "fauna",
+"confidence": 0.24,
+"match_method": "canonical",
+"preferred_label": "قطيع"
+},
+{
+"id": "flora:Grain",
+"type": "flora",
+"confidence": 0.24,
+"match_method": "canonical",
+"preferred_label": "حُبُوب"
+},
+{
+"id": "flora:Vine",
+"type": "flora",
+"confidence": 0.24,
+"match_method": "canonical",
+"preferred_label": "كَرْمَة"
+},
+{
+"id": "fauna:Mule",
+"type": "fauna",
+"confidence": 0.24,
+"match_method": "canonical",
+"preferred_label": "بغل"
+},
+{
+"id": "realia:AnointingOil",
+"type": "realia",
+"confidence": 0.24,
+"match_method": "canonical",
+"preferred_label": "دُهْنُ المَسْحَة"
 }
 ]
 }
@@ -12907,6 +12907,13 @@
 "preferred_label": "جَبَلُ سيناءَ"
 },
 {
+"id": "person:Israel",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "إِسْرَائِيل"
+},
+{
 "id": "keyterm:Covenant",
 "type": "keyterm",
 "confidence": 0.6,
@@ -12919,13 +12926,6 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "مُوسَى"
-},
-{
-"id": "person:Israel",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "إِسْرَائِيل"
 },
 {
 "id": "deity:Lord",
@@ -12973,6 +12973,13 @@
 "preferred_label": "جَبَلُ سيناءَ"
 },
 {
+"id": "person:Israel",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "إِسْرَائِيل"
+},
+{
 "id": "keyterm:Covenant",
 "type": "keyterm",
 "confidence": 0.6,
@@ -12985,13 +12992,6 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "مُوسَى"
-},
-{
-"id": "person:Israel",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "إِسْرَائِيل"
 },
 {
 "id": "deity:Lord",
@@ -13085,11 +13085,11 @@
 "preferred_label": "الرَّبّ"
 },
 {
-"id": "flora:Vine",
-"type": "flora",
+"id": "realia:Cloak",
+"type": "realia",
 "confidence": 0.315,
 "match_method": "canonical",
-"preferred_label": "كَرْمَة"
+"preferred_label": "رِدَاء"
 },
 {
 "id": "realia:Wine",
@@ -13099,11 +13099,11 @@
 "preferred_label": "خَمْر"
 },
 {
-"id": "realia:Cloak",
-"type": "realia",
+"id": "flora:Vine",
+"type": "flora",
 "confidence": 0.315,
 "match_method": "canonical",
-"preferred_label": "رِدَاء"
+"preferred_label": "كَرْمَة"
 }
 ]
 }
@@ -13130,18 +13130,18 @@
 "resource": [],
 "acai": [
 {
-"id": "keyterm:HaveInsight",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "امْتِلَاكُ بَصِيرَةٍ"
-},
-{
 "id": "keyterm:Covenant",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "عهد"
+},
+{
+"id": "keyterm:HaveInsight",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "امْتِلَاكُ بَصِيرَةٍ"
 }
 ]
 }
@@ -13213,18 +13213,18 @@
 "preferred_label": "الرَّبّ"
 },
 {
-"id": "keyterm:Oath",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "قَسَم"
-},
-{
 "id": "keyterm:Covenant",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "عهد"
+},
+{
+"id": "keyterm:Oath",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "قَسَم"
 }
 ]
 }
@@ -13281,18 +13281,18 @@
 "preferred_label": "الرَّبّ"
 },
 {
-"id": "keyterm:Oath",
-"type": "keyterm",
-"confidence": 0.375,
-"match_method": "canonical",
-"preferred_label": "قَسَم"
-},
-{
 "id": "keyterm:Covenant",
 "type": "keyterm",
 "confidence": 0.375,
 "match_method": "canonical",
 "preferred_label": "عهد"
+},
+{
+"id": "keyterm:Oath",
+"type": "keyterm",
+"confidence": 0.375,
+"match_method": "canonical",
+"preferred_label": "قَسَم"
 }
 ]
 }
@@ -13373,11 +13373,11 @@
 "resource": [],
 "acai": [
 {
-"id": "keyterm:Oath",
+"id": "keyterm:Bless",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "قَسَم"
+"preferred_label": "يبارك"
 },
 {
 "id": "keyterm:IntactState",
@@ -13387,11 +13387,11 @@
 "preferred_label": "سلام"
 },
 {
-"id": "keyterm:Bless",
+"id": "keyterm:Oath",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "يبارك"
+"preferred_label": "قَسَم"
 }
 ]
 }
@@ -13418,6 +13418,13 @@
 "resource": [],
 "acai": [
 {
+"id": "keyterm:Ardour",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "غَيْرَة"
+},
+{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.6,
@@ -13430,13 +13437,6 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "يَغْفِرُ"
-},
-{
-"id": "keyterm:Ardour",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "غَيْرَة"
 },
 {
 "id": "realia:Scroll",
@@ -13616,18 +13616,18 @@
 "resource": [],
 "acai": [
 {
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "الرَّبّ"
-},
-{
 "id": "keyterm:Instruction",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "تعليم"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "الرَّبّ"
 }
 ]
 }
@@ -13708,18 +13708,18 @@
 "resource": [],
 "acai": [
 {
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "الرَّبّ"
-},
-{
 "id": "keyterm:Dispossess",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "يَجْرُدُ مِنْ مِلْكِهِ"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "الرَّبّ"
 }
 ]
 }
@@ -13746,13 +13746,6 @@
 "resource": [],
 "acai": [
 {
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "الرَّبّ"
-},
-{
 "id": "keyterm:Circumsize.2",
 "type": "keyterm",
 "confidence": 0.6,
@@ -13765,6 +13758,13 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "محبة"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "الرَّبّ"
 }
 ]
 }
@@ -13876,18 +13876,18 @@
 "resource": [],
 "acai": [
 {
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "الرَّبّ"
-},
-{
 "id": "keyterm:Instruction",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "تعليم"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "الرَّبّ"
 },
 {
 "id": "realia:Scroll",
@@ -13990,6 +13990,27 @@
 "resource": [],
 "acai": [
 {
+"id": "keyterm:Dispossess",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "يَجْرُدُ مِنْ مِلْكِهِ"
+},
+{
+"id": "keyterm:Love",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "محبة"
+},
+{
+"id": "keyterm:Bless",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "يبارك"
+},
+{
 "id": "keyterm:TheWay",
 "type": "keyterm",
 "confidence": 0.6,
@@ -14002,27 +14023,6 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "الرَّبّ"
-},
-{
-"id": "keyterm:Bless",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "يبارك"
-},
-{
-"id": "keyterm:Love",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "محبة"
-},
-{
-"id": "keyterm:Dispossess",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "يَجْرُدُ مِنْ مِلْكِهِ"
 }
 ]
 }
@@ -14133,13 +14133,6 @@
 "preferred_label": "قِيَادَة"
 },
 {
-"id": "person:Moses",
-"type": "person",
-"confidence": 0.375,
-"match_method": "canonical",
-"preferred_label": "مُوسَى"
-},
-{
 "id": "person:Israel",
 "type": "person",
 "confidence": 0.375,
@@ -14147,18 +14140,25 @@
 "preferred_label": "إِسْرَائِيل"
 },
 {
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.375,
-"match_method": "canonical",
-"preferred_label": "الرَّبّ"
-},
-{
 "id": "place:Jordan",
 "type": "place",
 "confidence": 0.375,
 "match_method": "canonical",
 "preferred_label": "نهر الأردن"
+},
+{
+"id": "person:Moses",
+"type": "person",
+"confidence": 0.375,
+"match_method": "canonical",
+"preferred_label": "مُوسَى"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.375,
+"match_method": "canonical",
+"preferred_label": "الرَّبّ"
 }
 ]
 }
@@ -14199,6 +14199,13 @@
 "preferred_label": "قِيَادَة"
 },
 {
+"id": "keyterm:Dispossess",
+"type": "keyterm",
+"confidence": 0.375,
+"match_method": "canonical",
+"preferred_label": "يَجْرُدُ مِنْ مِلْكِهِ"
+},
+{
 "id": "person:Joshua.2",
 "type": "person",
 "confidence": 0.375,
@@ -14211,13 +14218,6 @@
 "confidence": 0.375,
 "match_method": "canonical",
 "preferred_label": "نهر الأردن"
-},
-{
-"id": "keyterm:Dispossess",
-"type": "keyterm",
-"confidence": 0.375,
-"match_method": "canonical",
-"preferred_label": "يَجْرُدُ مِنْ مِلْكِهِ"
 }
 ]
 }
@@ -14244,6 +14244,13 @@
 "resource": [],
 "acai": [
 {
+"id": "person:Joshua.2",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "يَشُوعُ"
+},
+{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.6,
@@ -14256,13 +14263,6 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "يَجْرُدُ مِنْ مِلْكِهِ"
-},
-{
-"id": "person:Joshua.2",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "يَشُوعُ"
 }
 ]
 }
@@ -14289,13 +14289,6 @@
 "resource": [],
 "acai": [
 {
-"id": "group:Amorites",
-"type": "group",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "الأموريون"
-},
-{
 "id": "person:Og",
 "type": "person",
 "confidence": 0.6,
@@ -14308,6 +14301,13 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "سِيحُونُ"
+},
+{
+"id": "group:Amorites",
+"type": "group",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "الأموريون"
 },
 {
 "id": "deity:Lord",
@@ -14410,11 +14410,11 @@
 "resource": [],
 "acai": [
 {
-"id": "person:Moses",
+"id": "person:Israel",
 "type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "مُوسَى"
+"preferred_label": "إِسْرَائِيل"
 },
 {
 "id": "person:Joshua.2",
@@ -14424,11 +14424,11 @@
 "preferred_label": "يَشُوعُ"
 },
 {
-"id": "person:Israel",
+"id": "person:Moses",
 "type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "إِسْرَائِيل"
+"preferred_label": "مُوسَى"
 },
 {
 "id": "deity:Lord",
@@ -14507,25 +14507,11 @@
 "resource": [],
 "acai": [
 {
-"id": "person:Levi.3",
+"id": "person:Israel",
 "type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "لَاوِي"
-},
-{
-"id": "keyterm:Covenant",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "عهد"
-},
-{
-"id": "person:Moses",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "مُوسَى"
+"preferred_label": "إِسْرَائِيل"
 },
 {
 "id": "keyterm:Instruction",
@@ -14535,18 +14521,32 @@
 "preferred_label": "تعليم"
 },
 {
-"id": "group:Levi",
-"type": "group",
+"id": "keyterm:Covenant",
+"type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "سبط لاوي"
+"preferred_label": "عهد"
 },
 {
-"id": "person:Israel",
+"id": "person:Levi.3",
 "type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "إِسْرَائِيل"
+"preferred_label": "لَاوِي"
+},
+{
+"id": "person:Moses",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "مُوسَى"
+},
+{
+"id": "keyterm:CovenantBox",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "تابوت العهد"
 },
 {
 "id": "deity:Lord",
@@ -14556,11 +14556,11 @@
 "preferred_label": "الرَّبّ"
 },
 {
-"id": "keyterm:CovenantBox",
-"type": "keyterm",
+"id": "group:Levi",
+"type": "group",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "تابوت العهد"
+"preferred_label": "سبط لاوي"
 },
 {
 "id": "realia:ArkOfTheCovenant",
@@ -14594,11 +14594,11 @@
 "resource": [],
 "acai": [
 {
-"id": "person:Moses",
+"id": "person:Israel",
 "type": "person",
 "confidence": 0.375,
 "match_method": "canonical",
-"preferred_label": "مُوسَى"
+"preferred_label": "إِسْرَائِيل"
 },
 {
 "id": "keyterm:Instruction",
@@ -14608,18 +14608,18 @@
 "preferred_label": "تعليم"
 },
 {
+"id": "person:Moses",
+"type": "person",
+"confidence": 0.375,
+"match_method": "canonical",
+"preferred_label": "مُوسَى"
+},
+{
 "id": "keyterm:FeastOfTabernacles",
 "type": "keyterm",
 "confidence": 0.375,
 "match_method": "canonical",
 "preferred_label": "عيد المظال"
-},
-{
-"id": "person:Israel",
-"type": "person",
-"confidence": 0.375,
-"match_method": "canonical",
-"preferred_label": "إِسْرَائِيل"
 },
 {
 "id": "deity:Lord",
@@ -14667,6 +14667,13 @@
 "preferred_label": "الرَّبّ"
 },
 {
+"id": "keyterm:Dispossess",
+"type": "keyterm",
+"confidence": 0.375,
+"match_method": "canonical",
+"preferred_label": "يَجْرُدُ مِنْ مِلْكِهِ"
+},
+{
 "id": "keyterm:Instruction",
 "type": "keyterm",
 "confidence": 0.375,
@@ -14679,13 +14686,6 @@
 "confidence": 0.375,
 "match_method": "canonical",
 "preferred_label": "نهر الأردن"
-},
-{
-"id": "keyterm:Dispossess",
-"type": "keyterm",
-"confidence": 0.375,
-"match_method": "canonical",
-"preferred_label": "يَجْرُدُ مِنْ مِلْكِهِ"
 }
 ]
 }
@@ -14712,11 +14712,11 @@
 "resource": [],
 "acai": [
 {
-"id": "place:Jordan",
-"type": "place",
+"id": "keyterm:Dispossess",
+"type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "نهر الأردن"
+"preferred_label": "يَجْرُدُ مِنْ مِلْكِهِ"
 },
 {
 "id": "deity:Lord",
@@ -14726,11 +14726,11 @@
 "preferred_label": "الرَّبّ"
 },
 {
-"id": "keyterm:Dispossess",
-"type": "keyterm",
+"id": "place:Jordan",
+"type": "place",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "يَجْرُدُ مِنْ مِلْكِهِ"
+"preferred_label": "نهر الأردن"
 },
 {
 "id": "keyterm:Fear",
@@ -14794,18 +14794,18 @@
 "preferred_label": "الرَّبّ"
 },
 {
-"id": "person:Moses",
-"type": "person",
-"confidence": 0.375,
-"match_method": "canonical",
-"preferred_label": "مُوسَى"
-},
-{
 "id": "person:Joshua.2",
 "type": "person",
 "confidence": 0.375,
 "match_method": "canonical",
 "preferred_label": "يَشُوعُ"
+},
+{
+"id": "person:Moses",
+"type": "person",
+"confidence": 0.375,
+"match_method": "canonical",
+"preferred_label": "مُوسَى"
 },
 {
 "id": "realia:TentOfMeeting",
@@ -14860,18 +14860,18 @@
 "preferred_label": "مُوسَى"
 },
 {
-"id": "keyterm:Covenant",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "عهد"
-},
-{
 "id": "keyterm:PlayTheProstitute",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "الزنى"
+},
+{
+"id": "keyterm:Covenant",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "عهد"
 }
 ]
 }
@@ -14982,13 +14982,6 @@
 "preferred_label": "الرَّبّ"
 },
 {
-"id": "keyterm:EnticedToServe",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "إغواء للخدمة"
-},
-{
 "id": "keyterm:Swear",
 "type": "keyterm",
 "confidence": 0.6,
@@ -15001,6 +14994,13 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "عهد"
+},
+{
+"id": "keyterm:EnticedToServe",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "إغواء للخدمة"
 }
 ]
 }
@@ -15127,6 +15127,13 @@
 "resource": [],
 "acai": [
 {
+"id": "person:Joshua.2",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "يَشُوعُ"
+},
+{
 "id": "person:Israel",
 "type": "person",
 "confidence": 0.6,
@@ -15139,13 +15146,6 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "حلف"
-},
-{
-"id": "person:Joshua.2",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "يَشُوعُ"
 },
 {
 "id": "person:Nun",
@@ -15179,6 +15179,13 @@
 "resource": [],
 "acai": [
 {
+"id": "person:Joshua.2",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "يَشُوعُ"
+},
+{
 "id": "person:Israel",
 "type": "person",
 "confidence": 0.6,
@@ -15191,13 +15198,6 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "حلف"
-},
-{
-"id": "person:Joshua.2",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "يَشُوعُ"
 },
 {
 "id": "person:Nun",
@@ -15238,11 +15238,11 @@
 "preferred_label": "مُوسَى"
 },
 {
-"id": "person:Levi.3",
-"type": "person",
+"id": "keyterm:Instruction",
+"type": "keyterm",
 "confidence": 0.375,
 "match_method": "canonical",
-"preferred_label": "لَاوِي"
+"preferred_label": "تعليم"
 },
 {
 "id": "keyterm:Covenant",
@@ -15252,11 +15252,18 @@
 "preferred_label": "عهد"
 },
 {
-"id": "keyterm:Instruction",
+"id": "person:Levi.3",
+"type": "person",
+"confidence": 0.375,
+"match_method": "canonical",
+"preferred_label": "لَاوِي"
+},
+{
+"id": "keyterm:CovenantBox",
 "type": "keyterm",
 "confidence": 0.375,
 "match_method": "canonical",
-"preferred_label": "تعليم"
+"preferred_label": "تابوت العهد"
 },
 {
 "id": "keyterm:Complete",
@@ -15266,13 +15273,6 @@
 "preferred_label": "كَامِل"
 },
 {
-"id": "group:Levi",
-"type": "group",
-"confidence": 0.375,
-"match_method": "canonical",
-"preferred_label": "سبط لاوي"
-},
-{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.375,
@@ -15280,11 +15280,11 @@
 "preferred_label": "الرَّبّ"
 },
 {
-"id": "keyterm:CovenantBox",
-"type": "keyterm",
+"id": "group:Levi",
+"type": "group",
 "confidence": 0.375,
 "match_method": "canonical",
-"preferred_label": "تابوت العهد"
+"preferred_label": "سبط لاوي"
 },
 {
 "id": "realia:ArkOfTheCovenant",
@@ -15332,13 +15332,6 @@
 "preferred_label": "عهد"
 },
 {
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.65,
-"match_method": "canonical",
-"preferred_label": "الرَّبّ"
-},
-{
 "id": "keyterm:CovenantBox",
 "type": "keyterm",
 "confidence": 0.65,
@@ -15346,11 +15339,25 @@
 "preferred_label": "تابوت العهد"
 },
 {
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.65,
+"match_method": "canonical",
+"preferred_label": "الرَّبّ"
+},
+{
 "id": "realia:ArkOfTheCovenant",
 "type": "realia",
 "confidence": 0.59,
 "match_method": "canonical",
 "preferred_label": "تَابُوتُ ٱلْعَهْدِ"
+},
+{
+"id": "keyterm:Instruction",
+"type": "keyterm",
+"confidence": 0.375,
+"match_method": "canonical",
+"preferred_label": "تعليم"
 },
 {
 "id": "person:Levi.3",
@@ -15365,13 +15372,6 @@
 "confidence": 0.375,
 "match_method": "canonical",
 "preferred_label": "مُوسَى"
-},
-{
-"id": "keyterm:Instruction",
-"type": "keyterm",
-"confidence": 0.375,
-"match_method": "canonical",
-"preferred_label": "تعليم"
 },
 {
 "id": "group:Levi",
@@ -15914,18 +15914,18 @@
 "preferred_label": "إِسْرَائِيل"
 },
 {
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "الرَّبّ"
-},
-{
 "id": "keyterm:Possess",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "يُمَلِّكُ"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "الرَّبّ"
 }
 ]
 }
@@ -16083,18 +16083,18 @@
 "preferred_label": "يَغَار"
 },
 {
-"id": "keyterm:Salvation",
-"type": "keyterm",
-"confidence": 0.375,
-"match_method": "canonical",
-"preferred_label": "خَلَاص"
-},
-{
 "id": "person:Israel",
 "type": "person",
 "confidence": 0.375,
 "match_method": "canonical",
 "preferred_label": "إِسْرَائِيل"
+},
+{
+"id": "keyterm:Salvation",
+"type": "keyterm",
+"confidence": 0.375,
+"match_method": "canonical",
+"preferred_label": "خَلَاص"
 }
 ]
 }
@@ -16504,18 +16504,18 @@
 "preferred_label": "ٱلِٱحْتِمَاء"
 },
 {
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.375,
-"match_method": "canonical",
-"preferred_label": "الرَّبّ"
-},
-{
 "id": "keyterm:Slaughtering",
 "type": "keyterm",
 "confidence": 0.375,
 "match_method": "canonical",
 "preferred_label": "ذبح"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.375,
+"match_method": "canonical",
+"preferred_label": "الرَّبّ"
 },
 {
 "id": "realia:Wine",
@@ -16763,18 +16763,18 @@
 "resource": [],
 "acai": [
 {
-"id": "person:Moses",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "مُوسَى"
-},
-{
 "id": "person:Joshua.2",
 "type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "يَشُوعُ"
+},
+{
+"id": "person:Moses",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "مُوسَى"
 },
 {
 "id": "person:Nun",
@@ -16846,11 +16846,11 @@
 "preferred_label": "جَبَلُ نَبو"
 },
 {
-"id": "place:Canaan",
-"type": "place",
+"id": "person:Israel",
+"type": "person",
 "confidence": 0.375,
 "match_method": "canonical",
-"preferred_label": "كَنْعَان"
+"preferred_label": "إِسْرَائِيل"
 },
 {
 "id": "person:Moses",
@@ -16860,6 +16860,13 @@
 "preferred_label": "مُوسَى"
 },
 {
+"id": "place:Canaan",
+"type": "place",
+"confidence": 0.375,
+"match_method": "canonical",
+"preferred_label": "كَنْعَان"
+},
+{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.375,
@@ -16867,11 +16874,11 @@
 "preferred_label": "الرَّبّ"
 },
 {
-"id": "person:Israel",
-"type": "person",
+"id": "place:Moab",
+"type": "place",
 "confidence": 0.375,
 "match_method": "canonical",
-"preferred_label": "إِسْرَائِيل"
+"preferred_label": "موآب"
 },
 {
 "id": "place:Jericho",
@@ -16879,13 +16886,6 @@
 "confidence": 0.375,
 "match_method": "canonical",
 "preferred_label": "أَرِيحَا"
-},
-{
-"id": "place:Moab",
-"type": "place",
-"confidence": 0.375,
-"match_method": "canonical",
-"preferred_label": "موآب"
 }
 ]
 }
@@ -16912,18 +16912,18 @@
 "resource": [],
 "acai": [
 {
-"id": "place:HorMount",
-"type": "place",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "جبل هور"
-},
-{
 "id": "person:Aaron",
 "type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "هَارون"
+},
+{
+"id": "place:HorMount",
+"type": "place",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "جبل هور"
 }
 ]
 }
@@ -16950,32 +16950,25 @@
 "resource": [],
 "acai": [
 {
-"id": "person:Aaron",
-"type": "person",
-"confidence": 0.375,
-"match_method": "canonical",
-"preferred_label": "هَارون"
-},
-{
-"id": "place:HorMount",
-"type": "place",
-"confidence": 0.375,
-"match_method": "canonical",
-"preferred_label": "جبل هور"
-},
-{
-"id": "keyterm:Unfaithful",
-"type": "keyterm",
-"confidence": 0.375,
-"match_method": "canonical",
-"preferred_label": "خَانَ"
-},
-{
 "id": "person:Israel",
 "type": "person",
 "confidence": 0.375,
 "match_method": "canonical",
 "preferred_label": "إِسْرَائِيل"
+},
+{
+"id": "place:Meribah.2",
+"type": "place",
+"confidence": 0.375,
+"match_method": "canonical",
+"preferred_label": "مَرِيبَة"
+},
+{
+"id": "person:Aaron",
+"type": "person",
+"confidence": 0.375,
+"match_method": "canonical",
+"preferred_label": "هَارون"
 },
 {
 "id": "keyterm:Holy",
@@ -16985,18 +16978,25 @@
 "preferred_label": "مقدس"
 },
 {
+"id": "keyterm:Unfaithful",
+"type": "keyterm",
+"confidence": 0.375,
+"match_method": "canonical",
+"preferred_label": "خَانَ"
+},
+{
+"id": "place:HorMount",
+"type": "place",
+"confidence": 0.375,
+"match_method": "canonical",
+"preferred_label": "جبل هور"
+},
+{
 "id": "place:Zin",
 "type": "place",
 "confidence": 0.375,
 "match_method": "canonical",
 "preferred_label": "بَرِّيَّةُ صِينَ"
-},
-{
-"id": "place:Meribah.2",
-"type": "place",
-"confidence": 0.375,
-"match_method": "canonical",
-"preferred_label": "مَرِيبَة"
 }
 ]
 }
@@ -17054,6 +17054,13 @@
 "resource": [],
 "acai": [
 {
+"id": "keyterm:Bless",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "يبارك"
+},
+{
 "id": "person:Israel",
 "type": "person",
 "confidence": 0.6,
@@ -17073,13 +17080,6 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "الرَّبّ"
-},
-{
-"id": "keyterm:Bless",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "يبارك"
 }
 ]
 }
@@ -17191,6 +17191,13 @@
 "resource": [],
 "acai": [
 {
+"id": "keyterm:Instruction",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "تعليم"
+},
+{
 "id": "person:Israel",
 "type": "person",
 "confidence": 0.6,
@@ -17203,13 +17210,6 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "مُوسَى"
-},
-{
-"id": "keyterm:Instruction",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "تعليم"
 }
 ]
 }
@@ -17267,18 +17267,18 @@
 "resource": [],
 "acai": [
 {
-"id": "person:Reuben",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "رَأُوبَيْن"
-},
-{
 "id": "group:Reuben",
 "type": "group",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "سبط رأوبين"
+},
+{
+"id": "person:Reuben",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "رَأُوبَيْن"
 }
 ]
 }
@@ -17305,13 +17305,6 @@
 "resource": [],
 "acai": [
 {
-"id": "person:Judah.4",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "يهوذا"
-},
-{
 "id": "group:Judah",
 "type": "group",
 "confidence": 0.6,
@@ -17324,6 +17317,13 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "الرَّبّ"
+},
+{
+"id": "person:Judah.4",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "يهوذا"
 }
 ]
 }
@@ -17426,18 +17426,18 @@
 "preferred_label": "عُلَّيْقَة"
 },
 {
-"id": "person:Joseph.10",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "يُوسُف"
-},
-{
 "id": "keyterm:Delight",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "سرور"
+},
+{
+"id": "person:Joseph.10",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "يُوسُف"
 }
 ]
 }
@@ -17659,20 +17659,6 @@
 "preferred_label": "نَفْتَالِي"
 },
 {
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "الرَّبّ"
-},
-{
-"id": "keyterm:Bless",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "يبارك"
-},
-{
 "id": "keyterm:Dispossess",
 "type": "keyterm",
 "confidence": 0.6,
@@ -17685,6 +17671,20 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "سرور"
+},
+{
+"id": "keyterm:Bless",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "يبارك"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "الرَّبّ"
 }
 ]
 }
@@ -17718,18 +17718,18 @@
 "preferred_label": "أَشِير"
 },
 {
-"id": "group:Asher",
-"type": "group",
-"confidence": 0.375,
-"match_method": "canonical",
-"preferred_label": "سبط أشير"
-},
-{
 "id": "keyterm:Bless",
 "type": "keyterm",
 "confidence": 0.375,
 "match_method": "canonical",
 "preferred_label": "يبارك"
+},
+{
+"id": "group:Asher",
+"type": "group",
+"confidence": 0.375,
+"match_method": "canonical",
+"preferred_label": "سبط أشير"
 },
 {
 "id": "realia:OliveOil",
@@ -17816,18 +17816,18 @@
 "resource": [],
 "acai": [
 {
-"id": "keyterm:Shield",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "تُرْس"
-},
-{
 "id": "person:Israel",
 "type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "إِسْرَائِيل"
+},
+{
+"id": "keyterm:Shield",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "تُرْس"
 },
 {
 "id": "deity:Lord",
@@ -17882,11 +17882,11 @@
 "preferred_label": "أَرِيحَا"
 },
 {
-"id": "place:Pisgah",
+"id": "place:JerichoValley",
 "type": "place",
 "confidence": 0.3667,
 "match_method": "canonical",
-"preferred_label": "ٱلْفِسْجَةُ"
+"preferred_label": "بُقْعَة أَرِيحَا"
 },
 {
 "id": "place:NeboMount",
@@ -17896,18 +17896,11 @@
 "preferred_label": "جَبَلُ نَبو"
 },
 {
-"id": "place:JerichoValley",
+"id": "place:Pisgah",
 "type": "place",
 "confidence": 0.3667,
 "match_method": "canonical",
-"preferred_label": "بُقْعَة أَرِيحَا"
-},
-{
-"id": "person:Judah.4",
-"type": "person",
-"confidence": 0.3,
-"match_method": "canonical",
-"preferred_label": "يهوذا"
+"preferred_label": "ٱلْفِسْجَةُ"
 },
 {
 "id": "group:Manasseh",
@@ -17917,25 +17910,11 @@
 "preferred_label": "سِبْط مَنَسَّى"
 },
 {
-"id": "person:Moses",
-"type": "person",
-"confidence": 0.3,
-"match_method": "canonical",
-"preferred_label": "مُوسَى"
-},
-{
-"id": "group:Dan",
+"id": "group:Judah",
 "type": "group",
 "confidence": 0.3,
 "match_method": "canonical",
-"preferred_label": "سبط دان"
-},
-{
-"id": "group:Naphtali",
-"type": "group",
-"confidence": 0.3,
-"match_method": "canonical",
-"preferred_label": "سبط نفتالي"
+"preferred_label": "سِبْطُ يَهوذَا"
 },
 {
 "id": "person:Manasseh",
@@ -17945,18 +17924,11 @@
 "preferred_label": "مَنَسَّى"
 },
 {
-"id": "place:Dan",
-"type": "place",
+"id": "person:Ephraim",
+"type": "person",
 "confidence": 0.3,
 "match_method": "canonical",
-"preferred_label": "دَانَ"
-},
-{
-"id": "place:Zoar",
-"type": "place",
-"confidence": 0.3,
-"match_method": "canonical",
-"preferred_label": "صُوغَر"
+"preferred_label": "أَفْرَايِم"
 },
 {
 "id": "place:MoabPlains",
@@ -17966,32 +17938,25 @@
 "preferred_label": "عَرَبَات موآب"
 },
 {
+"id": "place:Dan",
+"type": "place",
+"confidence": 0.3,
+"match_method": "canonical",
+"preferred_label": "دَانَ"
+},
+{
+"id": "group:Dan",
+"type": "group",
+"confidence": 0.3,
+"match_method": "canonical",
+"preferred_label": "سبط دان"
+},
+{
 "id": "place:Gilead",
 "type": "place",
 "confidence": 0.3,
 "match_method": "canonical",
 "preferred_label": "جِلْعَادُ"
-},
-{
-"id": "person:Ephraim",
-"type": "person",
-"confidence": 0.3,
-"match_method": "canonical",
-"preferred_label": "أَفْرَايِم"
-},
-{
-"id": "group:Ephraim",
-"type": "group",
-"confidence": 0.3,
-"match_method": "canonical",
-"preferred_label": "سبط أفرايم"
-},
-{
-"id": "person:Naphtali",
-"type": "person",
-"confidence": 0.3,
-"match_method": "canonical",
-"preferred_label": "نَفْتَالِي"
 },
 {
 "id": "place:Negeb",
@@ -18001,18 +17966,53 @@
 "preferred_label": "ٱلْجَنوبُ"
 },
 {
+"id": "place:Zoar",
+"type": "place",
+"confidence": 0.3,
+"match_method": "canonical",
+"preferred_label": "صُوغَر"
+},
+{
+"id": "person:Judah.4",
+"type": "person",
+"confidence": 0.3,
+"match_method": "canonical",
+"preferred_label": "يهوذا"
+},
+{
+"id": "person:Naphtali",
+"type": "person",
+"confidence": 0.3,
+"match_method": "canonical",
+"preferred_label": "نَفْتَالِي"
+},
+{
+"id": "person:Moses",
+"type": "person",
+"confidence": 0.3,
+"match_method": "canonical",
+"preferred_label": "مُوسَى"
+},
+{
+"id": "group:Ephraim",
+"type": "group",
+"confidence": 0.3,
+"match_method": "canonical",
+"preferred_label": "سبط أفرايم"
+},
+{
+"id": "group:Naphtali",
+"type": "group",
+"confidence": 0.3,
+"match_method": "canonical",
+"preferred_label": "سبط نفتالي"
+},
+{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.3,
 "match_method": "canonical",
 "preferred_label": "الرَّبّ"
-},
-{
-"id": "group:Judah",
-"type": "group",
-"confidence": 0.3,
-"match_method": "canonical",
-"preferred_label": "سِبْطُ يَهوذَا"
 },
 {
 "id": "flora:DatePalm",
@@ -18046,18 +18046,25 @@
 "resource": [],
 "acai": [
 {
-"id": "person:Isaac",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "إِسْحَاق"
-},
-{
 "id": "person:Israel",
 "type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "إِسْرَائِيل"
+},
+{
+"id": "person:Abraham",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "إِبْرَاهِيمَ"
+},
+{
+"id": "person:Isaac",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "إِسْحَاق"
 },
 {
 "id": "deity:Lord",
@@ -18072,13 +18079,6 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "حلف"
-},
-{
-"id": "person:Abraham",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "إِبْرَاهِيمَ"
 }
 ]
 }
@@ -18166,18 +18166,18 @@
 "preferred_label": "إِسْرَائِيل"
 },
 {
-"id": "person:Moses",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "مُوسَى"
-},
-{
 "id": "place:MoabPlains",
 "type": "place",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "عَرَبَات موآب"
+},
+{
+"id": "person:Moses",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "مُوسَى"
 },
 {
 "id": "keyterm:Complete",
@@ -18218,11 +18218,18 @@
 "preferred_label": "نُون"
 },
 {
-"id": "person:Moses",
+"id": "person:Israel",
 "type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "مُوسَى"
+"preferred_label": "إِسْرَائِيل"
+},
+{
+"id": "keyterm:Ability",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "قُدْرَة"
 },
 {
 "id": "person:Joshua.2",
@@ -18232,11 +18239,11 @@
 "preferred_label": "يَشُوعُ"
 },
 {
-"id": "person:Israel",
+"id": "person:Moses",
 "type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "إِسْرَائِيل"
+"preferred_label": "مُوسَى"
 },
 {
 "id": "deity:Lord",
@@ -18244,13 +18251,6 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "الرَّبّ"
-},
-{
-"id": "keyterm:Ability",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "قُدْرَة"
 }
 ]
 }
@@ -18322,18 +18322,18 @@
 "resource": [],
 "acai": [
 {
-"id": "person:Moses",
-"type": "person",
-"confidence": 0.5,
-"match_method": "canonical",
-"preferred_label": "مُوسَى"
-},
-{
 "id": "person:Israel",
 "type": "person",
 "confidence": 0.5,
 "match_method": "canonical",
 "preferred_label": "إِسْرَائِيل"
+},
+{
+"id": "person:Moses",
+"type": "person",
+"confidence": 0.5,
+"match_method": "canonical",
+"preferred_label": "مُوسَى"
 },
 {
 "id": "deity:Lord",
@@ -18343,18 +18343,11 @@
 "preferred_label": "الرَّبّ"
 },
 {
-"id": "place:Egypt",
-"type": "place",
-"confidence": 0.3,
-"match_method": "canonical",
-"preferred_label": "مِصْر"
-},
-{
-"id": "keyterm:Example",
+"id": "keyterm:MiraculousSign",
 "type": "keyterm",
 "confidence": 0.3,
 "match_method": "canonical",
-"preferred_label": "رمز"
+"preferred_label": "آية إعجازية"
 },
 {
 "id": "keyterm:Fear",
@@ -18364,11 +18357,11 @@
 "preferred_label": "خوف"
 },
 {
-"id": "keyterm:MiraculousSign",
+"id": "keyterm:Example",
 "type": "keyterm",
 "confidence": 0.3,
 "match_method": "canonical",
-"preferred_label": "آية إعجازية"
+"preferred_label": "رمز"
 },
 {
 "id": "person:Pharaoh.6",
@@ -18376,6 +18369,13 @@
 "confidence": 0.3,
 "match_method": "canonical",
 "preferred_label": "فِرْعَوْن"
+},
+{
+"id": "place:Egypt",
+"type": "place",
+"confidence": 0.3,
+"match_method": "canonical",
+"preferred_label": "مِصْر"
 }
 ]
 }
