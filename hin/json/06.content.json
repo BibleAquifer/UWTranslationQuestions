@@ -28,11 +28,25 @@
 "preferred_label": "मूसा"
 },
 {
+"id": "person:Israel",
+"type": "person",
+"confidence": 0.3,
+"match_method": "canonical",
+"preferred_label": "इस्राएल"
+},
+{
 "id": "person:Joshua.2",
 "type": "person",
 "confidence": 0.3,
 "match_method": "canonical",
 "preferred_label": "यहोशू"
+},
+{
+"id": "place:Jordan",
+"type": "place",
+"confidence": 0.3,
+"match_method": "canonical",
+"preferred_label": "यरदन नदी"
 },
 {
 "id": "person:Nun",
@@ -42,25 +56,11 @@
 "preferred_label": "नून"
 },
 {
-"id": "person:Israel",
-"type": "person",
-"confidence": 0.3,
-"match_method": "canonical",
-"preferred_label": "इस्राएल"
-},
-{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.3,
 "match_method": "canonical",
 "preferred_label": "यहोवा"
-},
-{
-"id": "place:Jordan",
-"type": "place",
-"confidence": 0.3,
-"match_method": "canonical",
-"preferred_label": "यरदन नदी"
 }
 ]
 }
@@ -429,25 +429,11 @@
 "resource": [],
 "acai": [
 {
-"id": "place:Egypt",
-"type": "place",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "मिस्र"
-},
-{
 "id": "person:Sihon",
 "type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "सीहोन"
-},
-{
-"id": "person:Og",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "ओग"
 },
 {
 "id": "group:Amorites",
@@ -457,13 +443,6 @@
 "preferred_label": "एमोरी"
 },
 {
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "यहोवा"
-},
-{
 "id": "place:RedSea",
 "type": "place",
 "confidence": 0.6,
@@ -471,11 +450,32 @@
 "preferred_label": "लाल समुद्र"
 },
 {
+"id": "person:Og",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "ओग"
+},
+{
 "id": "place:Jordan",
 "type": "place",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "यरदन नदी"
+},
+{
+"id": "place:Egypt",
+"type": "place",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "मिस्र"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "यहोवा"
 },
 {
 "id": "keyterm:Proscribe.2",
@@ -654,6 +654,13 @@
 "resource": [],
 "acai": [
 {
+"id": "person:Joshua.2",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "यहोशू"
+},
+{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.6,
@@ -666,13 +673,6 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "पवित्र"
-},
-{
-"id": "person:Joshua.2",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "यहोशू"
 }
 ]
 }
@@ -768,20 +768,6 @@
 "resource": [],
 "acai": [
 {
-"id": "keyterm:Covenant",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "वाचा"
-},
-{
-"id": "keyterm:Complete",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "खरा / सिद्ध"
-},
-{
 "id": "person:Israel",
 "type": "person",
 "confidence": 0.6,
@@ -789,11 +775,18 @@
 "preferred_label": "इस्राएल"
 },
 {
-"id": "deity:Lord",
-"type": "deity",
+"id": "keyterm:Covenant",
+"type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "यहोवा"
+"preferred_label": "वाचा"
+},
+{
+"id": "place:Jordan",
+"type": "place",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "यरदन नदी"
 },
 {
 "id": "keyterm:CovenantBox",
@@ -803,11 +796,18 @@
 "preferred_label": "वाचा का सन्दूक"
 },
 {
-"id": "place:Jordan",
-"type": "place",
+"id": "deity:Lord",
+"type": "deity",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "यरदन नदी"
+"preferred_label": "यहोवा"
+},
+{
+"id": "keyterm:Complete",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "खरा / सिद्ध"
 },
 {
 "id": "realia:ArkOfTheCovenant",
@@ -910,18 +910,18 @@
 "resource": [],
 "acai": [
 {
-"id": "place:Jericho",
-"type": "place",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "यरीहो"
-},
-{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "यहोवा"
+},
+{
+"id": "place:Jericho",
+"type": "place",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "यरीहो"
 }
 ]
 }
@@ -971,6 +971,13 @@
 "resource": [],
 "acai": [
 {
+"id": "person:Joshua.2",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "यहोशू"
+},
+{
 "id": "place:Gilgal.2",
 "type": "place",
 "confidence": 0.6,
@@ -983,13 +990,6 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "यरदन नदी"
-},
-{
-"id": "person:Joshua.2",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "यहोशू"
 }
 ]
 }
@@ -1123,11 +1123,11 @@
 "resource": [],
 "acai": [
 {
-"id": "place:Gilgal.2",
-"type": "place",
+"id": "keyterm:Passover",
+"type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "गिलगाल"
+"preferred_label": "फसह"
 },
 {
 "id": "person:Israel",
@@ -1144,11 +1144,11 @@
 "preferred_label": "यरीहो"
 },
 {
-"id": "keyterm:Passover",
-"type": "keyterm",
+"id": "place:Gilgal.2",
+"type": "place",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "फसह"
+"preferred_label": "गिलगाल"
 }
 ]
 }
@@ -1259,18 +1259,18 @@
 "resource": [],
 "acai": [
 {
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "यहोवा"
-},
-{
 "id": "person:Joshua.2",
 "type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "यहोशू"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "यहोवा"
 }
 ]
 }
@@ -1519,18 +1519,18 @@
 "resource": [],
 "acai": [
 {
-"id": "keyterm:Swear",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "शपथ खाना"
-},
-{
 "id": "person:Joshua.2",
 "type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "यहोशू"
+},
+{
+"id": "keyterm:Swear",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "शपथ खाना"
 },
 {
 "id": "realia:House",
@@ -1594,18 +1594,18 @@
 "preferred_label": "कर्मी"
 },
 {
-"id": "keyterm:SomethingDevotedToGod",
-"type": "keyterm",
-"confidence": 0.8,
-"match_method": "canonical",
-"preferred_label": "अर्पण की वस्तु"
-},
-{
 "id": "person:Achan",
 "type": "person",
 "confidence": 0.8,
 "match_method": "canonical",
 "preferred_label": "आकान"
+},
+{
+"id": "keyterm:SomethingDevotedToGod",
+"type": "keyterm",
+"confidence": 0.8,
+"match_method": "canonical",
+"preferred_label": "अर्पण की वस्तु"
 },
 {
 "id": "person:Zabdi",
@@ -1615,11 +1615,11 @@
 "preferred_label": "जब्दी"
 },
 {
-"id": "person:Judah.4",
+"id": "person:Israel",
 "type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "यहूदा"
+"preferred_label": "इस्राएल"
 },
 {
 "id": "keyterm:Unfaithful",
@@ -1636,11 +1636,18 @@
 "preferred_label": "जेरह"
 },
 {
-"id": "person:Israel",
+"id": "group:Judah",
+"type": "group",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "यहूदा का गोत्र"
+},
+{
+"id": "person:Judah.4",
 "type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "इस्राएल"
+"preferred_label": "यहूदा"
 },
 {
 "id": "deity:Lord",
@@ -1648,13 +1655,6 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "यहोवा"
-},
-{
-"id": "group:Judah",
-"type": "group",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "यहूदा का गोत्र"
 }
 ]
 }
@@ -1856,6 +1856,13 @@
 "preferred_label": "शिनार"
 },
 {
+"id": "realia:Money",
+"type": "realia",
+"confidence": 0.54,
+"match_method": "canonical",
+"preferred_label": "रुपया"
+},
+{
 "id": "realia:Shekel",
 "type": "realia",
 "confidence": 0.54,
@@ -1868,13 +1875,6 @@
 "confidence": 0.54,
 "match_method": "canonical",
 "preferred_label": "तम्बू"
-},
-{
-"id": "realia:Money",
-"type": "realia",
-"confidence": 0.54,
-"match_method": "canonical",
-"preferred_label": "रुपया"
 }
 ]
 }
@@ -1993,18 +1993,18 @@
 "resource": [],
 "acai": [
 {
-"id": "place:Ai",
-"type": "place",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "आई"
-},
-{
 "id": "person:Joshua.2",
 "type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "यहोशू"
+},
+{
+"id": "place:Ai",
+"type": "place",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "आई"
 }
 ]
 }
@@ -2123,18 +2123,18 @@
 "resource": [],
 "acai": [
 {
-"id": "place:Ai",
-"type": "place",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "आई"
-},
-{
 "id": "person:Joshua.2",
 "type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "यहोशू"
+},
+{
+"id": "place:Ai",
+"type": "place",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "आई"
 }
 ]
 }
@@ -2290,32 +2290,11 @@
 "preferred_label": "धूर्त"
 },
 {
-"id": "fauna:Donkey",
-"type": "fauna",
-"confidence": 0.315,
-"match_method": "canonical",
-"preferred_label": "गधा"
-},
-{
 "id": "realia:Wine",
 "type": "realia",
 "confidence": 0.315,
 "match_method": "canonical",
 "preferred_label": "दाखमधु"
-},
-{
-"id": "realia:Bag",
-"type": "realia",
-"confidence": 0.315,
-"match_method": "canonical",
-"preferred_label": "थैली"
-},
-{
-"id": "realia:Cloak",
-"type": "realia",
-"confidence": 0.315,
-"match_method": "canonical",
-"preferred_label": "चोगा"
 },
 {
 "id": "realia:Patch",
@@ -2330,6 +2309,27 @@
 "confidence": 0.315,
 "match_method": "canonical",
 "preferred_label": "दाखलता"
+},
+{
+"id": "realia:Cloak",
+"type": "realia",
+"confidence": 0.315,
+"match_method": "canonical",
+"preferred_label": "चोगा"
+},
+{
+"id": "fauna:Donkey",
+"type": "fauna",
+"confidence": 0.315,
+"match_method": "canonical",
+"preferred_label": "गधा"
+},
+{
+"id": "realia:Bag",
+"type": "realia",
+"confidence": 0.315,
+"match_method": "canonical",
+"preferred_label": "थैली"
 }
 ]
 }
@@ -2379,11 +2379,11 @@
 "resource": [],
 "acai": [
 {
-"id": "place:Gilgal.2",
-"type": "place",
+"id": "person:Joshua.2",
+"type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "गिलगाल"
+"preferred_label": "यहोशू"
 },
 {
 "id": "person:Israel",
@@ -2400,11 +2400,11 @@
 "preferred_label": "वाचा"
 },
 {
-"id": "person:Joshua.2",
-"type": "person",
+"id": "place:Gilgal.2",
+"type": "place",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "यहोशू"
+"preferred_label": "गिलगाल"
 }
 ]
 }
@@ -2859,11 +2859,11 @@
 "preferred_label": "नेगेव"
 },
 {
-"id": "place:Shephelah",
-"type": "place",
+"id": "person:Israel",
+"type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "शेफेला"
+"preferred_label": "इस्राएल"
 },
 {
 "id": "person:Joshua.2",
@@ -2873,11 +2873,11 @@
 "preferred_label": "यहोशू"
 },
 {
-"id": "person:Israel",
-"type": "person",
+"id": "place:Shephelah",
+"type": "place",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "इस्राएल"
+"preferred_label": "शेफेला"
 },
 {
 "id": "deity:Lord",
@@ -2918,6 +2918,13 @@
 "resource": [],
 "acai": [
 {
+"id": "person:Joshua.2",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "यहोशू"
+},
+{
 "id": "person:Israel",
 "type": "person",
 "confidence": 0.6,
@@ -2930,13 +2937,6 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "यहोवा"
-},
-{
-"id": "person:Joshua.2",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "यहोशू"
 }
 ]
 }
@@ -3285,6 +3285,13 @@
 "resource": [],
 "acai": [
 {
+"id": "person:Joshua.2",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "यहोशू"
+},
+{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.6,
@@ -3297,13 +3304,6 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "बेदखल करना"
-},
-{
-"id": "person:Joshua.2",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "यहोशू"
 }
 ]
 }
@@ -3399,6 +3399,20 @@
 "resource": [],
 "acai": [
 {
+"id": "person:Israel",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "इस्राएल"
+},
+{
+"id": "keyterm:Offering",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "भेंट"
+},
+{
 "id": "person:Levi.3",
 "type": "person",
 "confidence": 0.6,
@@ -3413,11 +3427,11 @@
 "preferred_label": "अधिकारी बनाना"
 },
 {
-"id": "keyterm:Offering",
-"type": "keyterm",
+"id": "deity:Lord",
+"type": "deity",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "भेंट"
+"preferred_label": "यहोवा"
 },
 {
 "id": "group:Levi",
@@ -3425,20 +3439,6 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "लेवी का गोत्र"
-},
-{
-"id": "person:Israel",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "इस्राएल"
-},
-{
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "यहोवा"
 }
 ]
 }
@@ -4071,18 +4071,18 @@
 "resource": [],
 "acai": [
 {
-"id": "group:Benjamin",
-"type": "group",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "बिन्यामीन का गोत्र"
-},
-{
-"id": "person:Judah.4",
+"id": "person:Joseph.10",
 "type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "यहूदा"
+"preferred_label": "यूसुफ"
+},
+{
+"id": "group:Judah",
+"type": "group",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "यहूदा का गोत्र"
 },
 {
 "id": "keyterm:Lot",
@@ -4092,11 +4092,18 @@
 "preferred_label": "चिट्ठी"
 },
 {
-"id": "person:Joseph.10",
+"id": "person:Judah.4",
 "type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "यूसुफ"
+"preferred_label": "यहूदा"
+},
+{
+"id": "group:Benjamin",
+"type": "group",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "बिन्यामीन का गोत्र"
 },
 {
 "id": "person:Benjamin",
@@ -4104,13 +4111,6 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "बिन्यामीन"
-},
-{
-"id": "group:Judah",
-"type": "group",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "यहूदा का गोत्र"
 }
 ]
 }
@@ -4513,6 +4513,13 @@
 "resource": [],
 "acai": [
 {
+"id": "person:Israel",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "इस्राएल"
+},
+{
 "id": "person:Levi.3",
 "type": "person",
 "confidence": 0.6,
@@ -4527,13 +4534,6 @@
 "preferred_label": "मूसा"
 },
 {
-"id": "group:Levi",
-"type": "group",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "लेवी का गोत्र"
-},
-{
 "id": "keyterm:Lot",
 "type": "keyterm",
 "confidence": 0.6,
@@ -4541,18 +4541,18 @@
 "preferred_label": "चिट्ठी"
 },
 {
-"id": "person:Israel",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "इस्राएल"
-},
-{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "यहोवा"
+},
+{
+"id": "group:Levi",
+"type": "group",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "लेवी का गोत्र"
 }
 ]
 }
@@ -4831,18 +4831,18 @@
 "resource": [],
 "acai": [
 {
-"id": "person:Israel",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "इस्राएल"
-},
-{
 "id": "place:Shiloh",
 "type": "place",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "शीलो"
+},
+{
+"id": "person:Israel",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "इस्राएल"
 }
 ]
 }
